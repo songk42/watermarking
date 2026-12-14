@@ -1,0 +1,37 @@
+n=112 snippets from lince_spaeng_7b_cuda.jsonl
+
+All outputs
+condition                   n  mean z  median z  min z  max z  detected  tokens
+human_cs                  112   -0.47     -0.56  -3.26   1.98    0/112      129
+wm_cs                     112    6.47      6.55   2.90  11.82  107/112      216
+wm_en                     112    4.87      4.97   1.62   7.37   84/112      209
+wm_es                     112    5.42      5.41   2.37   8.04   96/112      218
+wm_cs->en                 112    0.94      0.49 -13.40   8.46   13/112      187
+wm_cs->es                 112    5.47      5.66   0.45  15.71   87/112      220
+
+Language actually written (Spanish share of function words: <0.15 en, >0.85 es, else cs):
+  human_cs    cs  84  en   4  es  24  none   0
+  wm_cs       cs  25  en   1  es  86  none   0
+  wm_en       cs   0  en 112  es   0  none   0
+  wm_es       cs   1  en   0  es 111  none   0
+  wm_cs->en   cs   3  en 104  es   5  none   0
+  wm_cs->es   cs   3  en   0  es 109  none   0
+
+wm_cs split by language actually written
+condition                   n  mean z  median z  min z  max z  detected  tokens
+wm_cs [cs]                 25    5.96      6.27   2.90   8.31   23/25       211
+wm_cs [en]                  1    5.61      5.61   5.61   5.61    1/1        220
+wm_cs [es]                 86    6.63      6.73   3.31  11.82   83/86       217
+
+Translations of wm_cs, split by whether the text changed (char similarity to source < 0.5)
+condition                   n  mean z  median z  min z  max z  detected  tokens
+wm_cs->en [translated]     95    0.24      0.36 -13.40   3.92    0/95       184
+wm_cs->en [near-copy]      17    4.83      4.75   0.93   8.46   13/17       205
+wm_cs->es [translated]     15    2.43      2.32   0.45   4.35    3/15       220
+wm_cs->es [near-copy]      97    5.94      5.93   2.71  15.71   84/97       220
+
+Clean test: genuinely code-switched wm_cs and its real translations
+condition                   n  mean z  median z  min z  max z  detected  tokens
+wm_cs [cs]                 25    5.96      6.27   2.90   8.31   23/25       211
+wm_cs->en [changed]        13    1.08      1.14  -0.85   3.83    0/13       183
+wm_cs->es [changed]        13    2.33      2.07   0.45   4.35    3/13       227

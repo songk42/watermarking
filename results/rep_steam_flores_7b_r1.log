@@ -1,0 +1,48 @@
+replicate: sampling seed 43, watermark configs /home/songk/watermarking/configs/rep1
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:10<00:31, 10.40s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:22<00:23, 11.64s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:33<00:11, 11.19s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:39<00:00,  9.08s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:39<00:00,  9.85s/it]
+1400 texts x 5 languages: ['en', 'es', 'hi-deva', 'hinglish', 'tr']
+32/1400 55s
+64/1400 36s
+96/1400 129s
+128/1400 42s
+160/1400 66s
+192/1400 137s
+224/1400 44s
+256/1400 53s
+288/1400 71s
+320/1400 164s
+352/1400 72s
+384/1400 66s
+416/1400 70s
+448/1400 73s
+480/1400 94s
+512/1400 92s
+544/1400 94s
+576/1400 118s
+608/1400 99s
+640/1400 316s
+672/1400 301s
+704/1400 234s
+736/1400 215s
+768/1400 331s
+800/1400 156s
+832/1400 325s
+864/1400 238s
+896/1400 224s
+928/1400 316s
+960/1400 457s
+992/1400 248s
+1024/1400 484s
+1056/1400 355s
+1088/1400 389s
+1120/1400 348s
+1152/1400 455s
+1184/1400 442s
+1216/1400 575s
+1248/1400 472s
+1280/1400 484s
+1312/1400 603s
+1344/1400 609s
+1376/1400 605s
+1400/1400 422s

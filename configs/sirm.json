@@ -1,0 +1,5 @@
+{"algorithm_name":"XSIR","delta":1.0,"chunk_length":10,"scale_dimension":300,"z_threshold":0.2,
+ "transform_model_input_dim":768,
+ "transform_model_name":"/home/songk/watermarking/.venv/share/markllm/watermark/xsir/model/transform_model_x-sbert_10K.pth",
+ "embedding_model_path":"/home/songk/.cache/huggingface/hub/models--sentence-transformers--paraphrase-multilingual-mpnet-base-v2/snapshots/4328cf26390c98c5e3c738b4460a05b95f4911f5",
+ "mapping_name":"/home/songk/watermarking/configs/xsir/sirm_qwen_mapping.json"}

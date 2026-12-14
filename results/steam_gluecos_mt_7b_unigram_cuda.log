@@ -1,0 +1,21 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:08<00:26,  8.78s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:17<00:17,  8.55s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:24<00:07,  7.84s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:29<00:00,  6.79s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:29<00:00,  7.33s/it]
+564 texts x 5 languages: ['en', 'es', 'hi-deva', 'hinglish', 'tr']
+32/564 34s
+64/564 39s
+96/564 42s
+128/564 51s
+160/564 64s
+192/564 53s
+224/564 71s
+256/564 52s
+288/564 64s
+320/564 67s
+352/564 83s
+384/564 66s
+416/564 79s
+448/564 88s
+480/564 101s
+512/564 106s
+544/564 106s
+564/564 80s

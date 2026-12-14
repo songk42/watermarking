@@ -1,0 +1,11 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.55s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.92s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.13s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.52s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.68s/it]
+attack: 1012 translations, 830s
+back-translation into en: 1406 texts, 1681s
+back-translation into es: 1406 texts, 1885s
+back-translation into hi-deva: 1406 texts, 2487s
+back-translation into hinglish: 1406 texts, 2521s
+back-translation into tr: 1406 texts, 1868s
+gluecos_mt_7b_xsir_aya_cuda (xsir): detection 541s
+lince_spaeng_7b_xsir_aya_cuda (xsir): detection 364s
+gluecos_mt_7b_sirm_aya_cuda (sirm): detection 527s
+lince_spaeng_7b_sirm_aya_cuda (sirm): detection 378s

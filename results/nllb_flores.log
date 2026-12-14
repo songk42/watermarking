@@ -1,0 +1,20 @@
+  nllb-200-distilled-1.3B es->en: 800 texts, 4857 new sentences, 109s
+  nllb-200-distilled-1.3B hi->en: 800 texts, 2412 new sentences, 50s
+  nllb-200-distilled-1.3B en->es: 800 texts, 6950 new sentences, 140s
+  nllb-200-distilled-1.3B en->hi: 800 texts, 6950 new sentences, 145s
+  nllb-200-distilled-600M en->es: 1800 texts, 8201 new sentences, 117s
+  nllb-200-distilled-600M en->hi-deva: 1800 texts, 8201 new sentences, 134s
+  nllb-200-distilled-600M en->tr: 1800 texts, 8201 new sentences, 137s
+  nllb-200-distilled-600M es->en: 1000 texts, 7868 new sentences, 75s
+  nllb-200-distilled-600M es->hi-deva: 1000 texts, 7868 new sentences, 96s
+  nllb-200-distilled-600M es->tr: 1000 texts, 7868 new sentences, 92s
+  nllb-200-distilled-600M hi->en: 800 texts, 6973 new sentences, 65s
+  nllb-200-distilled-600M hi->es: 800 texts, 6973 new sentences, 76s
+  nllb-200-distilled-600M hi->tr: 800 texts, 6973 new sentences, 78s
+  nllb-200-distilled-600M hi-deva->en: 200 texts, 857 new sentences, 9s
+  nllb-200-distilled-600M hi-deva->es: 200 texts, 857 new sentences, 9s
+  nllb-200-distilled-600M hi-deva->tr: 200 texts, 857 new sentences, 10s
+flores_mono_7b_nllb_cuda (kgw): detection 251s
+flores_mono_7b_unigram_nllb_cuda (unigram): detection 23s
+flores_mono_7b_xsir_nllb_cuda (xsir): detection 1596s
+flores_mono_7b_sirm_nllb_cuda (sirm): detection 1444s

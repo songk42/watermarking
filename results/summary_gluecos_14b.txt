@@ -1,0 +1,22 @@
+n=141 snippets
+condition    mean z  median z  min z  max z  detected  tokens
+human_en       0.76      0.77  -2.84   3.76    0/141      106
+human_hi       0.72      0.65  -2.17   3.43    0/141      145
+wm_en          5.24      5.34  -0.41  12.48  110/141      192
+wm_hi          6.63      6.59   2.43  10.47  138/141      197
+wm_en->hi      1.41      1.09  -2.33   6.95   14/141      221
+wm_hi->en      0.96      1.07 -11.41   5.44    2/141      115
+
+Hindi function-word share (>=0.10 counts as Hinglish):
+  wm_en       median 0.00, Hinglish 0/141
+  wm_hi       median 0.28, Hinglish 135/141
+  wm_en->hi   median 0.31, Hinglish 109/141
+  wm_hi->en   median 0.00, Hinglish 8/141
+
+Translation split by whether the text actually changed (char similarity to source < 0.5):
+  wm_hi->en   translated n=135 mean z  0.86  detected 1/135
+  wm_hi->en   near-copy  n=6   mean z  3.18  detected 1/6
+  wm_en->hi   translated n=118 mean z  0.88  detected 2/118
+  wm_en->hi   near-copy  n=23  mean z  4.13  detected 12/23
+
+wm_hi restricted to genuinely code-switched outputs: n=135, mean z 6.67, detected 132/135

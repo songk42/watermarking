@@ -1,0 +1,3 @@
+Qwen/Qwen2.5-1.5B-Instruct: 5803 texts, 20390 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 12s
+Qwen/Qwen2.5-7B-Instruct: 5443 texts, 19812 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 6s
+Qwen/Qwen2.5-14B-Instruct: 5921 texts, 21623 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 6s

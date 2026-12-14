@@ -1,0 +1,2 @@
+Qwen/Qwen2.5-7B-Instruct kgw: 8383 texts, 28971 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 21s
+Qwen/Qwen2.5-7B-Instruct unigram: 8374 texts, 0 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 6s

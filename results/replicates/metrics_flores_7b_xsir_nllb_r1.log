@@ -1,0 +1,49 @@
+Null calibration on calibration human text (mean scores; mean per token, nominal 0.5 for KGW):
+  en        mean 0.0857  sd 1.2151  (8916 tokens)
+  es        mean 0.0581  sd 1.4616  (13877 tokens)
+  hi-deva   mean -0.0043  sd 2.2327  (41179 tokens)
+  no human text for ['cs']: those use the default calibration
+
+Negatives: 300 held-out human texts (human_en, human_es, human_hi); 1% FPR leaves 3 false positive(s) allowed, so TPR@1% is coarse.
+
+file               condition   subset               n |   AUC        95% CI  TPR@1%  TPR z>4 | AUC_l TPR@1%_l
+-------------------------------------------------------------------------------------------------------------
+flores_mono_7b_xsir_r1_nllb_cuda wm_en       all                200 | 0.922 [0.898,0.943]   0.310    0.000 | 0.925    0.460
+flores_mono_7b_xsir_r1_nllb_cuda wm_en       in target language  200 | 0.922 [0.898,0.943]   0.310    0.000 | 0.925    0.460
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->es   all                200 | 0.598 [0.547,0.646]   0.000    0.000 | 0.594    0.050
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->es   changed            200 | 0.598 [0.547,0.646]   0.000    0.000 | 0.594    0.050
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->hi   all                200 | 0.337 [0.293,0.385]   0.000    0.000 | 0.443    0.025
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->hi   changed            200 | 0.337 [0.293,0.385]   0.000    0.000 | 0.443    0.025
+flores_mono_7b_xsir_r1_nllb_cuda wm_es       all                200 | 0.861 [0.827,0.890]   0.080    0.000 | 0.872    0.240
+flores_mono_7b_xsir_r1_nllb_cuda wm_es       in target language  200 | 0.861 [0.827,0.890]   0.080    0.000 | 0.872    0.240
+flores_mono_7b_xsir_r1_nllb_cuda wm_es->en   all                200 | 0.807 [0.768,0.843]   0.045    0.000 | 0.762    0.090
+flores_mono_7b_xsir_r1_nllb_cuda wm_es->en   changed            200 | 0.807 [0.768,0.843]   0.045    0.000 | 0.762    0.090
+flores_mono_7b_xsir_r1_nllb_cuda wm_hi       all                200 | 0.627 [0.577,0.673]   0.030    0.000 | 0.692    0.025
+flores_mono_7b_xsir_r1_nllb_cuda wm_hi       in target language  200 | 0.627 [0.577,0.673]   0.030    0.000 | 0.692    0.025
+flores_mono_7b_xsir_r1_nllb_cuda wm_hi->en   all                200 | 0.640 [0.590,0.689]   0.080    0.000 | 0.541    0.010
+flores_mono_7b_xsir_r1_nllb_cuda wm_hi->en   changed            200 | 0.640 [0.590,0.689]   0.080    0.000 | 0.541    0.010
+
+Human false-positive rate at z > 4: 0.000 (1% threshold on raw z = 0.35, on z_l = 2.47)
+
+=== STEAM-style back-translation detection ===
+gamma_l on back-translations of calibration human text: en 0.0940, es 0.0544, hi-deva -0.0107, tr 0.0957
+Negatives: 300 held-out human texts, each back-translated into 4 languages.
+Null max statistic: FPR at z=2.33 (naive 1%) 0.060, at z=4 0.007; calibrated tau* (99th pct) = 3.01
+
+file               condition   subset      n | AUC raw TPR raw | AUC max TPR@tau* |       AUC en       AUC es  AUC hi-deva       AUC tr | best language
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->es   all       200 |   0.594   0.050 |   0.810    0.255 |        0.875        0.607        0.450        0.493 | en 150, es 25, hi-deva 21, tr 4
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->es   changed   200 |   0.594   0.050 |   0.810    0.255 |        0.875        0.607        0.450        0.493 | en 150, es 25, hi-deva 21, tr 4
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->hi   all       200 |   0.443   0.025 |   0.797    0.170 |        0.857        0.571        0.456        0.534 | en 137, raw 34, es 20, tr 7, hi-deva 2
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->hi   changed   200 |   0.443   0.025 |   0.797    0.170 |        0.857        0.571        0.456        0.534 | en 137, raw 34, es 20, tr 7, hi-deva 2
+flores_mono_7b_xsir_r1_nllb_cuda wm_es->en   all       200 |   0.762   0.090 |   0.742    0.085 |        0.755        0.795        0.497        0.567 | es 93, raw 66, hi-deva 29, tr 12
+flores_mono_7b_xsir_r1_nllb_cuda wm_es->en   changed   200 |   0.762   0.090 |   0.742    0.085 |        0.755        0.795        0.497        0.567 | es 93, raw 66, hi-deva 29, tr 12
+flores_mono_7b_xsir_r1_nllb_cuda wm_hi->en   all       200 |   0.541   0.010 |   0.479    0.020 |        0.544        0.474        0.603        0.566 | hi-deva 79, raw 58, es 33, tr 30
+flores_mono_7b_xsir_r1_nllb_cuda wm_hi->en   changed   200 |   0.541   0.010 |   0.479    0.020 |        0.544        0.474        0.603        0.566 | hi-deva 79, raw 58, es 33, tr 30
+
+Held-out language selection (changed outputs; pick top-k on even snippets, evaluate on odd):
+file                 condition   n odd | k=1: chosen                       AUC TPR@tau | k=3: chosen                       AUC TPR@tau
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->es     100 | k=1: en                         0.840   0.310 | k=3: en,es,tr                   0.792   0.270
+flores_mono_7b_xsir_r1_nllb_cuda wm_en->hi     100 | k=1: en                         0.828   0.220 | k=3: en,es,tr                   0.807   0.180
+flores_mono_7b_xsir_r1_nllb_cuda wm_es->en     100 | k=1: es                         0.784   0.080 | k=3: es,en,tr                   0.731   0.100
+flores_mono_7b_xsir_r1_nllb_cuda wm_hi->en     100 | k=1: hi-deva                    0.616   0.010 | k=3: hi-deva,tr,en              0.540   0.040

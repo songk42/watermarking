@@ -1,0 +1,374 @@
+ ▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Opus 5.5 · Claude Team
+ ▝▝   ▝▝   ~/watermarking
+
+
+● They're in the paper but not yet in REPORT.md.
+
+  In paper/paper.tex:
+  - Method: a "Text quality" paragraph in the setup section (Generating
+    watermarked text). It describes the unwatermarked baselines and the four
+    measures: perplexity under Llama-3.1-8B, relevance to the human snippet,
+    code-mixing share and switch rate, and repetition. It also covers attack
+    faithfulness.
+  - Results: subsection "What the watermark costs" (sec:res-quality, from
+    line 362), with Table tab:quality (change in perplexity per method and
+    output type), plus paragraphs on relevance, code-mixing, loops and attack
+    faithfulness.
+  - Discussion and Conclusion: one sentence each.
+
+  In REPORT.md: nothing yet. Section 6 there also still shows the seed-42
+  numbers rather than the three-replicate means.
+
+  Do you want me to add a quality section (6.10) to the report and switch its
+  section 6 tables to mean ± sd, so the report matches the paper?
+
+✻ Worked for 8s · done 3:06 AM
+
+※ recap: You're writing up a paper on whether LLM watermarks survive translating code-switched text. The paper now has the three-seed averages, the third-language attack and the quality checks. Next, if you want it, I'll bring `REPORT.md` up to match. (turn off recaps in /config)
+  ⎿  Referenced file experiments/quality.py
+  ⎿  Referenced file paper/paper.tex
+  ⎿  Referenced file REPORT.md
+  ⎿  Referenced file experiments/third_lang.py
+
+∷ Compacted while idle, before the prompt cache expired · turn off with 
+  "idleCompaction": false in settings.json
+
+❯ what results are there for the 14B qwen model                                 
+
+  Ran 6 shell commands (ctrl+o to expand)
+
+● The 14B model (Qwen2.5-14B-Instruct) was only tested with the KGW watermark,
+  on the code-switched data (Hinglish from GLUECoS, Spanglish from LinCE), with
+  Qwen-14B as the translator. All numbers below are means ± sd over the three
+  runs (seeds 42, 43 and 44, each with its own key), from
+  results/replicates/summary.md. "Detected" means the share of watermarked texts
+  caught when 1% of human texts are flagged.
+
+  Does it write code-switched text when asked? Better than the smaller models:
+  - Hinglish: 135–136 of 141 outputs (7B: 131–133; 1.5B: 39–110).
+  - Spanglish: 39–49 of 112 outputs.
+
+  So 14B gives the most reliable test of code-switched text.
+
+  Detection on untranslated text works fine:
+
+  ┌───────────────────────────────────┬───────────────┬──────────┐
+  │              Output               │      AUC      │ Detected │
+  ├───────────────────────────────────┼───────────────┼──────────┤
+  │ Hinglish                          │ 1.000 ± 0.000 │ 98%      │
+  ├───────────────────────────────────┼───────────────┼──────────┤
+  │ English (GLUECoS prompts)         │ 0.997 ± 0.002 │ 95%      │
+  ├───────────────────────────────────┼───────────────┼──────────┤
+  │ Spanglish-prompted                │ 1.000 ± 0.000 │ 100%     │
+  ├───────────────────────────────────┼───────────────┼──────────┤
+  │ English / Spanish (LinCE prompts) │ 0.997–0.999   │ 95–98%   │
+  └───────────────────────────────────┴───────────────┴──────────┘
+
+  Mean z is a bit lower than at the smaller sizes (Hinglish 6.0 against 7.3 at
+  7B and 10.0 at 1.5B). That fits a larger model having more confident,
+  lower-entropy choices, but no human text is flagged at z > 4.
+
+  Translation attack and back-translation, counting only outputs the attack
+  really rewrote:
+
+  ┌───────────┬────────┬───────────────────┬───────────────────┬──────────┐
+  │           │ After  │ Back-translation, │ Back-translation, │  Best    │
+  │  Attack   │ attack │    5 languages    │    21 languages   │ single   │
+  │           │        │                   │                   │ language │
+  ├───────────┼────────┼───────────────────┼───────────────────┼──────────┤
+  │ Hinglish  │ 0.68 / │ 0.65 / 5%         │ 0.62 / 4%         │ 0.74 /   │
+  │ → English │  3%    │                   │                   │ 7%       │
+  ├───────────┼────────┼───────────────────┼───────────────────┼──────────┤
+  │ English → │ 0.57 / │ 0.71 / 10%        │ 0.65 / 7%         │ 0.79 /   │
+  │  Hinglish │  5%    │                   │                   │ 18%      │
+  ├───────────┼────────┼───────────────────┼───────────────────┼──────────┤
+  │ Spanglish │ 0.75 / │                   │                   │ 0.96 /   │
+  │  →        │  11%   │ 0.92 / 43%        │ 0.89 / 40%        │ 59%      │
+  │ English   │        │                   │                   │          │
+  ├───────────┼────────┼───────────────────┼───────────────────┼──────────┤
+  │ Spanglish │ 0.78 / │                   │                   │ 0.73 /   │
+  │  →        │  25%   │ 0.81 / 30%        │ 0.77 / 27%        │ 34%      │
+  │ Spanish   │        │                   │                   │          │
+  └───────────┴────────┴───────────────────┴───────────────────┴──────────┘
+
+  Cells are AUC / detected. The "best single language" column picks one
+  back-translation language, chosen on held-out human snippets.
+
+  - The attack mostly works at 14B too. The Spanglish attacks keep a little more
+    signal (0.75–0.78) than at 7B, but catch at most a quarter of texts.
+  - Back-translation recovers Spanglish → English well and Hinglish poorly, the
+    same pattern as at 1.5B and 7B. Hinglish doesn't improve steadily with size
+    (0.54, 0.73, 0.69 for 1.5B, 7B, 14B).
+  - The 21-language pool is worse than the 5-language pool in every direction.
+    Each extra language gives human texts another chance to score high, which
+    raises the detection threshold from 3.00 to 3.19. The best language is
+    always the true source language, then close relatives in the same script
+    (Portuguese and Italian for Spanish, romanized Urdu for Hinglish).
+  - Spanglish → Spanish is a small subset (12–42 rewritten texts), so its
+    numbers are noisy (detected sd up to ±0.21).
+
+  Not run at 14B: Unigram, X-SIR and SIR-m; the FLORES monolingual control; NLLB
+  and Aya; the attack into German, Turkish and Chinese; and the text-quality
+  measures. All of those are 7B only. The paper reports 14B in tab:detect,
+  tab:kgw and the wide-pool paragraph.
+
+✻ Sautéed for 33s · done 1:04 PM
+
+❯ run these                                                                     
+
+● Starting by checking how the 7B runs were launched, so the 14B runs reuse the
+  same scripts.
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● The 14B runs are large, so I'm checking which scripts can handle the 14B model
+  and the 6-hour job limit before submitting anything.
+
+  Ran 4 shell commands (ctrl+o to expand)
+
+● Every script can resume from where it stopped, so jobs over 6 hours can be
+  split into two chained runs. Next I'll check whether the NLLB, Aya,
+  third-language and quality scripts name their outputs in a way that ties them
+  to 7B. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● quality.py is hard-wired to 7B, so I'll add a model-size option to it. Reading
+  the parts that need changing:
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+● Now checking how the third-language scorer picks the detector model, and that
+  the X-SIR word mapping isn't tied to 7B:
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● Same tokenizer and vocabulary, so the X-SIR/SIR-m mappings carry over to 14B.
+  Checking how the 7B third-language scoring was launched:
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● The 14B model has the same vocabulary as 7B, so all the watermark configs and
+  mappings work unchanged. To size the FLORES jobs, I'm comparing per-text
+  generation speed between 7B and 14B:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● 14B is about 1.75× slower per text, so FLORES generation (~5.5 h) and its
+  back-translation (~6.5 h) each get split into two chained jobs that resume
+  where the first stopped. Writing the launcher:
+
+● Write(experiments/run_14b.sh)
+  ⎿  Wrote 87 lines to experiments/run_14b.sh
+      1 #!/bin/bash
+      2 # 14B counterparts of the 7B-only experiments, for replicate <rep
+        > (0 = seed 42 / original keys; 1, 2 = configs/rep<rep>/):
+      3 #   - Unigram, X-SIR, SIR-m on the code-switched data (KGW 14B al
+        ready exists: run_replicate.sh)
+      4 #   - FLORES monolingual control, all four watermarks; then the N
+        LLB translator on it
+      5 #   - Aya-Expanse-8B as translator on the 14B code-switched outpu
+        ts, all four watermarks
+      6 #   - replicate 0 only (as at 7B): one-step attack into de/tr/zh,
+     … +82 lines (~6 KB) (ctrl+o to expand)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Dry run looks right. One bug: the third-language scoring submission bypasses
+  dry-run mode (it tried to submit for real and Slurm rejected the fake
+  dependency, so nothing was queued). Fixing that:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Now registering the new 14B runs in the replicate scorer so they get scored
+  and averaged like the 7B ones:
+
+● Update(experiments/replicates.py)
+  ⎿  Added 12 lines
+      46      out['14b'] = dict(model=M['14b'], method='kgw', gen=gen, st
+          eam=[f'steam_{g}' for g in gen])
+      47      out['14b_wide'] = dict(model=M['14b'], method='kgw', gen=ge
+          n,
+      48                             steam=[f'steam_{g}' for g in gen] +
+          [f'steam_{d}_14b{R}_wide{h}_cuda' for d in CS for h in 'AB'])
+      49 +    # 14B counterparts of the 7B runs (experiments/run_14b.sh);
+         + KGW code-switched is '14b' above                              
+      50 +    for m in ('kgw', 'unigram', 'xsir', 'sirm'):               
+      51 +        sfx = '' if m == 'kgw' else f'_{m}'                    
+      52 +        if m != 'kgw':                                         
+      53 +            gen = [f'{d}_14b{sfx}{R}_cuda' for d in CS]        
+      54 +            out[f'14b{sfx}'] = dict(model=M['14b'], method=m, g
+         +en=gen, steam=[f'steam_{g}' for g in gen])                     
+      55 +        aya = [f'{d}_14b{sfx}{R}_aya_cuda' for d in CS]        
+      56 +        out[f'14b{sfx}_aya'] = dict(model=M['14b'], method=m, g
+         +en=aya, steam=[f'steam_{g}' for g in aya])                     
+      57 +        g = f'flores_mono_14b{sfx}{R}_cuda'                    
+      58 +        out[f'flores_14b{sfx}'] = dict(model=M['14b'], method=m
+         +, gen=[g], steam=[f'steam_{g}'])                               
+      59 +        g = f'flores_mono_14b{sfx}{R}_nllb_cuda'               
+      60 +        out[f'flores_14b{sfx}_nllb'] = dict(model=M['14b'], met
+         +hod=m, gen=[g], steam=[f'steam_{g}'])                          
+      61      return out
+      62 
+      63 
+
+  Ran 1 shell command (ctrl+o to expand)
+● Dry runs passed for all three replicates (31, 25 and 25 jobs), so I'm
+  submitting replicates 0 and 1 now to stay under Slurm's 64-job limit.
+  Replicate 2 and the final scoring will follow once replicate 0 finishes. 
+  · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● All 57 jobs are queued. Checking that they're waiting for GPUs and not stuck
+  on a dependency error:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● The jobs without a dependency are blocked by a maintenance reservation.
+  Checking its window:
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● All L40S nodes are already draining for the monthly maintenance (Dec 15,
+  00:00–21:00), so nothing can start before tomorrow evening. Recording the
+  queued work in CLAUDE.md for the other session:
+
+  Read 1 file, ran 1 shell command (ctrl+o to expand)
+
+● Update(CLAUDE.md)
+  ⎿  Added 1 line, removed 1 line
+      21  2. **Aya on replicates 1 and 2**: DONE, in the summary. The aut
+          hor removed the Aya section from the paper; it remains in REPOR
+          T §6.8.
+      22  3. **One-step attack into a third language** (German, Turkish,
+          Chinese; all four methods, 7B, seed 42): DONE, results in REPOR
+          T §6.9 and `results/replicates/third_lang_r0.json`. In the pape
+          r as Table `tab:third` (seed 42 only). To replicate over seeds,
+           rerun `experiments/third_lang.py` with `WM_SEED`/`WM_CONFIG_DI
+          R` set and the `_r<r>` generation stems.
+      23  4. **Text quality**: DONE. `experiments/quality.py` (unwatermar
+          ked 7B baselines `results/nowm_*_7b_cuda.jsonl`, seed 42 only)
+          → `results/quality/quality_7b.{json,md}`. In the paper as §`sec
+          :res-quality` and Table `tab:quality`; not yet in REPORT.md. Ca
+          veats: word-based measures (distinct-2, loops, code-mixing) onl
+          y work on Latin script; the multilingual encoder handles romani
+          zed Hinglish poorly; the oracle's Hinglish perplexity is uninfo
+          rmative.
+      24 -5. No jobs are queued as of 2026-12-14.                        
+      24 +5. **14B counterparts of the 7B-only experiments** (queued 2026
+         +-12-14, `experiments/run_14b.sh <rep>`): Unigram/X-SIR/SIR-m on
+         + the code-switched data, FLORES with all four watermarks (gener
+         +ation and STEAM split into two chained 6-h jobs that resume), N
+         +LLB on 14B FLORES, Aya on 14B code-switched outputs, all for 3 
+         +replicates; replicate 0 only: one-step attack into de/tr/zh wit
+         +h the 14B translator (`results/replicates/third_lang_14b_r0.jso
+         +n`) and text quality (`quality.py --size 14b` → `results/qualit
+         +y/quality_14b.*`). Replicates 0 and 1 were submitted directly (
+         +job ids in `results/replicates/r14_jobs_r{0,1}.txt`); CPU job `
+         +r14_finish` (`experiments/r14_finish.sh`) submits replicate 2 a
+         +nd the final `r14_score` job (rescoring, `replicates.py summari
+         +ze`, 14B quality) once replicate 0 finishes, because of the 64-
+         +job queue limit. New runs are registered in `experiments/replic
+         +ates.py` (`14b_unigram`, `14b_xsir`, `14b_sirm`, `14b*_aya`, `f
+         +lores_14b*`, `flores_14b*_nllb`). Nothing could start before th
+         +e cluster maintenance (2026-12-15 00:00–21:00); expected to fin
+         +ish around 2026-12-20 (about 220 GPU-hours at 2 GPUs). Results 
+         +are not yet in REPORT.md or the paper.                         
+      25 
+      26  Only one session should run or rescore experiments; paper-revis
+          ion sessions should only read results.
+      27 
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● I've queued all the missing 14B experiments, but none can start until the
+  cluster's monthly maintenance ends at 21:00 tomorrow (Dec 15). Every L40S node
+  is already draining for it. After that, the whole set takes about 220
+  GPU-hours, so at my 2-GPU limit it should finish around Dec 20.
+
+  What's queued, with the same settings as the 7B runs:
+  - Unigram, X-SIR and SIR-m on the code-switched data: generation, translation
+    attack and 5-language back-translation.
+  - FLORES with all four watermarks: these jobs take about 5.5 h to generate and
+    6.5 h to back-translate at 14B, near the 6-hour job limit. Each step is
+    split into two chained jobs, and the second continues from where the first
+    stopped.
+  - NLLB as translator on the 14B FLORES outputs.
+  - Aya as translator on the 14B code-switched outputs, all four watermarks.
+  - First seed only, as at 7B:
+    - the attack into German, Turkish and Chinese, with Qwen-14B as the
+      translator
+    - unwatermarked 14B outputs and the text-quality scores
+
+  Everything except the first-seed-only items runs for all three seeds.
+  Replicates 0 and 1 are queued now (56 jobs). Replicate 2 would push the queue
+  past Slurm's 64-job limit, so a small CPU job submits it once replicate 0
+  finishes. It also submits the final scoring job, which rebuilds
+  results/replicates/summary.md and writes results/quality/quality_14b.md.
+  Results arrive in order: replicate 0 first (roughly Dec 17), then 1, then 2.
+
+  Code changes:
+  - New launcher experiments/run_14b.sh, plus experiments/r14_finish.sh for the
+    delayed submission.
+  - quality.py has a new --size option. 7B remains the default, so the existing
+    7B outputs are unchanged.
+  - replicates.py now lists the 17 new 14B runs.
+  - CLAUDE.md and experiments/gluecos_mt_report.md record the jobs and commands.
+
+  Nothing has run yet, so this is untested on a GPU at 14B. The jobs reuse the
+  7B scripts, and dry runs printed the expected commands. Before writing
+  anything up, I'll check the first logs after maintenance, since 14B is the
+  larger model and the most likely to run out of memory.
+
+  If you want to cut the cost, replicate 2 can be dropped by cancelling the
+  r14_finish job; scoring then also needs launching by hand.
+
+✻ Sautéed for 5m 27s · done 1:10 PM
+
+❯ cancel these i will move to another machine                                   
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● All 57 are cancelled. Updating CLAUDE.md so the other session doesn't wait for
+  them:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● I cancelled all 57 of the 14B jobs; your queue is empty. None had started,
+  because the nodes were already draining for maintenance, so no partial outputs
+  need cleaning up.
+
+  The prepared work is still in the repo for the other machine:
+  - experiments/run_14b.sh holds every command. It submits through Slurm, but
+    DRY=1 bash experiments/run_14b.sh <rep> just prints the commands so you can
+    run them directly. Each replicate needs WM_SEED and WM_CONFIG_DIR set: seed
+    42 with configs/ for replicate 0, 43 with configs/rep1 for 1, 44 with
+    configs/rep2 for 2.
+  - experiments/replicates.py already lists the 14B runs, so score <r> and
+    summarize will pick up the outputs.
+  - quality.py --size 14b produces the 14B quality scores.
+  - CLAUDE.md item 5 now says the 14B work was not run and how to run it
+    elsewhere.
+  - Cost: about 70 GPU-hours per replicate on an L40S, mostly FLORES.
+
+  Before running on the new machine:
+  - The watermark configs contain absolute paths under /home/songk/...: the
+    X-SIR/SIR-m word mappings, the transform model in .venv/share/markllm/...
+    and the sentence-encoder snapshot. This is in configs/*.json and
+    configs/rep{1,2}/*.json. Update them, or recreate the same paths.
+  - Copy these over:
+    - the configs/ folder, including the rep1/rep2 mappings, so the keys match
+      the existing runs
+    - the existing 14B KGW outputs (results/*_14b*_cuda.jsonl), which the Aya
+      and third-language steps reuse
+    - results/nllb_cache/, which saves re-translating the human texts
+    - the FLORES data at ~/GLUECoS/Data/Original_Data/FLORES200/
+  - Models to download: Qwen2.5-14B-Instruct, Aya-Expanse-8B, both NLLB models,
+    paraphrase-multilingual-mpnet-base-v2 and Llama-3.1-8B, which scores
+    quality.
+  - Run KGW detection and rescoring on a GPU, not CPU. KGW green lists differ
+    between CPU and CUDA, so CPU scores won't match the existing CUDA results.
+
+✻ Brewed for 46s · done 1:11 PM

@@ -1,0 +1,15 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.95s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.27s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.62s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  1.83s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.03s/it]
+attack: 48 translations, 73s
+back-translation into en: 57 texts, 108s
+back-translation into es: 57 texts, 109s
+back-translation into hi-deva: 57 texts, 135s
+back-translation into hinglish: 57 texts, 133s
+back-translation into tr: 57 texts, 191s
+gluecos_mt_7b_ayasmoke_cuda (kgw): detection 3s
+lince_spaeng_7b_ayasmoke_cuda (kgw): detection 2s
+gluecos_mt_7b_unigram_ayasmoke_cuda (unigram): detection 0s
+lince_spaeng_7b_unigram_ayasmoke_cuda (unigram): detection 0s
+gluecos_mt_7b_xsir_ayasmoke_cuda (xsir): detection 21s
+lince_spaeng_7b_xsir_ayasmoke_cuda (xsir): detection 13s
+gluecos_mt_7b_sirm_ayasmoke_cuda (sirm): detection 17s
+lince_spaeng_7b_sirm_ayasmoke_cuda (sirm): detection 16s

@@ -1,0 +1,50 @@
+Null calibration on calibration human text (kgw scores; mean per token, nominal 0.5 for KGW):
+  en        mean 0.4846  sd 0.4998  (6979 tokens)
+  es        mean 0.4897  sd 0.4999  (10407 tokens)
+  hi-deva   mean 0.6355  sd 0.4813  (7962 tokens)
+  no human text for ['cs']: those use the default calibration
+
+Negatives: 300 held-out human texts (human_en, human_es, human_hi); 1% FPR leaves 3 false positive(s) allowed, so TPR@1% is coarse.
+
+file               condition   subset               n |   AUC        95% CI  TPR@1%  TPR z>4 | AUC_l TPR@1%_l
+-------------------------------------------------------------------------------------------------------------
+flores_mono_7b_unigram_r2_nllb_cuda wm_en       all                200 | 0.930 [0.909,0.949]   0.510    0.285 | 0.996    0.940
+flores_mono_7b_unigram_r2_nllb_cuda wm_en       in target language  199 | 0.930 [0.908,0.948]   0.508    0.281 | 0.996    0.940
+flores_mono_7b_unigram_r2_nllb_cuda wm_en       other language       1 | 1.000 [1.000,1.000]   1.000    1.000 | 1.000    1.000
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->es   all                200 | 0.319 [0.274,0.363]   0.000    0.000 | 0.513    0.020
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->es   changed            200 | 0.319 [0.274,0.363]   0.000    0.000 | 0.513    0.020
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->hi   all                200 | 0.893 [0.866,0.921]   0.065    0.005 | 0.503    0.000
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->hi   changed            200 | 0.893 [0.866,0.921]   0.065    0.005 | 0.503    0.000
+flores_mono_7b_unigram_r2_nllb_cuda wm_es       all                200 | 0.898 [0.871,0.922]   0.420    0.170 | 0.993    0.875
+flores_mono_7b_unigram_r2_nllb_cuda wm_es       in target language  200 | 0.898 [0.871,0.922]   0.420    0.170 | 0.993    0.875
+flores_mono_7b_unigram_r2_nllb_cuda wm_es->en   all                200 | 0.320 [0.277,0.364]   0.000    0.000 | 0.518    0.020
+flores_mono_7b_unigram_r2_nllb_cuda wm_es->en   changed            200 | 0.320 [0.277,0.364]   0.000    0.000 | 0.518    0.020
+flores_mono_7b_unigram_r2_nllb_cuda wm_hi       all                200 | 0.949 [0.932,0.965]   0.455    0.110 | 0.841    0.060
+flores_mono_7b_unigram_r2_nllb_cuda wm_hi       in target language  200 | 0.949 [0.932,0.965]   0.455    0.110 | 0.841    0.060
+flores_mono_7b_unigram_r2_nllb_cuda wm_hi->en   all                200 | 0.306 [0.263,0.348]   0.000    0.000 | 0.461    0.005
+flores_mono_7b_unigram_r2_nllb_cuda wm_hi->en   changed            200 | 0.306 [0.263,0.348]   0.000    0.000 | 0.461    0.005
+
+Human false-positive rate at z > 4: 0.000 (1% threshold on raw z = 3.29, on z_l = 2.28)
+
+=== STEAM-style back-translation detection ===
+gamma_l on back-translations of calibration human text: en 0.4848, es 0.4908, hi-deva 0.6374, tr 0.4872
+Negatives: 300 held-out human texts, each back-translated into 4 languages.
+Null max statistic: FPR at z=2.33 (naive 1%) 0.023, at z=4 0.000; calibrated tau* (99th pct) = 2.89
+
+file               condition   subset      n | AUC raw TPR raw | AUC max TPR@tau* |       AUC en       AUC es  AUC hi-deva       AUC tr | best language
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->es   all       200 |   0.513   0.020 |   0.951    0.470 |        0.982        0.474        0.539        0.430 | en 195, raw 3, tr 2
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->es   changed   200 |   0.513   0.020 |   0.951    0.470 |        0.982        0.474        0.539        0.430 | en 195, raw 3, tr 2
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->hi   all       200 |   0.503   0.000 |   0.898    0.265 |        0.958        0.475        0.552        0.476 | en 188, tr 7, es 4, raw 1
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->hi   changed   200 |   0.503   0.000 |   0.898    0.265 |        0.958        0.475        0.552        0.476 | en 188, tr 7, es 4, raw 1
+flores_mono_7b_unigram_r2_nllb_cuda wm_es->en   all       200 |   0.518   0.020 |   0.915    0.275 |        0.511        0.950        0.652        0.495 | es 189, raw 6, hi-deva 3, tr 2
+flores_mono_7b_unigram_r2_nllb_cuda wm_es->en   changed   200 |   0.518   0.020 |   0.915    0.275 |        0.511        0.950        0.652        0.495 | es 189, raw 6, hi-deva 3, tr 2
+flores_mono_7b_unigram_r2_nllb_cuda wm_hi->en   all       200 |   0.461   0.005 |   0.599    0.000 |        0.457        0.509        0.828        0.529 | hi-deva 77, es 54, tr 39, raw 29, en 1
+flores_mono_7b_unigram_r2_nllb_cuda wm_hi->en   changed   200 |   0.461   0.005 |   0.599    0.000 |        0.457        0.509        0.828        0.529 | hi-deva 77, es 54, tr 39, raw 29, en 1
+
+Held-out language selection (changed outputs; pick top-k on even snippets, evaluate on odd):
+file                 condition   n odd | k=1: chosen                       AUC TPR@tau | k=3: chosen                       AUC TPR@tau
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->es     100 | k=1: en                         0.976   0.590 | k=3: en,es,hi-deva              0.966   0.480
+flores_mono_7b_unigram_r2_nllb_cuda wm_en->hi     100 | k=1: en                         0.942   0.340 | k=3: en,es,hi-deva              0.919   0.260
+flores_mono_7b_unigram_r2_nllb_cuda wm_es->en     100 | k=1: es                         0.951   0.390 | k=3: es,hi-deva,en              0.938   0.190
+flores_mono_7b_unigram_r2_nllb_cuda wm_hi->en     100 | k=1: hi-deva                    0.744   0.010 | k=3: hi-deva,es,en              0.662   0.000

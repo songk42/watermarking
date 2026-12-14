@@ -1,0 +1,20 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+564 texts x 5 languages
+32/564 17s
+64/564 20s
+96/564 22s
+128/564 24s
+160/564 27s
+192/564 25s
+224/564 27s
+256/564 27s
+288/564 24s
+320/564 26s
+352/564 27s
+384/564 26s
+416/564 29s
+448/564 29s
+480/564 39s
+512/564 40s
+544/564 41s
+564/564 32s

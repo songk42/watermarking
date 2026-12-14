@@ -1,0 +1,12 @@
+replicate: sampling seed 43, watermark configs /home/songk/watermarking/configs/rep1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.36s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.47s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.50s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.05s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.20s/it]
+attack: 1012 translations, 694s
+back-translation into en: 1406 texts, 1227s
+back-translation into es: 1406 texts, 1274s
+back-translation into hi-deva: 1406 texts, 2101s
+back-translation into hinglish: 1406 texts, 2194s
+back-translation into tr: 1406 texts, 1421s
+gluecos_mt_7b_xsir_r1_aya_cuda (xsir): detection 569s
+lince_spaeng_7b_xsir_r1_aya_cuda (xsir): detection 418s
+gluecos_mt_7b_sirm_r1_aya_cuda (sirm): detection 581s
+lince_spaeng_7b_sirm_r1_aya_cuda (sirm): detection 383s

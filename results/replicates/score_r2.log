@@ -1,0 +1,33 @@
+replicate: sampling seed 44, watermark configs /orcd/home/002/songk/watermarking/configs/rep2
+Qwen/Qwen2.5-1.5B-Instruct kgw: 5774 texts, 20220 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 12s
+replicate: sampling seed 44, watermark configs /orcd/home/002/songk/watermarking/configs/rep2
+Qwen/Qwen2.5-7B-Instruct kgw: 23669 texts, 37859 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 21s
+replicate: sampling seed 44, watermark configs /orcd/home/002/songk/watermarking/configs/rep2
+Qwen/Qwen2.5-7B-Instruct unigram: 23712 texts, 0 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 13s
+replicate: sampling seed 44, watermark configs /orcd/home/002/songk/watermarking/configs/rep2
+Qwen/Qwen2.5-14B-Instruct kgw: 20312 texts, 47103 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 19s
+1.5b r2: done
+7b r2: done
+7b_aya r2: done
+flores_7b r2: done
+flores_7b_nllb r2: done
+7b_unigram r2: done
+7b_unigram_aya r2: done
+flores_7b_unigram r2: done
+flores_7b_unigram_nllb r2: done
+7b_xsir r2: done
+7b_xsir_aya r2: done
+flores_7b_xsir r2: done
+flores_7b_xsir_nllb r2: done
+7b_sirm r2: done
+Traceback (most recent call last):
+  File "/orcd/home/002/songk/watermarking/experiments/replicates.py", line 162, in <module>
+    main()
+  File "/orcd/home/002/songk/watermarking/experiments/replicates.py", line 158, in main
+    score(cli.rep, cli.device) if cli.cmd == 'score' else summarize()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/orcd/home/002/songk/watermarking/experiments/replicates.py", line 87, in score
+    subprocess.run(cmd, cwd=ROOT, env=env, check=True, stdout=log, stderr=subprocess.STDOUT)
+  File "/home/songk/.local/share/uv/python/cpython-3.11.11-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/orcd/home/002/songk/watermarking/.venv/bin/python', 'experiments/metrics.py', '--family', 'mean', '/orcd/home/002/songk/watermarking/results/gluecos_mt_7b_sirm_r2_aya_cuda.jsonl', '/orcd/home/002/songk/watermarking/results/lince_spaeng_7b_sirm_r2_aya_cuda.jsonl', '--steam', '/orcd/home/002/songk/watermarking/results/steam_gluecos_mt_7b_sirm_r2_aya_cuda.jsonl', '/orcd/home/002/songk/watermarking/results/steam_lince_spaeng_7b_sirm_r2_aya_cuda.jsonl', '--json', '/orcd/home/002/songk/watermarking/results/replicates/metrics_7b_sirm_aya_r2.json']' returned non-zero exit status 1.

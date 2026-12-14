@@ -1,0 +1,21 @@
+Qwen/Qwen2.5-7B-Instruct kgw: 5928 texts, 19773 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 9s
+Qwen/Qwen2.5-7B-Instruct unigram: 5923 texts, 0 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 4s
+1.5b r0: done
+7b r0: done
+7b_aya r0: done
+flores_7b r0: done
+flores_7b_nllb r0: done
+7b_unigram r0: done
+7b_unigram_aya r0: done
+flores_7b_unigram r0: done
+flores_7b_unigram_nllb r0: done
+7b_xsir r0: done
+7b_xsir_aya r0: done
+flores_7b_xsir r0: done
+flores_7b_xsir_nllb r0: done
+7b_sirm r0: done
+7b_sirm_aya r0: done
+flores_7b_sirm r0: done
+flores_7b_sirm_nllb r0: done
+14b r0: done
+14b_wide r0: done

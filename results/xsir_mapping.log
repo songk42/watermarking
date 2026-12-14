@@ -1,0 +1,20 @@
+new token pairs per dictionary: {'de-en': 43650, 'de-fr': 13845, 'en-de': 13757, 'en-fr': 18415, 'en-ja': 6359, 'en-zh': 13628, 'fr-de': 1377, 'fr-en': 12700, 'ja-en': 5563, 'zh-en': 13715, 'en-es': 11744, 'es-en': 10688, 'en-hi': 358, 'hi-en': 40} total 165839
+Splitted 7136 nodes into 82 clusters
+Vocabulary size: 151665
+Number of clusters: 120232
+Number of clusters with size >= 2: 6099
+Number of tokens in the cc with size >= 2: 37532
+Top 20 largest cc: [7136, 229, 218, 212, 185, 177, 132, 125, 125, 108, 107, 106, 105, 99, 98, 92, 89, 89, 87, 77]
+Top 20 largest clusters: [229, 221, 218, 212, 185, 177, 170, 166, 164, 161, 159, 157, 153, 149, 144, 139, 136, 132, 132, 128]
+Top 20 largest valid clusters: [229, 221, 218, 212, 185, 177, 170, 166, 164, 161, 159, 157, 153, 149, 144, 139, 136, 132, 132, 128]
+Vocab coverage: 24.75%
+xsir: 152064 entries (151665 real tokens)
+sirm: 152064 entries (151665 real tokens)
+      'Ġmovie'    'Ġpelícula': same dimension = True
+       'Ġfilm'    'Ġpelícula': same dimension = True
+       'Ġgood'       'Ġbueno': same dimension = True
+      'Ġhouse'        'Ġcasa': same dimension = True
+      'Ġwater'        'Ġagua': same dimension = True
+       'Ġfilm'       'Ġफिल्म': not single tokens (1, 6)
+      'Ġwater'        'Ġपानी': not single tokens (1, 4)
+      'Ġmovie'       'Ġphilm': not single tokens (1, 2)

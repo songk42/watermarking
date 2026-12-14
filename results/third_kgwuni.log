@@ -1,0 +1,9 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:07<00:22,  7.42s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:16<00:17,  8.57s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:23<00:07,  7.69s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:28<00:00,  6.57s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:28<00:00,  7.07s/it]
+translation into tr: 1182 texts, 825s
+translation into de: 1182 texts, 695s
+translation into zh: 1182 texts, 492s
+third_gluecos_mt_7b_cuda (kgw): detection 37s
+third_lince_spaeng_7b_cuda (kgw): detection 16s
+third_gluecos_mt_7b_unigram_cuda (unigram): detection 4s
+third_lince_spaeng_7b_unigram_cuda (unigram): detection 2s
