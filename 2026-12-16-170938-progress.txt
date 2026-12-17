@@ -1,0 +1,204 @@
+ ▐▛███▛█   Claude Code v2.1.350
+▝▜██████▀  Opus 5.5 with medium effort · Claude Team
+ ▝▝   ▝▝   /mmfs1/gscratch/dynamicsai/songk42/watermarking
+
+
+● The Aya results are back in the paper, using the 7B means over three seeds, in
+  the same format as the main methods table (tab:methods). The body hadn't
+  changed since I last checked it. The braces and environments balance, every
+  reference resolves, and every citation is in references.bib.
+
+  New subsection, "An independent LLM translator on CSW text (Aya)"
+  (sec:res-aya, after the NLLB subsection), with Table tab:aya. It covers all
+  four watermarks under the attack, the STEAM maximum and the single chosen
+  language. It makes three points:
+  - Aya translates far more faithfully. Asked for Hinglish, it rewrites all 141
+    English texts, against 60–72 for Qwen.
+  - The Qwen conclusions hold:
+    - A faithful translation erases KGW at least as well: English → Hinglish
+      falls to 0.54, against 0.72 with Qwen.
+    - SIR-m keeps 0.83–0.85 on translations into English, so the semantic
+      watermarks' robustness isn't an artifact of the generator translating its
+      own text.
+  - Back-translation: Spanglish is still recovered (0.95 / 58%) and Hinglish
+    still isn't with KGW (0.61 / 2%). Unigram does better on Hinglish (0.82 /
+    24%).
+
+  Smaller edits so Aya is described consistently:
+  - Abstract, contributions and threat model now list three translators instead
+    of two.
+  - tab:runs has a sixth row for Aya, and the text around it is updated.
+  - Setup describes the Aya attack and back-translation, including the block on
+    Devanagari output for Hinglish.
+  - Discussion adds one sentence: on the code-switched data, swapping in Aya
+    changed little.
+  - The commented-out Translators limitation no longer says the Aya experiment
+    is "in progress".
+
+  Two things to check:
+  - dang2024aya is one of the references I added earlier that you haven't
+    checked yet. It's now cited in the setup section, not only in a comment.
+  - 14B Aya results exist, but I left them out: no other 14B result besides KGW
+    is in the paper yet.
+
+  I've saved this version as my last-seen copy and updated CLAUDE.md.
+
+✻ Crunched for 2m 17s · done 2:51 PM
+
+※ recap: Goal: test whether LLM watermarks survive translation of Hinglish and Spanglish text; I just added the Aya translator results back into the paper. Next: once the 7B 21-language back-translation jobs finish, I'll report their results.
+  ⎿  Referenced file ../../../../home/songk42/.claude/projects/-mmfs1-gscratch-d
+     ynamicsai-songk42-watermarking/memory/diff-paper-before-editing.md
+  ⎿  Referenced file experiments/run_7b_wide.sh
+  ⎿  Referenced file REPORT.md
+  ⎿  Referenced file experiments/cluster.sh
+  ⎿  Referenced file experiments/check_setup.py
+
+● Task "Wait for all 7B wide jobs and scoring" still running in background
+
+∷ Compacted while idle, before the prompt cache expired · turn off with 
+  "idleCompaction": false in settings.json
+
+● Background shell command didn't finish before the previous session ended
+
+❯ progress                                                                      
+
+  Ran 3 shell commands · 1 failed (ctrl+o to expand)
+
+● The 7B weights were never downloaded: I fetched only Qwen 7B's config files
+  during setup, so every job failed at model load. I'll check quota, download
+  the weights (~15 GB), and resubmit.
+
+  Ran 4 shell commands (ctrl+o to expand)
+
+● The weights are in place (15.2 GB). Now I'll cancel the stalled w7 jobs and
+  resubmit them.
+
+  Ran 4 shell commands · 1 failed (ctrl+o to expand)
+
+● The 7B wide-pool run has no results yet. All 48 jobs failed or stalled, so I
+  resubmitted them.
+
+  What went wrong: during setup I downloaded only the config and tokenizer files
+  for Qwen2.5-7B, not the weights. The first six jobs to start each crashed
+  within minutes, the other 42 were still queued, and the scoring job could
+  never start.
+
+  Fix:
+  - Weights: downloaded the 7B weights (15.2 GB) to the shared Hugging Face
+    cache in gscratch, which has room (84% used).
+  - Queue: cancelled the 43 stuck jobs and moved the crash logs to
+    results/replicates/failed_w7/.
+  - Resubmitted: all 48 jobs. Their ids are in
+    results/replicates/w7_jobs_r{0,1,2}.txt, and the new scoring job
+    is 44270663.
+
+  Now: nothing is running yet. 30 jobs are waiting on the stf account's CPU
+  limit and 18 on priority. Once they start, each takes roughly 10–40 minutes on
+  an L40S, so finish time depends on the queue. A background watcher will tell
+  me when they're done, and I'll report the results then.
+
+  The 1.5B weights are also missing in the same way. Nothing queued uses them,
+  but a 1.5B rerun would need them downloaded first.
+
+✻ Churned for 6m 6s · done 4:53 PM
+
+※ recap: We're rerunning the 21-language STEAM back-translation pool at 7B to see whether the 14B finding holds there. All 48 jobs were resubmitted after the missing model weights were downloaded, and they're waiting in the queue. Next, I'll report the results once the scoring job (44270663) finishes. (turn off recaps in /config)
+
+❯ how long will these take to run                                               
+
+  Ran 4 shell commands (ctrl+o to expand)
+
+● About 32 GPU-hours of compute in total. Wall-clock time depends on how many
+  jobs stf lets run at once, and right now that is none.
+
+  Per job: I estimated from the 7B back-translation logs, scaled from their 5
+  languages to 8 per half.
+
+  ┌────────────────────────────┬────────────┬──────┬───────────┐
+  │            Data            │  Per job   │ Jobs │ GPU-hours │
+  ├────────────────────────────┼────────────┼──────┼───────────┤
+  │ Hinglish (gluecos_mt)      │ 35–55 min  │ 24   │ ~18       │
+  ├────────────────────────────┼────────────┼──────┼───────────┤
+  │ Spanglish (lince_spaeng)   │ 20–35 min  │ 24   │ ~11       │
+  ├────────────────────────────┼────────────┼──────┼───────────┤
+  │ Scoring (after all finish) │ ~15–30 min │ 1    │ —         │
+  └────────────────────────────┴────────────┴──────┴───────────┘
+
+  Half B (vi sw bn mr ur ur-roman fr ja) will run slower than half A, as it did
+  at 14B (103 vs 78 min). The X-SIR and SIR-m jobs run about 40% slower than KGW
+  and Unigram.
+
+  Wall clock: all 48 jobs are still pending.
+  - 30 are held by AssocGrpCpuLimit: the stf account is at its CPU cap, with
+    other users running about 1,900 CPUs.
+  - The other 18 are waiting on priority.
+
+  ┌─────────────────────────────┬────────────────────────┐
+  │    Jobs running at once     │       Wall clock       │
+  ├─────────────────────────────┼────────────────────────┤
+  │ 8–10                        │ 4–5 hours              │
+  ├─────────────────────────────┼────────────────────────┤
+  │ All 48                      │ about 1.5 hours        │
+  ├─────────────────────────────┼────────────────────────┤
+  │ Few, with a long queue wait │ overnight is realistic │
+  └─────────────────────────────┴────────────────────────┘
+
+  If stf stays congested, I could move the jobs to the preemptible ckpt-g2
+  partition, which often starts sooner. A preempted job would restart from
+  scratch, but at under an hour each that costs little.
+
+  Want me to move the 48 queued jobs to the preemptible ckpt-g2 partition?
+
+✻ Baked for 30s · done 5:06 PM
+
+❯ yes                                                                           
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+❯ what if i want to run these jobs on a different machine                       
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● Background command "Move pending jobs to ckpt-g2" completed (exit code 0)
+
+● Moving the jobs to the checkpoint partition hit a QoS error; trying it with
+  the checkpoint account.
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● The 48 jobs are now on the preemptible ckpt-g2 partition. The scheduler hasn't
+  assessed them yet (reason "None"); the scoring job is still waiting on them.
+
+  Moving a queued job needed account ckpt-stf and QoS ckpt-gpu, not just the
+  partition. If one is preempted, Slurm requeues it, and the back-translation
+  continues from its partial output file.
+
+  Running them on a different machine is straightforward, because these jobs
+  only back-translate. Only the scoring step at the end needs klone's L40S.
+
+  1. Copy over:
+     - the code, configs/, and requirements.txt
+     - the eight inputs results/{gluecos_mt,lince_spaeng}_7b{,_unigram,_xsir,_si
+       rm}{,_r1,_r2}_cuda.jsonl
+     - the X-SIR transform model, if the jobs load the watermark (they do)
+  2. Set up the environment: run experiments/setup_env.sh, which pins the
+     Python, package and MarkLLM versions. Download Qwen2.5-7B-Instruct and
+     paraphrase-multilingual-mpnet-base-v2 into that machine's HF_HOME.
+  3. Fix the paths: configs/{,rep1/,rep2/}{xsir,sirm}.json contain absolute
+     /mmfs1/... paths. Change them on the new machine.
+  4. Run the jobs: use run_7b_wide.sh <rep>, with GPU_SBATCH set to that
+     cluster's Slurm flags. With no Slurm, run the 16 steam.py commands per
+     replicate directly (DRY=1 experiments/run_7b_wide.sh 0 prints them).
+  5. Score on klone: copy the steam_*_wide{A,B}_cuda.jsonl outputs back and run
+     the replicates.py score … --only …_wide step on an L40S here. KGW green
+     lists depend on the GPU model, so KGW scores computed elsewhere are wrong.
+     Unigram, X-SIR and SIR-m don't have this problem.
+
+  One caveat: greedy back-translation can differ slightly between GPU types. The
+  16 new languages would come from a different GPU than the five already in the
+  pool. That is a small inconsistency, not a correctness problem.
+
+  Which machine did you have in mind? If it has a GPU free now, it is probably
+  faster than waiting on ckpt-g2.
+
+✻ Worked for 2m 7s · done 5:09 PM

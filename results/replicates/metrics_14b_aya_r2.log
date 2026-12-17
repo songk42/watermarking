@@ -1,0 +1,58 @@
+Null calibration on calibration human text (kgw scores; mean per token, nominal 0.5 for KGW):
+  cs        mean 0.4962  sd 0.5000  (6743 tokens)
+  en        mean 0.5110  sd 0.4999  (6675 tokens)
+  hinglish  mean 0.4980  sd 0.5000  (8893 tokens)
+  no human text for ['es', 'hi-deva']: those use the default calibration
+
+Negatives: 196 held-out human texts (human_cs, human_en, human_hi); 1% FPR leaves 1 false positive(s) allowed, so TPR@1% is coarse.
+
+file               condition   subset               n |   AUC        95% CI  TPR@1%  TPR z>4 | AUC_l TPR@1%_l
+-------------------------------------------------------------------------------------------------------------
+gluecos_mt_14b_r2_aya_cuda wm_en       all                141 | 0.995 [0.988,0.999]   0.936    0.773 | 0.994    0.943
+gluecos_mt_14b_r2_aya_cuda wm_en->hi   all                141 | 0.534 [0.472,0.594]   0.000    0.000 | 0.558    0.000
+gluecos_mt_14b_r2_aya_cuda wm_en->hi   changed            141 | 0.534 [0.472,0.594]   0.000    0.000 | 0.558    0.000
+gluecos_mt_14b_r2_aya_cuda wm_hi       all                141 | 0.999 [0.998,1.000]   0.965    0.872 | 0.999    0.972
+gluecos_mt_14b_r2_aya_cuda wm_hi       is code-switched   135 | 0.999 [0.998,1.000]   0.970    0.881 | 0.999    0.970
+gluecos_mt_14b_r2_aya_cuda wm_hi       not code-switched    6 | 0.998 [0.993,1.000]   0.833    0.667 | 0.999    1.000
+gluecos_mt_14b_r2_aya_cuda wm_hi->en   all                141 | 0.628 [0.568,0.688]   0.007    0.000 | 0.591    0.007
+gluecos_mt_14b_r2_aya_cuda wm_hi->en   changed            139 | 0.625 [0.564,0.678]   0.000    0.000 | 0.587    0.000
+gluecos_mt_14b_r2_aya_cuda wm_hi->en   copied               2 | 0.867 [0.704,1.000]   0.500    0.000 | 0.839    0.500
+lince_spaeng_14b_r2_aya_cuda wm_cs       all                112 | 1.000 [1.000,1.000]   1.000    0.973 | 1.000    1.000
+lince_spaeng_14b_r2_aya_cuda wm_cs       is code-switched    39 | 1.000 [1.000,1.000]   1.000    0.974 | 1.000    1.000
+lince_spaeng_14b_r2_aya_cuda wm_cs       not code-switched   73 | 1.000 [1.000,1.000]   1.000    0.973 | 1.000    1.000
+lince_spaeng_14b_r2_aya_cuda wm_cs->en   all                112 | 0.795 [0.739,0.845]   0.125    0.080 | 0.751    0.125
+lince_spaeng_14b_r2_aya_cuda wm_cs->en   changed            101 | 0.773 [0.715,0.832]   0.059    0.010 | 0.724    0.059
+lince_spaeng_14b_r2_aya_cuda wm_cs->en   copied              11 | 0.996 [0.988,1.000]   0.727    0.727 | 0.995    0.727
+lince_spaeng_14b_r2_aya_cuda wm_cs->es   all                112 | 0.934 [0.900,0.964]   0.607    0.286 | 0.937    0.670
+lince_spaeng_14b_r2_aya_cuda wm_cs->es   changed             37 | 0.814 [0.729,0.887]   0.216    0.081 | 0.821    0.243
+lince_spaeng_14b_r2_aya_cuda wm_cs->es   copied              75 | 0.994 [0.987,0.998]   0.800    0.387 | 0.994    0.880
+lince_spaeng_14b_r2_aya_cuda wm_en       all                112 | 1.000 [0.999,1.000]   0.991    0.955 | 1.000    0.991
+lince_spaeng_14b_r2_aya_cuda wm_es       all                112 | 0.995 [0.988,1.000]   0.929    0.714 | 0.996    0.946
+
+Human false-positive rate at z > 4: 0.000 (1% threshold on raw z = 2.89, on z_l = 2.66)
+
+=== STEAM-style back-translation detection ===
+gamma_l on back-translations of calibration human text: en 0.5085, es 0.5002, hi-deva 0.5242, hinglish 0.5078, tr 0.5035
+Negatives: 196 held-out human texts, each back-translated into 5 languages.
+Null max statistic: FPR at z=2.33 (naive 1%) 0.056, at z=4 0.000; calibrated tau* (99th pct) = 3.18
+
+file               condition   subset      n | AUC raw TPR raw | AUC max TPR@tau* |       AUC en       AUC es  AUC hi-deva AUC hinglish       AUC tr | best language
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+gluecos_mt_14b_r2_aya_cuda wm_en->hi   all       141 |   0.558   0.000 |   0.617    0.057 |        0.767        0.505        0.458        0.501        0.418 | en 82, raw 20, es 14, tr 10, hi-deva 8, hinglish 7
+gluecos_mt_14b_r2_aya_cuda wm_en->hi   changed   141 |   0.558   0.000 |   0.617    0.057 |        0.767        0.505        0.458        0.501        0.418 | en 82, raw 20, es 14, tr 10, hi-deva 8, hinglish 7
+gluecos_mt_14b_r2_aya_cuda wm_hi->en   all       141 |   0.591   0.007 |   0.558    0.000 |        0.540        0.455        0.564        0.566        0.504 | hinglish 29, hi-deva 27, en 25, raw 21, tr 21, es 18
+gluecos_mt_14b_r2_aya_cuda wm_hi->en   changed   139 |   0.587   0.000 |   0.554    0.000 |        0.536        0.455        0.566        0.565        0.501 | hinglish 28, hi-deva 27, en 25, tr 21, raw 20, es 18
+gluecos_mt_14b_r2_aya_cuda wm_hi->en   copied      2 |   0.839   0.500 |   0.827    0.000 |        0.827        0.449        0.449        0.671        0.712 | raw 1, hinglish 1
+lince_spaeng_14b_r2_aya_cuda wm_cs->en   all       112 |   0.751   0.125 |   0.926    0.366 |        0.698        0.896        0.553        0.584        0.461 | es 78, en 16, raw 14, tr 3, hinglish 1
+lince_spaeng_14b_r2_aya_cuda wm_cs->en   changed   101 |   0.724   0.059 |   0.920    0.327 |        0.667        0.921        0.561        0.581        0.472 | es 77, en 12, raw 8, tr 3, hinglish 1
+lince_spaeng_14b_r2_aya_cuda wm_cs->en   copied     11 |   0.995   0.727 |   0.985    0.727 |        0.977        0.669        0.481        0.611        0.352 | raw 6, en 4, es 1
+lince_spaeng_14b_r2_aya_cuda wm_cs->es   all       112 |   0.937   0.670 |   0.941    0.580 |        0.686        0.914        0.514        0.572        0.463 | raw 77, en 23, es 12
+lince_spaeng_14b_r2_aya_cuda wm_cs->es   changed    37 |   0.821   0.243 |   0.858    0.270 |        0.831        0.771        0.491        0.497        0.433 | en 21, raw 15, es 1
+lince_spaeng_14b_r2_aya_cuda wm_cs->es   copied     75 |   0.994   0.880 |   0.983    0.733 |        0.615        0.984        0.526        0.609        0.479 | raw 62, es 11, en 2
+
+Held-out language selection (changed outputs; pick top-k on even snippets, evaluate on odd):
+file                 condition   n odd | k=1: chosen                       AUC TPR@tau | k=3: chosen                       AUC TPR@tau
+gluecos_mt_14b_r2_aya_cuda wm_en->hi      70 | k=1: en                         0.726   0.086 | k=3: en,hinglish,es             0.657   0.071
+gluecos_mt_14b_r2_aya_cuda wm_hi->en      68 | k=1: hi-deva                    0.626   0.000 | k=3: hi-deva,en,hinglish        0.650   0.000
+lince_spaeng_14b_r2_aya_cuda wm_cs->en      50 | k=1: es                         0.957   0.300 | k=3: es,en,hinglish             0.946   0.320
+lince_spaeng_14b_r2_aya_cuda wm_cs->es      21 | k=1: en                         0.956   0.524 | k=3: en,es,hinglish             0.905   0.333

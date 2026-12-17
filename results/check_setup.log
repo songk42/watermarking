@@ -1,0 +1,21 @@
+NVIDIA L40S
+HF_HOME=/mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface
+ok    GLUECoS MT_EN_HI: 141 snippets match results/gluecos_mt_14b_cuda.jsonl
+ok    LinCE spaeng: 112 snippets match results/lince_spaeng_14b_cuda.jsonl
+ok    FLORES-200: 200 articles match results/flores_mono_7b_cuda.jsonl
+ok    Qwen/Qwen2.5-14B-Instruct: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/snapshots/cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8
+ok    Qwen/Qwen2.5-7B-Instruct: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28
+ok    Qwen/Qwen2.5-1.5B-Instruct: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct/snapshots/989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+ok    facebook/nllb-200-distilled-1.3B: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--facebook--nllb-200-distilled-1.3B/snapshots/7be3e24664b38ce1cac29b8aeed6911aa0cf0576
+ok    facebook/nllb-200-distilled-600M: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--facebook--nllb-200-distilled-600M/snapshots/f8d333a098d19b4fd9a8b18f94170487ad3f821d
+ok    sentence-transformers/paraphrase-multilingual-mpnet-base-v2: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--sentence-transformers--paraphrase-multilingual-mpnet-base-v2/snapshots/4328cf26390c98c5e3c738b4460a05b95f4911f5
+ok    CohereLabs/aya-expanse-8b: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--CohereLabs--aya-expanse-8b/snapshots/5062468bf9bc0c6035fd64e06274333ec127d980
+ok    meta-llama/Llama-3.1-8B: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b
+ok    KGW configs/kgw.json on gluecos_mt_14b_cuda: max |z - stored z| = 0 over 12 texts
+ok    KGW configs/rep1/kgw.json on gluecos_mt_14b_r1_cuda: max |z - stored z| = 0 over 12 texts
+ok    Unigram configs/unigram.json on gluecos_mt_7b_unigram_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/xsir.json on gluecos_mt_7b_xsir_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/sirm.json on gluecos_mt_7b_sirm_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/rep1/xsir.json on gluecos_mt_7b_xsir_r1_cuda: max |z - stored z| = 0 over 12 texts
+
+all checks passed

@@ -456,7 +456,13 @@ Outputs that actually changed; raw-z AUC / TPR@1%:
 | English → Hinglish | 0.70 → 0.67 | 14% → 9% | **en 0.75**, hinglish 0.70, ur-roman 0.63 |
 
 - **Every extra unrelated language adds null mass and almost no signal.** τ* rises from 2.90 to 3.12. At the naive 2.33, the null max now flags 16.8% of human texts.
-- **The best candidate is always the true source language, then its closest relatives in the same script.** Portuguese and Italian rank next for Spanish, and Roman Urdu for Hinglish. Perso-Arabic Urdu (0.59), Marathi and Bengali do worse, because KGW keys on tokens.
+- **The best candidate is the language the text was in before the attack. Related languages help only when they share its script and vocabulary.** These are mean AUCs for each single language over the three seeds, on changed outputs (the table above is seed 42).
+  - The pre-attack language is best on average in every direction. It is also best in 11 of the 12 direction–seed pairs; the exception is Spanglish → Spanish (13–18 texts), where English wins in seed 44.
+  - **Spanglish → English:** Spanish 0.94, then Portuguese 0.73 and Italian 0.67. French reaches only 0.57.
+  - **Hinglish → English:** Hinglish 0.69, then romanized Urdu 0.65 (nearly the same spoken language, in the same Latin script). Hindi in Devanagari, the same language in another script, reaches 0.54, as does Urdu in Perso-Arabic script; no better than unrelated languages.
+  - **English → Hinglish:** English 0.78. Its relatives German (0.52) and French (0.48) are at chance, and no other language exceeds 0.61.
+  - Back-translation recovers KGW only when it reproduces the generator's token pairs, so a shared script and shared words matter, not language family.
+  - **This differs from STEAM's premise.** STEAM's Bayesian search over 126 languages assumes typologically similar languages score alike. Mohamed & Gubri (2025, their Table 4) report AUC 0.96–0.97 with the source language removed from the pool, crediting "linguistically similar languages". Our best substitutes reach 0.61–0.73. Their setting differs (Aya-23 8B, English sources, 20 of 126 languages evaluated, no exclusion of near-copies), so the cause of the gap is untested.
 - **Choosing one language on held-out snippets beats the max.** Spanglish→English back into Spanish reaches AUC 0.94 and 57% TPR, against 0.86 / 34% for the 21-language max. The watermark owner knows the generation language, so this choice is realistic.
 
 ### 6.5 Watermarking methods compared (7B)

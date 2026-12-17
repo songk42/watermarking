@@ -1,0 +1,60 @@
+Null calibration on calibration human text (kgw scores; mean per token, nominal 0.5 for KGW):
+  cs        mean 0.5046  sd 0.5000  (5638 tokens)
+  en        mean 0.4998  sd 0.5000  (4948 tokens)
+  hinglish  mean 0.5419  sd 0.4982  (6498 tokens)
+  no human text for ['es', 'hi-deva']: those use the default calibration
+
+Negatives: 196 held-out human texts (human_cs, human_en, human_hi); 1% FPR leaves 1 false positive(s) allowed, so TPR@1% is coarse.
+
+file               condition   subset               n |   AUC        95% CI  TPR@1%  TPR z>4 | AUC_l TPR@1%_l
+-------------------------------------------------------------------------------------------------------------
+gluecos_mt_14b_unigram_r1_cuda wm_en       all                141 | 0.989 [0.981,0.995]   0.879    0.277 | 0.995    0.887
+gluecos_mt_14b_unigram_r1_cuda wm_en->hi   all                141 | 0.756 [0.706,0.803]   0.156    0.028 | 0.633    0.085
+gluecos_mt_14b_unigram_r1_cuda wm_en->hi   changed            129 | 0.739 [0.687,0.792]   0.132    0.016 | 0.605    0.054
+gluecos_mt_14b_unigram_r1_cuda wm_en->hi   copied              12 | 0.935 [0.855,0.988]   0.417    0.167 | 0.927    0.417
+gluecos_mt_14b_unigram_r1_cuda wm_hi       all                141 | 0.998 [0.994,1.000]   0.972    0.816 | 0.994    0.950
+gluecos_mt_14b_unigram_r1_cuda wm_hi       is code-switched   136 | 0.998 [0.994,1.000]   0.971    0.824 | 0.994    0.949
+gluecos_mt_14b_unigram_r1_cuda wm_hi       not code-switched    5 | 1.000 [1.000,1.000]   1.000    0.600 | 1.000    1.000
+gluecos_mt_14b_unigram_r1_cuda wm_hi->en   all                141 | 0.693 [0.634,0.748]   0.113    0.014 | 0.773    0.128
+gluecos_mt_14b_unigram_r1_cuda wm_hi->en   changed            135 | 0.682 [0.623,0.738]   0.081    0.007 | 0.763    0.096
+gluecos_mt_14b_unigram_r1_cuda wm_hi->en   copied               6 | 0.954 [0.850,1.000]   0.833    0.167 | 0.977    0.833
+lince_spaeng_14b_unigram_r1_cuda wm_cs       all                112 | 1.000 [0.999,1.000]   0.991    0.821 | 1.000    0.991
+lince_spaeng_14b_unigram_r1_cuda wm_cs       is code-switched    47 | 1.000 [0.998,1.000]   1.000    0.766 | 1.000    1.000
+lince_spaeng_14b_unigram_r1_cuda wm_cs       not code-switched   65 | 1.000 [0.999,1.000]   0.985    0.862 | 1.000    0.985
+lince_spaeng_14b_unigram_r1_cuda wm_cs->en   all                112 | 0.804 [0.748,0.851]   0.304    0.054 | 0.858    0.348
+lince_spaeng_14b_unigram_r1_cuda wm_cs->en   changed            102 | 0.787 [0.730,0.840]   0.245    0.029 | 0.845    0.294
+lince_spaeng_14b_unigram_r1_cuda wm_cs->en   copied              10 | 0.979 [0.936,1.000]   0.900    0.300 | 0.988    0.900
+lince_spaeng_14b_unigram_r1_cuda wm_cs->es   all                112 | 0.928 [0.888,0.961]   0.777    0.375 | 0.943    0.795
+lince_spaeng_14b_unigram_r1_cuda wm_cs->es   changed             29 | 0.730 [0.601,0.842]   0.379    0.034 | 0.785    0.379
+lince_spaeng_14b_unigram_r1_cuda wm_cs->es   copied              83 | 0.997 [0.993,0.999]   0.916    0.494 | 0.999    0.940
+lince_spaeng_14b_unigram_r1_cuda wm_en       all                112 | 0.998 [0.996,1.000]   0.964    0.473 | 1.000    0.982
+lince_spaeng_14b_unigram_r1_cuda wm_es       all                112 | 0.984 [0.972,0.993]   0.812    0.223 | 0.992    0.830
+
+Human false-positive rate at z > 4: 0.000 (1% threshold on raw z = 2.51, on z_l = 2.38)
+
+=== STEAM-style back-translation detection ===
+gamma_l on back-translations of calibration human text: en 0.5063, es 0.5202, hi-deva 0.5285, hinglish 0.5339, tr 0.4715
+Negatives: 196 held-out human texts, each back-translated into 5 languages.
+Null max statistic: FPR at z=2.33 (naive 1%) 0.020, at z=4 0.000; calibrated tau* (99th pct) = 2.42
+
+file               condition   subset      n | AUC raw TPR raw | AUC max TPR@tau* |       AUC en       AUC es  AUC hi-deva AUC hinglish       AUC tr | best language
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+gluecos_mt_14b_unigram_r1_cuda wm_en->hi   all       141 |   0.633   0.085 |   0.708    0.128 |        0.783        0.465        0.538        0.655        0.497 | en 52, raw 28, hinglish 20, es 15, tr 15, hi-deva 11
+gluecos_mt_14b_unigram_r1_cuda wm_en->hi   changed   129 |   0.605   0.054 |   0.691    0.101 |        0.774        0.462        0.547        0.638        0.502 | en 51, hinglish 19, raw 19, es 15, tr 14, hi-deva 11
+gluecos_mt_14b_unigram_r1_cuda wm_en->hi   copied     12 |   0.927   0.417 |   0.896    0.417 |        0.874        0.499        0.443        0.836        0.442 | raw 9, hinglish 1, en 1, tr 1
+gluecos_mt_14b_unigram_r1_cuda wm_hi->en   all       141 |   0.773   0.128 |   0.754    0.220 |        0.762        0.467        0.534        0.805        0.566 | raw 53, hinglish 53, en 17, es 8, tr 7, hi-deva 3
+gluecos_mt_14b_unigram_r1_cuda wm_hi->en   changed   135 |   0.763   0.096 |   0.746    0.193 |        0.756        0.467        0.544        0.801        0.566 | hinglish 52, raw 49, en 16, es 8, tr 7, hi-deva 3
+gluecos_mt_14b_unigram_r1_cuda wm_hi->en   copied      6 |   0.977   0.833 |   0.932    0.833 |        0.904        0.469        0.310        0.906        0.555 | raw 4, en 1, hinglish 1
+lince_spaeng_14b_unigram_r1_cuda wm_cs->en   all       112 |   0.858   0.348 |   0.942    0.652 |        0.837        0.908        0.656        0.681        0.733 | es 62, raw 42, en 4, hinglish 2, tr 2
+lince_spaeng_14b_unigram_r1_cuda wm_cs->en   changed   102 |   0.845   0.294 |   0.940    0.627 |        0.824        0.915        0.657        0.671        0.743 | es 62, raw 34, hinglish 2, tr 2, en 2
+lince_spaeng_14b_unigram_r1_cuda wm_cs->en   copied     10 |   0.988   0.900 |   0.962    0.900 |        0.970        0.834        0.652        0.790        0.631 | raw 8, en 2
+lince_spaeng_14b_unigram_r1_cuda wm_cs->es   all       112 |   0.943   0.795 |   0.956    0.857 |        0.806        0.918        0.596        0.676        0.751 | raw 90, en 16, hinglish 3, es 2, tr 1
+lince_spaeng_14b_unigram_r1_cuda wm_cs->es   changed    29 |   0.785   0.379 |   0.838    0.655 |        0.830        0.722        0.582        0.733        0.718 | en 14, raw 10, hinglish 3, es 1, tr 1
+lince_spaeng_14b_unigram_r1_cuda wm_cs->es   copied     83 |   0.999   0.940 |   0.998    0.928 |        0.798        0.986        0.601        0.656        0.763 | raw 80, en 2, es 1
+
+Held-out language selection (changed outputs; pick top-k on even snippets, evaluate on odd):
+file                 condition   n odd | k=1: chosen                       AUC TPR@tau | k=3: chosen                       AUC TPR@tau
+gluecos_mt_14b_unigram_r1_cuda wm_en->hi      62 | k=1: en                         0.788   0.097 | k=3: en,hinglish,hi-deva        0.786   0.097
+gluecos_mt_14b_unigram_r1_cuda wm_hi->en      67 | k=1: hinglish                   0.858   0.224 | k=3: hinglish,en,tr             0.814   0.239
+lince_spaeng_14b_unigram_r1_cuda wm_cs->en      50 | k=1: es                         0.950   0.620 | k=3: es,en,hinglish             0.946   0.620
+lince_spaeng_14b_unigram_r1_cuda wm_cs->es      16 | k=1: en                         0.873   0.688 | k=3: en,es,hinglish             0.873   0.688

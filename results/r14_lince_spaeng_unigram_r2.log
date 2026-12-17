@@ -1,0 +1,140 @@
+replicate: sampling seed 44, watermark configs /mmfs1/gscratch/dynamicsai/songk42/watermarking/configs/rep2
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [01:42<12:00, 102.95s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [03:41<11:13, 112.21s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [05:36<09:27, 113.53s/it]Loading checkpoint shards:  50%|█████     | 4/8 [07:51<08:07, 121.79s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [10:12<06:26, 128.85s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [11:53<03:59, 119.52s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [13:43<01:56, 116.39s/it]Loading checkpoint shards: 100%|██████████| 8/8 [14:12<00:00, 88.55s/it] Loading checkpoint shards: 100%|██████████| 8/8 [14:12<00:00, 106.61s/it]
+2 {'human_cs': -0.806, 'wm_cs': 6.203, 'wm_en': 2.871, 'wm_es': 4.045, 'wm_cs->en': 1.087, 'wm_cs->es': 5.188} 158.2 s
+325 {'human_cs': -0.636, 'wm_cs': 5.528, 'wm_en': 4.103, 'wm_es': 5.124, 'wm_cs->en': 1.971, 'wm_cs->es': 5.078} 48.1 s
+355 {'human_cs': -1.0, 'wm_cs': 8.09, 'wm_en': 4.839, 'wm_es': 4.719, 'wm_cs->en': 1.857, 'wm_cs->es': 7.87} 48.3 s
+533 {'human_cs': 1.6, 'wm_cs': 6.532, 'wm_en': 4.585, 'wm_es': 5.663, 'wm_cs->en': 1.151, 'wm_cs->es': 2.654} 33.0 s
+709 {'human_cs': 0.1, 'wm_cs': 7.416, 'wm_en': 3.726, 'wm_es': 5.663, 'wm_cs->en': 1.25, 'wm_cs->es': 4.258} 48.6 s
+725 {'human_cs': 0.905, 'wm_cs': 5.137, 'wm_en': 4.798, 'wm_es': 3.91, 'wm_cs->en': 0.836, 'wm_cs->es': 3.666} 45.1 s
+741 {'human_cs': -0.697, 'wm_cs': 7.233, 'wm_en': 5.157, 'wm_es': 2.224, 'wm_cs->en': 2.043, 'wm_cs->es': 5.884} 42.0 s
+747 {'human_cs': 1.294, 'wm_cs': 7.743, 'wm_en': 6.136, 'wm_es': 5.769, 'wm_cs->en': 2.454, 'wm_cs->es': 6.175} 46.6 s
+764 {'human_cs': -0.636, 'wm_cs': 7.686, 'wm_en': 7.37, 'wm_es': 6.607, 'wm_cs->en': 1.682, 'wm_cs->es': 7.467} 48.3 s
+781 {'human_cs': 0.557, 'wm_cs': 5.933, 'wm_en': 5.808, 'wm_es': 4.989, 'wm_cs->en': 1.631, 'wm_cs->es': 4.088} 47.3 s
+795 {'human_cs': 0.756, 'wm_cs': 7.141, 'wm_en': 4.338, 'wm_es': 4.989, 'wm_cs->en': 1.923, 'wm_cs->es': 6.443} 42.1 s
+804 {'human_cs': 0.204, 'wm_cs': 6.708, 'wm_en': 6.112, 'wm_es': 5.286, 'wm_cs->en': 1.229, 'wm_cs->es': 4.683} 41.3 s
+813 {'human_cs': 1.497, 'wm_cs': 7.821, 'wm_en': 4.447, 'wm_es': 5.124, 'wm_cs->en': 0.438, 'wm_cs->es': 7.433} 47.1 s
+823 {'human_cs': -1.166, 'wm_cs': 5.401, 'wm_en': 2.461, 'wm_es': 6.068, 'wm_cs->en': 2.413, 'wm_cs->es': 4.726} 45.7 s
+840 {'human_cs': 0.0, 'wm_cs': 8.09, 'wm_en': 3.641, 'wm_es': 6.068, 'wm_cs->en': 3.018, 'wm_cs->es': 7.152} 49.0 s
+849 {'human_cs': -0.5, 'wm_cs': 7.686, 'wm_en': 4.299, 'wm_es': 5.259, 'wm_cs->en': 1.315, 'wm_cs->es': 7.686} 46.1 s
+855 {'human_cs': 0.264, 'wm_cs': 6.877, 'wm_en': 4.361, 'wm_es': 4.854, 'wm_cs->en': 2.304, 'wm_cs->es': 6.846} 46.9 s
+867 {'human_cs': 0.092, 'wm_cs': 7.091, 'wm_en': 4.683, 'wm_es': 3.91, 'wm_cs->en': 0.762, 'wm_cs->es': 5.663} 45.8 s
+886 {'human_cs': -0.287, 'wm_cs': 7.956, 'wm_en': 2.709, 'wm_es': 3.41, 'wm_cs->en': -0.515, 'wm_cs->es': 6.637} 46.7 s
+896 {'human_cs': -1.121, 'wm_cs': 5.486, 'wm_en': 3.095, 'wm_es': 5.259, 'wm_cs->en': 3.591, 'wm_cs->es': 4.496} 44.6 s
+904 {'human_cs': -0.455, 'wm_cs': 6.337, 'wm_en': 4.384, 'wm_es': 5.663, 'wm_cs->en': 1.109, 'wm_cs->es': 3.106} 47.9 s
+918 {'human_cs': 0.089, 'wm_cs': 6.877, 'wm_en': 4.571, 'wm_es': 5.933, 'wm_cs->en': 0.822, 'wm_cs->es': 6.607} 46.6 s
+931 {'human_cs': -1.545, 'wm_cs': 5.259, 'wm_en': 3.337, 'wm_es': 2.48, 'wm_cs->en': -0.3, 'wm_cs->es': 4.466} 43.5 s
+938 {'human_cs': 1.212, 'wm_cs': 6.068, 'wm_en': 4.485, 'wm_es': 6.607, 'wm_cs->en': 3.05, 'wm_cs->es': 4.333} 46.6 s
+944 {'human_cs': 0.104, 'wm_cs': 6.877, 'wm_en': 5.629, 'wm_es': 3.371, 'wm_cs->en': 3.096, 'wm_cs->es': 6.682} 47.4 s
+957 {'human_cs': -0.504, 'wm_cs': 7.551, 'wm_en': 4.854, 'wm_es': 5.394, 'wm_cs->en': 4.437, 'wm_cs->es': 7.551} 48.8 s
+968 {'human_cs': 0.0, 'wm_cs': 7.956, 'wm_en': 4.989, 'wm_es': 5.124, 'wm_cs->en': 2.677, 'wm_cs->es': 7.385} 47.3 s
+980 {'human_cs': -1.75, 'wm_cs': 6.203, 'wm_en': 3.553, 'wm_es': 5.528, 'wm_cs->en': 3.762, 'wm_cs->es': 3.297} 49.0 s
+997 {'human_cs': 0.16, 'wm_cs': 4.585, 'wm_en': 4.854, 'wm_es': 3.91, 'wm_cs->en': 1.879, 'wm_cs->es': 4.315} 48.2 s
+1006 {'human_cs': 1.333, 'wm_cs': 5.189, 'wm_en': 5.469, 'wm_es': 3.101, 'wm_cs->en': 1.376, 'wm_cs->es': 4.798} 40.5 s
+1021 {'human_cs': -1.854, 'wm_cs': 6.231, 'wm_en': 5.16, 'wm_es': 3.91, 'wm_cs->en': 2.863, 'wm_cs->es': 3.603} 44.4 s
+1034 {'human_cs': -0.504, 'wm_cs': 4.657, 'wm_en': 4.024, 'wm_es': 2.966, 'wm_cs->en': 3.113, 'wm_cs->es': 3.205} 45.2 s
+1044 {'human_cs': 0.653, 'wm_cs': 5.933, 'wm_en': 4.823, 'wm_es': 4.18, 'wm_cs->en': 0.762, 'wm_cs->es': 5.29} 47.0 s
+1060 {'human_cs': 2.0, 'wm_cs': 6.472, 'wm_en': 5.259, 'wm_es': 4.045, 'wm_cs->en': 2.654, 'wm_cs->es': 5.301} 48.1 s
+1071 {'human_cs': -1.836, 'wm_cs': 5.933, 'wm_en': 5.663, 'wm_es': 3.776, 'wm_cs->en': 1.938, 'wm_cs->es': 4.335} 48.3 s
+1082 {'human_cs': -0.343, 'wm_cs': 8.225, 'wm_en': 4.785, 'wm_es': 6.742, 'wm_cs->en': 2.372, 'wm_cs->es': 6.773} 48.1 s
+1091 {'human_cs': 0.085, 'wm_cs': 5.798, 'wm_en': 2.885, 'wm_es': 3.506, 'wm_cs->en': 1.79, 'wm_cs->es': 5.798} 49.0 s
+1104 {'human_cs': 0.493, 'wm_cs': 6.006, 'wm_en': 4.534, 'wm_es': 3.776, 'wm_cs->en': 0.745, 'wm_cs->es': 5.344} 44.1 s
+1253 {'human_cs': -1.818, 'wm_cs': 7.686, 'wm_en': 6.102, 'wm_es': 6.472, 'wm_cs->en': 0.577, 'wm_cs->es': 7.686} 47.2 s
+1260 {'human_cs': -0.621, 'wm_cs': 8.09, 'wm_en': 4.857, 'wm_es': 6.198, 'wm_cs->en': 1.906, 'wm_cs->es': 5.068} 46.4 s
+1267 {'human_cs': -2.075, 'wm_cs': 7.551, 'wm_en': 3.634, 'wm_es': 5.259, 'wm_cs->en': 2.989, 'wm_cs->es': 7.686} 48.6 s
+1274 {'human_cs': -2.256, 'wm_cs': 7.547, 'wm_en': 5.101, 'wm_es': 6.149, 'wm_cs->en': 4.32, 'wm_cs->es': 3.19} 44.7 s
+1280 {'human_cs': -1.352, 'wm_cs': 7.558, 'wm_en': 6.784, 'wm_es': 5.609, 'wm_cs->en': 5.455, 'wm_cs->es': 2.335} 45.9 s
+1288 {'human_cs': -0.091, 'wm_cs': 8.765, 'wm_en': 5.663, 'wm_es': 6.472, 'wm_cs->en': 5.601, 'wm_cs->es': 0.365} 51.6 s
+1481 {'human_cs': 0.3, 'wm_cs': 7.686, 'wm_en': 4.376, 'wm_es': 5.528, 'wm_cs->en': 1.668, 'wm_cs->es': 6.434} 47.2 s
+1488 {'human_cs': 0.667, 'wm_cs': 5.935, 'wm_en': 7.481, 'wm_es': 2.96, 'wm_cs->en': 0.994, 'wm_cs->es': 5.659} 45.7 s
+1495 {'human_cs': 1.643, 'wm_cs': 8.225, 'wm_en': 4.788, 'wm_es': 2.941, 'wm_cs->en': 1.193, 'wm_cs->es': 6.704} 47.6 s
+1503 {'human_cs': 0.246, 'wm_cs': 8.63, 'wm_en': 6.742, 'wm_es': 7.366, 'wm_cs->en': 1.32, 'wm_cs->es': 7.501} 48.6 s
+1511 {'human_cs': 0.577, 'wm_cs': 8.765, 'wm_en': 5.744, 'wm_es': 5.124, 'wm_cs->en': 2.65, 'wm_cs->es': 5.588} 48.2 s
+1516 {'human_cs': 0.641, 'wm_cs': 7.686, 'wm_en': 6.177, 'wm_es': 4.808, 'wm_cs->en': 1.597, 'wm_cs->es': 6.152} 46.8 s
+1524 {'human_cs': -0.264, 'wm_cs': 7.012, 'wm_en': 6.167, 'wm_es': 3.273, 'wm_cs->en': 1.074, 'wm_cs->es': 6.12} 45.8 s
+1912 {'human_cs': -1.772, 'wm_cs': 8.36, 'wm_en': 5.213, 'wm_es': 4.025, 'wm_cs->en': 0.45, 'wm_cs->es': 7.095} 45.8 s
+1922 {'human_cs': -0.095, 'wm_cs': 6.819, 'wm_en': 5.129, 'wm_es': 3.501, 'wm_cs->en': 1.75, 'wm_cs->es': 4.718} 41.5 s
+1930 {'human_cs': -0.956, 'wm_cs': 6.203, 'wm_en': 4.174, 'wm_es': 3.987, 'wm_cs->en': 0.741, 'wm_cs->es': 4.564} 49.0 s
+1940 {'human_cs': -2.491, 'wm_cs': 5.124, 'wm_en': 5.124, 'wm_es': 3.792, 'wm_cs->en': -0.442, 'wm_cs->es': 3.506} 46.3 s
+1953 {'human_cs': -1.063, 'wm_cs': 6.64, 'wm_en': 3.641, 'wm_es': 4.719, 'wm_cs->en': 4.485, 'wm_cs->es': 2.378} 49.4 s
+1970 {'human_cs': -2.54, 'wm_cs': 5.659, 'wm_en': 2.917, 'wm_es': 5.394, 'wm_cs->en': 2.053, 'wm_cs->es': 4.286} 44.1 s
+1998 {'human_cs': -0.585, 'wm_cs': 6.607, 'wm_en': 6.857, 'wm_es': 4.728, 'wm_cs->en': 4.238, 'wm_cs->es': 0.915} 50.7 s
+2013 {'human_cs': -1.044, 'wm_cs': 6.593, 'wm_en': 5.949, 'wm_es': 7.281, 'wm_cs->en': 3.704, 'wm_cs->es': 4.935} 46.8 s
+2021 {'human_cs': -0.522, 'wm_cs': 6.615, 'wm_en': 4.77, 'wm_es': 4.512, 'wm_cs->en': 4.334, 'wm_cs->es': 1.47} 44.4 s
+2027 {'human_cs': -1.803, 'wm_cs': 7.686, 'wm_en': 4.201, 'wm_es': 5.286, 'wm_cs->en': 0.221, 'wm_cs->es': 7.533} 47.0 s
+2035 {'human_cs': -0.677, 'wm_cs': 5.259, 'wm_en': 3.429, 'wm_es': 4.315, 'wm_cs->en': 0.781, 'wm_cs->es': 4.843} 44.0 s
+2043 {'human_cs': 0.413, 'wm_cs': 6.337, 'wm_en': 4.627, 'wm_es': 3.371, 'wm_cs->en': 2.134, 'wm_cs->es': 3.21} 50.1 s
+2050 {'human_cs': 1.022, 'wm_cs': 8.225, 'wm_en': 6.729, 'wm_es': 5.528, 'wm_cs->en': 2.915, 'wm_cs->es': 4.842} 46.7 s
+2055 {'human_cs': -0.513, 'wm_cs': 6.198, 'wm_en': 5.75, 'wm_es': 2.832, 'wm_cs->en': 2.279, 'wm_cs->es': 3.536} 44.9 s
+2062 {'human_cs': -0.091, 'wm_cs': 5.576, 'wm_en': 4.763, 'wm_es': 4.299, 'wm_cs->en': 2.757, 'wm_cs->es': 2.758} 47.9 s
+2067 {'human_cs': 0.392, 'wm_cs': 6.967, 'wm_en': 3.326, 'wm_es': 4.143, 'wm_cs->en': 2.921, 'wm_cs->es': 3.718} 48.0 s
+2075 {'human_cs': -0.483, 'wm_cs': 7.956, 'wm_en': 2.385, 'wm_es': 5.473, 'wm_cs->en': 6.301, 'wm_cs->es': 4.451} 49.9 s
+2081 {'human_cs': -1.91, 'wm_cs': 5.898, 'wm_en': 3.727, 'wm_es': 4.719, 'wm_cs->en': 1.072, 'wm_cs->es': 4.489} 42.3 s
+2236 {'human_cs': -1.716, 'wm_cs': 6.875, 'wm_en': 6.271, 'wm_es': 6.742, 'wm_cs->en': 5.846, 'wm_cs->es': 2.21} 46.0 s
+2395 {'human_cs': -0.322, 'wm_cs': 4.534, 'wm_en': 3.9, 'wm_es': 3.095, 'wm_cs->en': 0.483, 'wm_cs->es': 4.534} 42.3 s
+2408 {'human_cs': 0.572, 'wm_cs': 6.742, 'wm_en': 4.459, 'wm_es': 5.259, 'wm_cs->en': 1.528, 'wm_cs->es': 6.63} 48.2 s
+2522 {'human_cs': 0.213, 'wm_cs': 8.591, 'wm_en': 5.129, 'wm_es': 4.237, 'wm_cs->en': 0.849, 'wm_cs->es': 7.095} 45.5 s
+2529 {'human_cs': -0.396, 'wm_cs': 5.933, 'wm_en': 5.078, 'wm_es': 4.989, 'wm_cs->en': 2.065, 'wm_cs->es': 4.507} 46.6 s
+2537 {'human_cs': 0.336, 'wm_cs': 7.147, 'wm_en': 4.044, 'wm_es': 6.193, 'wm_cs->en': 2.029, 'wm_cs->es': 5.854} 45.3 s
+2549 {'human_cs': -1.263, 'wm_cs': 6.149, 'wm_en': 3.192, 'wm_es': 3.506, 'wm_cs->en': 1.18, 'wm_cs->es': 6.149} 47.1 s
+2555 {'human_cs': 1.166, 'wm_cs': 6.729, 'wm_en': 4.559, 'wm_es': 4.979, 'wm_cs->en': 4.111, 'wm_cs->es': 4.221} 43.0 s
+2829 {'human_cs': 0.522, 'wm_cs': 6.934, 'wm_en': 5.0, 'wm_es': 5.494, 'wm_cs->en': 3.509, 'wm_cs->es': 3.588} 47.8 s
+2841 {'human_cs': -1.499, 'wm_cs': 8.899, 'wm_en': 6.54, 'wm_es': 6.41, 'wm_cs->en': 1.349, 'wm_cs->es': 6.571} 46.4 s
+2860 {'human_cs': -0.862, 'wm_cs': 7.012, 'wm_en': 7.551, 'wm_es': 4.719, 'wm_cs->en': 2.231, 'wm_cs->es': 4.355} 47.8 s
+2877 {'human_cs': -1.134, 'wm_cs': 8.987, 'wm_en': 5.93, 'wm_es': 8.021, 'wm_cs->en': 5.282, 'wm_cs->es': 7.267} 46.5 s
+2898 {'human_cs': 1.166, 'wm_cs': 6.472, 'wm_en': 7.614, 'wm_es': 8.09, 'wm_cs->en': 1.75, 'wm_cs->es': 4.677} 47.2 s
+2911 {'human_cs': -0.427, 'wm_cs': 7.454, 'wm_en': 5.164, 'wm_es': 3.221, 'wm_cs->en': 0.961, 'wm_cs->es': 3.096} 41.7 s
+2982 {'human_cs': -1.2, 'wm_cs': 5.124, 'wm_en': 4.989, 'wm_es': 3.717, 'wm_cs->en': 1.923, 'wm_cs->es': 2.492} 48.9 s
+2989 {'human_cs': -1.643, 'wm_cs': 7.281, 'wm_en': 6.337, 'wm_es': 2.562, 'wm_cs->en': 4.182, 'wm_cs->es': 2.909} 51.0 s
+2994 {'human_cs': -2.392, 'wm_cs': 9.034, 'wm_en': 4.719, 'wm_es': 2.023, 'wm_cs->en': -0.435, 'wm_cs->es': 9.034} 48.8 s
+3000 {'human_cs': -2.779, 'wm_cs': 3.91, 'wm_en': 4.679, 'wm_es': 2.09, 'wm_cs->en': 2.109, 'wm_cs->es': 1.588} 44.0 s
+3006 {'human_cs': -0.872, 'wm_cs': 5.798, 'wm_en': 4.585, 'wm_es': 2.562, 'wm_cs->en': 1.127, 'wm_cs->es': 3.882} 48.7 s
+3013 {'human_cs': -0.329, 'wm_cs': 4.18, 'wm_en': 4.788, 'wm_es': 5.394, 'wm_cs->en': 0.092, 'wm_cs->es': 1.442} 40.6 s
+3018 {'human_cs': -2.437, 'wm_cs': 3.261, 'wm_en': 4.739, 'wm_es': 5.933, 'wm_cs->en': 2.484, 'wm_cs->es': -0.504} 43.6 s
+3023 {'human_cs': -1.163, 'wm_cs': 4.719, 'wm_en': 5.528, 'wm_es': 4.585, 'wm_cs->en': 3.161, 'wm_cs->es': 3.081} 47.8 s
+3028 {'human_cs': -1.382, 'wm_cs': 0.482, 'wm_en': 4.831, 'wm_es': 1.214, 'wm_cs->en': 0.0, 'wm_cs->es': -0.898} 42.2 s
+3034 {'human_cs': 1.219, 'wm_cs': 7.281, 'wm_en': 4.719, 'wm_es': 3.506, 'wm_cs->en': 0.314, 'wm_cs->es': 5.77} 47.4 s
+3040 {'human_cs': -1.42, 'wm_cs': 5.798, 'wm_en': 4.585, 'wm_es': 5.124, 'wm_cs->en': 1.668, 'wm_cs->es': 5.099} 47.5 s
+3048 {'human_cs': -3.035, 'wm_cs': 7.281, 'wm_en': 4.437, 'wm_es': 4.585, 'wm_cs->en': 6.181, 'wm_cs->es': 2.81} 50.5 s
+3054 {'human_cs': -3.029, 'wm_cs': 4.18, 'wm_en': 4.18, 'wm_es': 4.585, 'wm_cs->en': 2.776, 'wm_cs->es': 1.64} 45.1 s
+3060 {'human_cs': 0.327, 'wm_cs': 6.877, 'wm_en': 5.933, 'wm_es': 4.585, 'wm_cs->en': 1.306, 'wm_cs->es': 5.132} 49.6 s
+3065 {'human_cs': -0.404, 'wm_cs': 4.679, 'wm_en': 5.933, 'wm_es': 3.236, 'wm_cs->en': 4.324, 'wm_cs->es': 0.665} 48.8 s
+3072 {'human_cs': -1.374, 'wm_cs': 7.686, 'wm_en': 4.719, 'wm_es': 3.641, 'wm_cs->en': 2.677, 'wm_cs->es': 5.907} 49.2 s
+3081 {'human_cs': 0.507, 'wm_cs': 7.012, 'wm_en': 5.259, 'wm_es': 5.259, 'wm_cs->en': 0.645, 'wm_cs->es': 6.682} 49.3 s
+3088 {'human_cs': -0.961, 'wm_cs': 4.315, 'wm_en': 6.068, 'wm_es': 5.933, 'wm_cs->en': 1.149, 'wm_cs->es': 2.144} 49.7 s
+3097 {'human_cs': -1.768, 'wm_cs': 6.319, 'wm_en': 3.641, 'wm_es': 3.371, 'wm_cs->en': 1.368, 'wm_cs->es': 2.454} 47.3 s
+3104 {'human_cs': -0.244, 'wm_cs': 6.203, 'wm_en': 5.399, 'wm_es': 4.585, 'wm_cs->en': 1.155, 'wm_cs->es': 4.412} 47.6 s
+3111 {'human_cs': -2.137, 'wm_cs': 6.607, 'wm_en': 6.337, 'wm_es': 4.18, 'wm_cs->en': 5.357, 'wm_cs->es': 2.158} 51.7 s
+3117 {'human_cs': 0.0, 'wm_cs': 7.495, 'wm_en': 5.663, 'wm_es': 1.419, 'wm_cs->en': 1.47, 'wm_cs->es': 7.228} 46.5 s
+3123 {'human_cs': -1.958, 'wm_cs': 5.394, 'wm_en': 7.012, 'wm_es': 4.045, 'wm_cs->en': 1.548, 'wm_cs->es': 3.775} 46.4 s
+3131 {'human_cs': -0.487, 'wm_cs': 6.538, 'wm_en': 5.124, 'wm_es': 2.24, 'wm_cs->en': 1.061, 'wm_cs->es': 4.692} 47.4 s
+3140 {'human_cs': -1.894, 'wm_cs': 4.779, 'wm_en': 4.18, 'wm_es': 3.311, 'wm_cs->en': 0.878, 'wm_cs->es': 3.662} 42.6 s
+3149 {'human_cs': -1.773, 'wm_cs': 5.933, 'wm_en': 6.877, 'wm_es': 4.719, 'wm_cs->en': 1.58, 'wm_cs->es': 5.692} 49.1 s
+3154 {'human_cs': -1.667, 'wm_cs': 3.578, 'wm_en': 4.002, 'wm_es': 4.854, 'wm_cs->en': 3.384, 'wm_cs->es': 0.286} 43.8 s
+3163 {'human_cs': -1.78, 'wm_cs': 4.315, 'wm_en': 3.776, 'wm_es': 3.101, 'wm_cs->en': -0.137, 'wm_cs->es': 1.638} 51.3 s
+3173 {'human_cs': -0.818, 'wm_cs': 6.472, 'wm_en': 2.974, 'wm_es': 3.581, 'wm_cs->en': 0.745, 'wm_cs->es': 6.337} 47.8 s
+replicate: sampling seed 44, watermark configs /mmfs1/gscratch/dynamicsai/songk42/watermarking/configs/rep2
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [01:36<11:16, 96.68s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [03:47<11:41, 116.95s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [05:59<10:18, 123.65s/it]Loading checkpoint shards:  50%|█████     | 4/8 [08:03<08:15, 123.96s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [10:09<06:13, 124.61s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [12:50<04:34, 137.05s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [15:23<02:22, 142.19s/it]Loading checkpoint shards: 100%|██████████| 8/8 [16:00<00:00, 108.61s/it]Loading checkpoint shards: 100%|██████████| 8/8 [16:00<00:00, 120.04s/it]
+336 texts x 5 languages: ['en', 'es', 'hi-deva', 'hinglish', 'tr']
+16/336 90s
+32/336 68s
+48/336 73s
+64/336 138s
+80/336 101s
+96/336 91s
+112/336 95s
+128/336 107s
+144/336 103s
+160/336 115s
+176/336 100s
+192/336 105s
+208/336 115s
+224/336 113s
+240/336 109s
+256/336 117s
+272/336 116s
+288/336 114s
+304/336 122s
+320/336 123s
+336/336 134s

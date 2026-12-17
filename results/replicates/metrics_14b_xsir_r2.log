@@ -1,0 +1,59 @@
+Null calibration on calibration human text (mean scores; mean per token, nominal 0.5 for KGW):
+  cs        mean 0.0025  sd 1.0580  (6587 tokens)
+  en        mean -0.0466  sd 1.6512  (6752 tokens)
+  hinglish  mean -0.0432  sd 1.1760  (9590 tokens)
+  no human text for ['es']: those use the default calibration
+
+Negatives: 196 held-out human texts (human_cs, human_en, human_hi); 1% FPR leaves 1 false positive(s) allowed, so TPR@1% is coarse.
+
+file               condition   subset               n |   AUC        95% CI  TPR@1%  TPR z>4 | AUC_l TPR@1%_l
+-------------------------------------------------------------------------------------------------------------
+gluecos_mt_14b_xsir_r2_cuda wm_en       all                141 | 0.919 [0.886,0.948]   0.326    0.000 | 0.928    0.447
+gluecos_mt_14b_xsir_r2_cuda wm_en->hi   all                141 | 0.754 [0.702,0.802]   0.064    0.000 | 0.808    0.128
+gluecos_mt_14b_xsir_r2_cuda wm_en->hi   changed            121 | 0.720 [0.667,0.777]   0.025    0.000 | 0.781    0.058
+gluecos_mt_14b_xsir_r2_cuda wm_en->hi   copied              20 | 0.962 [0.936,0.984]   0.300    0.000 | 0.971    0.550
+gluecos_mt_14b_xsir_r2_cuda wm_hi       all                141 | 0.978 [0.963,0.989]   0.567    0.000 | 0.991    0.887
+gluecos_mt_14b_xsir_r2_cuda wm_hi       is code-switched   140 | 0.978 [0.963,0.989]   0.571    0.000 | 0.991    0.886
+gluecos_mt_14b_xsir_r2_cuda wm_hi       not code-switched    1 | 0.980 [0.959,0.995]   0.000    0.000 | 0.995    1.000
+gluecos_mt_14b_xsir_r2_cuda wm_hi->en   all                141 | 0.696 [0.639,0.757]   0.057    0.000 | 0.706    0.035
+gluecos_mt_14b_xsir_r2_cuda wm_hi->en   changed            141 | 0.696 [0.639,0.757]   0.057    0.000 | 0.706    0.035
+lince_spaeng_14b_xsir_r2_cuda wm_cs       all                112 | 0.941 [0.914,0.964]   0.375    0.000 | 0.952    0.643
+lince_spaeng_14b_xsir_r2_cuda wm_cs       is code-switched    44 | 0.927 [0.886,0.962]   0.341    0.000 | 0.929    0.614
+lince_spaeng_14b_xsir_r2_cuda wm_cs       not code-switched   68 | 0.949 [0.919,0.975]   0.397    0.000 | 0.968    0.662
+lince_spaeng_14b_xsir_r2_cuda wm_cs->en   all                111 | 0.694 [0.636,0.751]   0.036    0.000 | 0.712    0.036
+lince_spaeng_14b_xsir_r2_cuda wm_cs->en   changed             97 | 0.686 [0.615,0.752]   0.021    0.000 | 0.710    0.021
+lince_spaeng_14b_xsir_r2_cuda wm_cs->en   copied              14 | 0.749 [0.610,0.872]   0.143    0.000 | 0.725    0.143
+lince_spaeng_14b_xsir_r2_cuda wm_cs->es   all                112 | 0.903 [0.864,0.938]   0.161    0.000 | 0.927    0.420
+lince_spaeng_14b_xsir_r2_cuda wm_cs->es   changed             26 | 0.787 [0.695,0.864]   0.038    0.000 | 0.818    0.154
+lince_spaeng_14b_xsir_r2_cuda wm_cs->es   copied              86 | 0.938 [0.911,0.964]   0.198    0.000 | 0.961    0.500
+lince_spaeng_14b_xsir_r2_cuda wm_en       all                112 | 0.953 [0.930,0.973]   0.375    0.000 | 0.962    0.536
+lince_spaeng_14b_xsir_r2_cuda wm_es       all                112 | 0.930 [0.901,0.956]   0.196    0.000 | 0.953    0.536
+
+Human false-positive rate at z > 4: 0.000 (1% threshold on raw z = 0.27, on z_l = 2.38)
+STEAM: skipped 1 texts whose source was too short to score: [('lince_spaeng_14b_xsir_r2_cuda', 3054, 'wm_cs->en')]
+
+=== STEAM-style back-translation detection ===
+gamma_l on back-translations of calibration human text: en -0.0176, es -0.0526, hi-deva 0.0814, hinglish -0.0233, tr 0.0008
+Negatives: 196 held-out human texts, each back-translated into 5 languages.
+Null max statistic: FPR at z=2.33 (naive 1%) 0.031, at z=4 0.005; calibrated tau* (99th pct) = 2.62
+
+file               condition   subset      n | AUC raw TPR raw | AUC max TPR@tau* |       AUC en       AUC es  AUC hi-deva AUC hinglish       AUC tr | best language
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+gluecos_mt_14b_xsir_r2_cuda wm_en->hi   all       141 |   0.808   0.128 |   0.785    0.099 |        0.770        0.679        0.498        0.822        0.670 | raw 73, hi-deva 29, tr 12, en 12, es 10, hinglish 5
+gluecos_mt_14b_xsir_r2_cuda wm_en->hi   changed   121 |   0.781   0.058 |   0.758    0.050 |        0.737        0.645        0.515        0.803        0.643 | raw 54, hi-deva 29, tr 12, en 12, es 10, hinglish 4
+gluecos_mt_14b_xsir_r2_cuda wm_en->hi   copied     20 |   0.971   0.550 |   0.947    0.400 |        0.967        0.889        0.395        0.937        0.834 | raw 19, hinglish 1
+gluecos_mt_14b_xsir_r2_cuda wm_hi->en   all       141 |   0.706   0.035 |   0.657    0.021 |        0.690        0.602        0.461        0.808        0.615 | raw 61, hinglish 30, hi-deva 26, tr 14, es 7, en 3
+gluecos_mt_14b_xsir_r2_cuda wm_hi->en   changed   141 |   0.706   0.035 |   0.657    0.021 |        0.690        0.602        0.461        0.808        0.615 | raw 61, hinglish 30, hi-deva 26, tr 14, es 7, en 3
+lince_spaeng_14b_xsir_r2_cuda wm_cs->en   all       111 |   0.712   0.036 |   0.839    0.036 |        0.672        0.907        0.824        0.720        0.776 | hi-deva 62, raw 25, es 16, tr 6, hinglish 2
+lince_spaeng_14b_xsir_r2_cuda wm_cs->en   changed    97 |   0.710   0.021 |   0.832    0.021 |        0.663        0.915        0.819        0.715        0.778 | hi-deva 54, raw 19, es 16, tr 6, hinglish 2
+lince_spaeng_14b_xsir_r2_cuda wm_cs->en   copied     14 |   0.725   0.143 |   0.886    0.143 |        0.737        0.852        0.858        0.751        0.762 | hi-deva 8, raw 6
+lince_spaeng_14b_xsir_r2_cuda wm_cs->es   all       112 |   0.927   0.420 |   0.923    0.339 |        0.681        0.949        0.805        0.765        0.788 | raw 89, hi-deva 15, hinglish 4, tr 3, es 1
+lince_spaeng_14b_xsir_r2_cuda wm_cs->es   changed    26 |   0.818   0.154 |   0.850    0.115 |        0.721        0.873        0.764        0.757        0.876 | raw 14, hi-deva 6, hinglish 4, tr 2
+lince_spaeng_14b_xsir_r2_cuda wm_cs->es   copied     86 |   0.961   0.500 |   0.945    0.407 |        0.669        0.972        0.817        0.768        0.761 | raw 75, hi-deva 9, es 1, tr 1
+
+Held-out language selection (changed outputs; pick top-k on even snippets, evaluate on odd):
+file                 condition   n odd | k=1: chosen                       AUC TPR@tau | k=3: chosen                       AUC TPR@tau
+gluecos_mt_14b_xsir_r2_cuda wm_en->hi      56 | k=1: hinglish                   0.770   0.036 | k=3: hinglish,en,es             0.780   0.036
+gluecos_mt_14b_xsir_r2_cuda wm_hi->en      70 | k=1: hinglish                   0.765   0.029 | k=3: hinglish,en,tr             0.732   0.029
+lince_spaeng_14b_xsir_r2_cuda wm_cs->en      44 | k=1: es                         0.813   0.045 | k=3: es,hi-deva,tr              0.848   0.045
+lince_spaeng_14b_xsir_r2_cuda wm_cs->es      14 | k=1: tr                         0.856   0.000 | k=3: tr,es,hi-deva              0.799   0.000

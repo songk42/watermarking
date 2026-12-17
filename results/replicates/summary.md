@@ -488,6 +488,1221 @@ mean ± sd over replicates (n = number of replicates found); `chosen` lists the 
 | steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.958 ± 0.017 | 0.943, 0.976, 0.955 |
 | steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.930 ± 0.041 | 0.885, 0.939, 0.966 |
 
+## 14b_aya (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | gluecos_mt | wm_en | all | auc | 3 | 0.997 ± 0.002 | 0.998, 0.998, 0.995 |
+| detect | gluecos_mt | wm_en | all | auc_lang | 3 | 0.997 ± 0.002 | 0.997, 0.999, 0.994 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct | 3 | 0.950 ± 0.025 | 0.936, 0.979, 0.936 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct_lang | 3 | 0.948 ± 0.029 | 0.922, 0.979, 0.943 |
+| detect | gluecos_mt | wm_en | all | tpr_z4 | 3 | 0.752 ± 0.021 | 0.730, 0.752, 0.773 |
+| detect | gluecos_mt | wm_en->hi | all | auc | 3 | 0.568 ± 0.031 | 0.576, 0.594, 0.534 |
+| detect | gluecos_mt | wm_en->hi | all | auc_lang | 3 | 0.563 ± 0.103 | 0.463, 0.670, 0.558 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct | 3 | 0.002 ± 0.004 | 0.000, 0.007, 0.000 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct_lang | 3 | 0.012 ± 0.020 | 0.000, 0.035, 0.000 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | auc | 3 | 0.568 ± 0.030 | 0.576, 0.592, 0.534 |
+| detect | gluecos_mt | wm_en->hi | changed | auc_lang | 3 | 0.563 ± 0.102 | 0.463, 0.668, 0.558 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct | 3 | 0.002 ± 0.004 | 0.000, 0.007, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.012 ± 0.021 | 0.000, 0.036, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | auc | 1 | 0.913 | 0.913 |
+| detect | gluecos_mt | wm_en->hi | copied | auc_lang | 1 | 0.939 | 0.939 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct | 1 | 0.000 | 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct_lang | 1 | 0.000 | 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_z4 | 1 | 0.000 | 0.000 |
+| detect | gluecos_mt | wm_hi | all | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | gluecos_mt | wm_hi | all | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct | 3 | 0.983 ± 0.016 | 0.993, 0.993, 0.965 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct_lang | 3 | 0.986 ± 0.012 | 0.993, 0.993, 0.972 |
+| detect | gluecos_mt | wm_hi | all | tpr_z4 | 3 | 0.903 ± 0.053 | 0.965, 0.872, 0.872 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct | 3 | 0.985 ± 0.013 | 0.993, 0.993, 0.970 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct_lang | 3 | 0.985 ± 0.013 | 0.993, 0.993, 0.970 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_z4 | 3 | 0.909 ± 0.053 | 0.970, 0.875, 0.881 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc | 3 | 0.999 ± 0.001 | 1.000, 1.000, 0.998 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct | 3 | 0.944 ± 0.096 | 1.000, 1.000, 0.833 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_z4 | 3 | 0.767 ± 0.088 | 0.833, 0.800, 0.667 |
+| detect | gluecos_mt | wm_hi->en | all | auc | 3 | 0.646 ± 0.018 | 0.664, 0.645, 0.628 |
+| detect | gluecos_mt | wm_hi->en | all | auc_lang | 3 | 0.615 ± 0.023 | 0.618, 0.637, 0.591 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct | 3 | 0.028 ± 0.019 | 0.043, 0.035, 0.007 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct_lang | 3 | 0.028 ± 0.019 | 0.035, 0.043, 0.007 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_z4 | 3 | 0.005 ± 0.004 | 0.007, 0.007, 0.000 |
+| detect | gluecos_mt | wm_hi->en | changed | auc | 3 | 0.641 ± 0.015 | 0.652, 0.648, 0.625 |
+| detect | gluecos_mt | wm_hi->en | changed | auc_lang | 3 | 0.610 ± 0.026 | 0.604, 0.639, 0.587 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct | 3 | 0.019 ± 0.018 | 0.022, 0.036, 0.000 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.022 ± 0.022 | 0.022, 0.043, 0.000 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_z4 | 3 | 0.002 ± 0.004 | 0.000, 0.007, 0.000 |
+| detect | gluecos_mt | wm_hi->en | copied | auc | 3 | 0.778 ± 0.273 | 0.995, 0.472, 0.867 |
+| detect | gluecos_mt | wm_hi->en | copied | auc_lang | 3 | 0.768 ± 0.265 | 0.990, 0.474, 0.839 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct | 3 | 0.367 ± 0.321 | 0.600, 0.000, 0.500 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct_lang | 3 | 0.300 ± 0.265 | 0.400, 0.000, 0.500 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_z4 | 3 | 0.067 ± 0.115 | 0.200, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | all | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | all | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct | 3 | 0.997 ± 0.005 | 0.991, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | all | tpr_z4 | 3 | 0.970 ± 0.014 | 0.955, 0.982, 0.973 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct | 3 | 0.993 ± 0.012 | 0.980, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_z4 | 3 | 0.950 ± 0.029 | 0.918, 0.957, 0.974 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_z4 | 3 | 0.986 ± 0.014 | 0.984, 1.000, 0.973 |
+| detect | lince_spaeng | wm_cs->en | all | auc | 3 | 0.753 ± 0.083 | 0.658, 0.807, 0.795 |
+| detect | lince_spaeng | wm_cs->en | all | auc_lang | 3 | 0.717 ± 0.119 | 0.585, 0.816, 0.751 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct | 3 | 0.143 ± 0.064 | 0.089, 0.214, 0.125 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct_lang | 3 | 0.143 ± 0.073 | 0.080, 0.223, 0.125 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_z4 | 3 | 0.045 ± 0.036 | 0.009, 0.045, 0.080 |
+| detect | lince_spaeng | wm_cs->en | changed | auc | 3 | 0.735 ± 0.083 | 0.640, 0.793, 0.773 |
+| detect | lince_spaeng | wm_cs->en | changed | auc_lang | 3 | 0.697 ± 0.121 | 0.564, 0.803, 0.724 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct | 3 | 0.096 ± 0.075 | 0.047, 0.183, 0.059 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct_lang | 3 | 0.100 ± 0.080 | 0.047, 0.192, 0.059 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_z4 | 3 | 0.010 ± 0.010 | 0.000, 0.019, 0.010 |
+| detect | lince_spaeng | wm_cs->en | copied | auc | 3 | 0.985 ± 0.013 | 0.971, 0.988, 0.996 |
+| detect | lince_spaeng | wm_cs->en | copied | auc_lang | 3 | 0.979 ± 0.021 | 0.955, 0.989, 0.995 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct | 3 | 0.729 ± 0.104 | 0.833, 0.625, 0.727 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct_lang | 3 | 0.673 ± 0.051 | 0.667, 0.625, 0.727 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_z4 | 3 | 0.423 ± 0.283 | 0.167, 0.375, 0.727 |
+| detect | lince_spaeng | wm_cs->es | all | auc | 3 | 0.943 ± 0.011 | 0.939, 0.956, 0.934 |
+| detect | lince_spaeng | wm_cs->es | all | auc_lang | 3 | 0.945 ± 0.008 | 0.952, 0.947, 0.937 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct | 3 | 0.661 ± 0.078 | 0.625, 0.750, 0.607 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct_lang | 3 | 0.705 ± 0.032 | 0.714, 0.732, 0.670 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_z4 | 3 | 0.336 ± 0.049 | 0.384, 0.339, 0.286 |
+| detect | lince_spaeng | wm_cs->es | changed | auc | 3 | 0.859 ± 0.042 | 0.865, 0.898, 0.814 |
+| detect | lince_spaeng | wm_cs->es | changed | auc_lang | 3 | 0.863 ± 0.037 | 0.892, 0.877, 0.821 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct | 3 | 0.329 ± 0.111 | 0.333, 0.438, 0.216 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct_lang | 3 | 0.368 ± 0.109 | 0.444, 0.417, 0.243 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_z4 | 3 | 0.084 ± 0.004 | 0.089, 0.083, 0.081 |
+| detect | lince_spaeng | wm_cs->es | copied | auc | 3 | 0.994 ± 0.006 | 0.988, 1.000, 0.994 |
+| detect | lince_spaeng | wm_cs->es | copied | auc_lang | 3 | 0.995 ± 0.004 | 0.992, 1.000, 0.994 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct | 3 | 0.868 ± 0.101 | 0.821, 0.984, 0.800 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct_lang | 3 | 0.915 ± 0.047 | 0.896, 0.969, 0.880 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_z4 | 3 | 0.500 ± 0.101 | 0.582, 0.531, 0.387 |
+| detect | lince_spaeng | wm_en | all | auc | 3 | 0.999 ± 0.001 | 0.998, 1.000, 1.000 |
+| detect | lince_spaeng | wm_en | all | auc_lang | 3 | 0.999 ± 0.002 | 0.997, 1.000, 1.000 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct | 3 | 0.976 ± 0.014 | 0.964, 0.973, 0.991 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct_lang | 3 | 0.970 ± 0.022 | 0.946, 0.973, 0.991 |
+| detect | lince_spaeng | wm_en | all | tpr_z4 | 3 | 0.830 ± 0.110 | 0.750, 0.786, 0.955 |
+| detect | lince_spaeng | wm_es | all | auc | 3 | 0.997 ± 0.003 | 0.995, 1.000, 0.995 |
+| detect | lince_spaeng | wm_es | all | auc_lang | 3 | 0.998 ± 0.002 | 0.997, 1.000, 0.996 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct | 3 | 0.952 ± 0.041 | 0.929, 1.000, 0.929 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct_lang | 3 | 0.955 ± 0.009 | 0.955, 0.964, 0.946 |
+| detect | lince_spaeng | wm_es | all | tpr_z4 | 3 | 0.708 ± 0.010 | 0.696, 0.714, 0.714 |
+| select | gluecos_mt | wm_en->hi | k1 | auc | 3 | 0.741 ± 0.058 | 0.691, 0.805, 0.726 |
+| select | gluecos_mt | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | gluecos_mt | wm_en->hi | k1 | tpr_tau | 3 | 0.052 ± 0.030 | 0.029, 0.043, 0.086 |
+| select | gluecos_mt | wm_en->hi | k3 | auc | 3 | 0.686 ± 0.078 | 0.627, 0.775, 0.657 |
+| select | gluecos_mt | wm_en->hi | k3 | chosen | 3 | | en,es,hinglish; en,hinglish,tr; en,hinglish,es |
+| select | gluecos_mt | wm_en->hi | k3 | tpr_tau | 3 | 0.048 ± 0.030 | 0.014, 0.057, 0.071 |
+| select | gluecos_mt | wm_hi->en | k1 | auc | 3 | 0.635 ± 0.086 | 0.554, 0.725, 0.626 |
+| select | gluecos_mt | wm_hi->en | k1 | chosen | 3 | | en; hinglish; hi-deva |
+| select | gluecos_mt | wm_hi->en | k1 | tpr_tau | 3 | 0.044 ± 0.051 | 0.031, 0.100, 0.000 |
+| select | gluecos_mt | wm_hi->en | k3 | auc | 3 | 0.669 ± 0.041 | 0.641, 0.716, 0.650 |
+| select | gluecos_mt | wm_hi->en | k3 | chosen | 3 | | en,hinglish,es; hinglish,en,es; hi-deva,en,hinglish |
+| select | gluecos_mt | wm_hi->en | k3 | tpr_tau | 3 | 0.026 ± 0.044 | 0.077, 0.000, 0.000 |
+| select | lince_spaeng | wm_cs->en | k1 | auc | 3 | 0.935 ± 0.043 | 0.885, 0.962, 0.957 |
+| select | lince_spaeng | wm_cs->en | k1 | chosen | 3 | | es; es; es |
+| select | lince_spaeng | wm_cs->en | k1 | tpr_tau | 3 | 0.436 ± 0.181 | 0.365, 0.642, 0.300 |
+| select | lince_spaeng | wm_cs->en | k3 | auc | 3 | 0.925 ± 0.032 | 0.889, 0.941, 0.946 |
+| select | lince_spaeng | wm_cs->en | k3 | chosen | 3 | | es,en,tr; es,en,hinglish; es,en,hinglish |
+| select | lince_spaeng | wm_cs->en | k3 | tpr_tau | 3 | 0.392 ± 0.076 | 0.385, 0.472, 0.320 |
+| select | lince_spaeng | wm_cs->es | k1 | auc | 3 | 0.883 ± 0.070 | 0.816, 0.877, 0.956 |
+| select | lince_spaeng | wm_cs->es | k1 | chosen | 3 | | es; es; en |
+| select | lince_spaeng | wm_cs->es | k1 | tpr_tau | 3 | 0.427 ± 0.121 | 0.292, 0.464, 0.524 |
+| select | lince_spaeng | wm_cs->es | k3 | auc | 3 | 0.906 ± 0.033 | 0.872, 0.939, 0.905 |
+| select | lince_spaeng | wm_cs->es | k3 | chosen | 3 | | es,en,tr; es,en,tr; en,es,hinglish |
+| select | lince_spaeng | wm_cs->es | k3 | tpr_tau | 3 | 0.379 ± 0.048 | 0.375, 0.429, 0.333 |
+| steam |  |  |  | tau | 3 | 3.047 ± 0.254 | 2.754, 3.207, 3.181 |
+| steam | gluecos_mt | wm_en->hi | all | auc_en | 3 | 0.760 ± 0.044 | 0.712, 0.800, 0.767 |
+| steam | gluecos_mt | wm_en->hi | all | auc_es | 3 | 0.531 ± 0.041 | 0.509, 0.578, 0.505 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hi-deva | 3 | 0.500 ± 0.047 | 0.491, 0.551, 0.458 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hinglish | 3 | 0.558 ± 0.077 | 0.527, 0.645, 0.501 |
+| steam | gluecos_mt | wm_en->hi | all | auc_max | 3 | 0.667 ± 0.089 | 0.613, 0.769, 0.617 |
+| steam | gluecos_mt | wm_en->hi | all | auc_raw | 3 | 0.563 ± 0.103 | 0.463, 0.670, 0.558 |
+| steam | gluecos_mt | wm_en->hi | all | auc_tr | 3 | 0.478 ± 0.086 | 0.439, 0.576, 0.418 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_raw | 3 | 0.012 ± 0.020 | 0.000, 0.035, 0.000 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_tau | 3 | 0.047 ± 0.016 | 0.028, 0.057, 0.057 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_en | 3 | 0.760 ± 0.044 | 0.712, 0.800, 0.767 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_es | 3 | 0.531 ± 0.041 | 0.509, 0.578, 0.505 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hi-deva | 3 | 0.500 ± 0.046 | 0.491, 0.550, 0.458 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hinglish | 3 | 0.558 ± 0.078 | 0.527, 0.647, 0.501 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_max | 3 | 0.667 ± 0.089 | 0.613, 0.770, 0.617 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_raw | 3 | 0.563 ± 0.102 | 0.463, 0.668, 0.558 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_tr | 3 | 0.479 ± 0.087 | 0.439, 0.579, 0.418 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_raw | 3 | 0.012 ± 0.021 | 0.000, 0.036, 0.000 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_tau | 3 | 0.047 ± 0.016 | 0.028, 0.057, 0.057 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_en | 1 | 0.878 | 0.878 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_es | 1 | 0.653 | 0.653 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hi-deva | 1 | 0.714 | 0.714 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hinglish | 1 | 0.398 | 0.398 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_max | 1 | 0.755 | 0.755 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_raw | 1 | 0.939 | 0.939 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_tr | 1 | 0.168 | 0.168 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_raw | 1 | 0.000 | 0.000 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_tau | 1 | 0.000 | 0.000 |
+| steam | gluecos_mt | wm_hi->en | all | auc_en | 3 | 0.593 ± 0.048 | 0.634, 0.605, 0.540 |
+| steam | gluecos_mt | wm_hi->en | all | auc_es | 3 | 0.547 ± 0.081 | 0.575, 0.609, 0.455 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hi-deva | 3 | 0.575 ± 0.011 | 0.586, 0.575, 0.564 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hinglish | 3 | 0.643 ± 0.070 | 0.660, 0.704, 0.566 |
+| steam | gluecos_mt | wm_hi->en | all | auc_max | 3 | 0.627 ± 0.063 | 0.642, 0.681, 0.558 |
+| steam | gluecos_mt | wm_hi->en | all | auc_raw | 3 | 0.615 ± 0.023 | 0.618, 0.637, 0.591 |
+| steam | gluecos_mt | wm_hi->en | all | auc_tr | 3 | 0.530 ± 0.028 | 0.528, 0.559, 0.504 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_raw | 3 | 0.028 ± 0.019 | 0.035, 0.043, 0.007 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_tau | 3 | 0.031 ± 0.047 | 0.085, 0.007, 0.000 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_en | 3 | 0.590 ± 0.047 | 0.621, 0.613, 0.536 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_es | 3 | 0.543 ± 0.080 | 0.566, 0.609, 0.455 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hi-deva | 3 | 0.579 ± 0.015 | 0.595, 0.577, 0.566 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hinglish | 3 | 0.646 ± 0.073 | 0.669, 0.705, 0.565 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_max | 3 | 0.622 ± 0.064 | 0.629, 0.682, 0.554 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_raw | 3 | 0.610 ± 0.026 | 0.604, 0.639, 0.587 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_tr | 3 | 0.533 ± 0.031 | 0.534, 0.563, 0.501 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_raw | 3 | 0.022 ± 0.022 | 0.022, 0.043, 0.000 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_tau | 3 | 0.027 ± 0.041 | 0.074, 0.007, 0.000 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_en | 3 | 0.632 ± 0.476 | 0.980, 0.089, 0.827 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_es | 3 | 0.628 ± 0.190 | 0.828, 0.607, 0.449 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hi-deva | 3 | 0.411 ± 0.056 | 0.347, 0.436, 0.449 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hinglish | 3 | 0.580 ± 0.143 | 0.415, 0.653, 0.671 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_max | 3 | 0.803 ± 0.180 | 0.969, 0.612, 0.827 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_raw | 3 | 0.768 ± 0.265 | 0.990, 0.474, 0.839 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_tr | 3 | 0.446 ± 0.236 | 0.362, 0.263, 0.712 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_raw | 3 | 0.300 ± 0.265 | 0.400, 0.000, 0.500 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_tau | 3 | 0.133 ± 0.231 | 0.400, 0.000, 0.000 |
+| steam | lince_spaeng | wm_cs->en | all | auc_en | 3 | 0.709 ± 0.073 | 0.643, 0.788, 0.698 |
+| steam | lince_spaeng | wm_cs->en | all | auc_es | 3 | 0.910 ± 0.045 | 0.874, 0.961, 0.896 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hi-deva | 3 | 0.555 ± 0.088 | 0.468, 0.644, 0.553 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hinglish | 3 | 0.593 ± 0.108 | 0.490, 0.704, 0.584 |
+| steam | lince_spaeng | wm_cs->en | all | auc_max | 3 | 0.912 ± 0.043 | 0.864, 0.946, 0.926 |
+| steam | lince_spaeng | wm_cs->en | all | auc_raw | 3 | 0.717 ± 0.119 | 0.585, 0.816, 0.751 |
+| steam | lince_spaeng | wm_cs->en | all | auc_tr | 3 | 0.543 ± 0.104 | 0.509, 0.660, 0.461 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_raw | 3 | 0.143 ± 0.073 | 0.080, 0.223, 0.125 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_tau | 3 | 0.426 ± 0.052 | 0.446, 0.464, 0.366 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_en | 3 | 0.690 ± 0.075 | 0.630, 0.774, 0.667 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_es | 3 | 0.924 ± 0.041 | 0.885, 0.966, 0.921 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hi-deva | 3 | 0.562 ± 0.085 | 0.478, 0.648, 0.561 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hinglish | 3 | 0.593 ± 0.103 | 0.497, 0.701, 0.581 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_max | 3 | 0.907 ± 0.046 | 0.856, 0.946, 0.920 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_raw | 3 | 0.697 ± 0.121 | 0.564, 0.803, 0.724 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_tr | 3 | 0.542 ± 0.096 | 0.503, 0.651, 0.472 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_raw | 3 | 0.100 ± 0.080 | 0.047, 0.192, 0.059 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_tau | 3 | 0.401 ± 0.066 | 0.425, 0.452, 0.327 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_en | 3 | 0.942 ± 0.056 | 0.878, 0.971, 0.977 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_es | 3 | 0.746 ± 0.126 | 0.678, 0.892, 0.669 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hi-deva | 3 | 0.454 ± 0.148 | 0.293, 0.586, 0.481 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hinglish | 3 | 0.571 ± 0.198 | 0.355, 0.746, 0.611 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_max | 3 | 0.977 ± 0.020 | 0.991, 0.954, 0.985 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_raw | 3 | 0.979 ± 0.021 | 0.955, 0.989, 0.995 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_tr | 3 | 0.579 ± 0.214 | 0.607, 0.777, 0.352 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_raw | 3 | 0.673 ± 0.051 | 0.667, 0.625, 0.727 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_tau | 3 | 0.729 ± 0.104 | 0.833, 0.625, 0.727 |
+| steam | lince_spaeng | wm_cs->es | all | auc_en | 3 | 0.676 ± 0.078 | 0.594, 0.749, 0.686 |
+| steam | lince_spaeng | wm_cs->es | all | auc_es | 3 | 0.928 ± 0.031 | 0.908, 0.964, 0.914 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hi-deva | 3 | 0.538 ± 0.099 | 0.453, 0.647, 0.514 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hinglish | 3 | 0.588 ± 0.069 | 0.529, 0.663, 0.572 |
+| steam | lince_spaeng | wm_cs->es | all | auc_max | 3 | 0.948 ± 0.014 | 0.939, 0.964, 0.941 |
+| steam | lince_spaeng | wm_cs->es | all | auc_raw | 3 | 0.945 ± 0.008 | 0.952, 0.947, 0.937 |
+| steam | lince_spaeng | wm_cs->es | all | auc_tr | 3 | 0.545 ± 0.103 | 0.510, 0.660, 0.463 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_raw | 3 | 0.705 ± 0.032 | 0.714, 0.732, 0.670 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_tau | 3 | 0.637 ± 0.051 | 0.652, 0.679, 0.580 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_en | 3 | 0.764 ± 0.092 | 0.659, 0.801, 0.831 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_es | 3 | 0.827 ± 0.078 | 0.796, 0.916, 0.771 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hi-deva | 3 | 0.511 ± 0.074 | 0.448, 0.593, 0.491 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hinglish | 3 | 0.533 ± 0.062 | 0.497, 0.605, 0.497 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_max | 3 | 0.884 ± 0.032 | 0.876, 0.920, 0.858 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_raw | 3 | 0.863 ± 0.037 | 0.892, 0.877, 0.821 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_tr | 3 | 0.530 ± 0.098 | 0.526, 0.630, 0.433 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_raw | 3 | 0.368 ± 0.109 | 0.444, 0.417, 0.243 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_tau | 3 | 0.369 ± 0.088 | 0.400, 0.438, 0.270 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_en | 3 | 0.625 ± 0.080 | 0.551, 0.710, 0.615 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_es | 3 | 0.989 ± 0.009 | 0.983, 0.999, 0.984 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hi-deva | 3 | 0.557 ± 0.118 | 0.456, 0.687, 0.526 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hinglish | 3 | 0.622 ± 0.080 | 0.550, 0.707, 0.609 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_max | 3 | 0.987 ± 0.009 | 0.981, 0.998, 0.983 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_raw | 3 | 0.995 ± 0.004 | 0.992, 1.000, 0.994 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_tr | 3 | 0.554 ± 0.113 | 0.499, 0.683, 0.479 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.915 ± 0.047 | 0.896, 0.969, 0.880 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.805 ± 0.065 | 0.821, 0.859, 0.733 |
+
+## 14b_sirm (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | gluecos_mt | wm_en | all | auc | 3 | 0.954 ± 0.027 | 0.967, 0.972, 0.924 |
+| detect | gluecos_mt | wm_en | all | auc_lang | 3 | 0.975 ± 0.011 | 0.968, 0.988, 0.970 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct | 3 | 0.444 ± 0.162 | 0.496, 0.574, 0.262 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct_lang | 3 | 0.733 ± 0.109 | 0.674, 0.858, 0.667 |
+| detect | gluecos_mt | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | all | auc | 3 | 0.677 ± 0.159 | 0.577, 0.861, 0.593 |
+| detect | gluecos_mt | wm_en->hi | all | auc_lang | 3 | 0.706 ± 0.155 | 0.641, 0.882, 0.594 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct | 3 | 0.066 ± 0.025 | 0.064, 0.092, 0.043 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct_lang | 3 | 0.123 ± 0.090 | 0.078, 0.227, 0.064 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | auc | 3 | 0.642 ± 0.184 | 0.515, 0.854, 0.558 |
+| detect | gluecos_mt | wm_en->hi | changed | auc_lang | 3 | 0.673 ± 0.176 | 0.592, 0.875, 0.553 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct | 3 | 0.029 ± 0.023 | 0.017, 0.056, 0.016 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.075 ± 0.101 | 0.025, 0.190, 0.008 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | auc | 3 | 0.901 ± 0.045 | 0.931, 0.922, 0.850 |
+| detect | gluecos_mt | wm_en->hi | copied | auc_lang | 3 | 0.918 ± 0.026 | 0.916, 0.945, 0.892 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct | 3 | 0.323 ± 0.083 | 0.333, 0.400, 0.235 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct_lang | 3 | 0.462 ± 0.077 | 0.381, 0.533, 0.471 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | all | auc | 3 | 0.985 ± 0.006 | 0.985, 0.992, 0.979 |
+| detect | gluecos_mt | wm_hi | all | auc_lang | 3 | 0.990 ± 0.008 | 0.994, 0.995, 0.980 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct | 3 | 0.728 ± 0.059 | 0.660, 0.766, 0.759 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct_lang | 3 | 0.858 ± 0.019 | 0.851, 0.879, 0.844 |
+| detect | gluecos_mt | wm_hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc | 3 | 0.987 ± 0.005 | 0.985, 0.992, 0.984 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc_lang | 3 | 0.992 ± 0.005 | 0.994, 0.996, 0.985 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct | 3 | 0.730 ± 0.066 | 0.654, 0.774, 0.763 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct_lang | 3 | 0.862 ± 0.019 | 0.853, 0.883, 0.849 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc | 3 | 0.879 ± 0.187 | 0.995, 0.980, 0.663 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc_lang | 3 | 0.872 ± 0.205 | 0.992, 0.989, 0.635 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct | 3 | 0.600 ± 0.173 | 0.800, 0.500, 0.500 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct_lang | 3 | 0.683 ± 0.161 | 0.800, 0.750, 0.500 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | all | auc | 3 | 0.761 ± 0.064 | 0.826, 0.759, 0.698 |
+| detect | gluecos_mt | wm_hi->en | all | auc_lang | 3 | 0.771 ± 0.023 | 0.780, 0.787, 0.745 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct | 3 | 0.102 ± 0.044 | 0.150, 0.092, 0.064 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct_lang | 3 | 0.109 ± 0.011 | 0.100, 0.121, 0.106 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | changed | auc | 3 | 0.758 ± 0.064 | 0.822, 0.757, 0.694 |
+| detect | gluecos_mt | wm_hi->en | changed | auc_lang | 3 | 0.768 ± 0.024 | 0.776, 0.787, 0.741 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct | 3 | 0.094 ± 0.046 | 0.143, 0.087, 0.051 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.100 ± 0.014 | 0.090, 0.116, 0.095 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | copied | auc | 3 | 0.864 ± 0.028 | 0.888, 0.869, 0.834 |
+| detect | gluecos_mt | wm_hi->en | copied | auc_lang | 3 | 0.859 ± 0.029 | 0.868, 0.827, 0.881 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct | 3 | 0.373 ± 0.113 | 0.286, 0.333, 0.500 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct_lang | 3 | 0.373 ± 0.113 | 0.286, 0.333, 0.500 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | all | auc | 3 | 0.969 ± 0.022 | 0.989, 0.945, 0.972 |
+| detect | lince_spaeng | wm_cs | all | auc_lang | 3 | 0.983 ± 0.017 | 0.997, 0.965, 0.988 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct | 3 | 0.518 ± 0.240 | 0.777, 0.304, 0.473 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct_lang | 3 | 0.735 ± 0.194 | 0.911, 0.527, 0.768 |
+| detect | lince_spaeng | wm_cs | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc | 3 | 0.976 ± 0.008 | 0.986, 0.970, 0.972 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc_lang | 3 | 0.989 ± 0.008 | 0.997, 0.983, 0.986 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct | 3 | 0.543 ± 0.126 | 0.683, 0.438, 0.509 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct_lang | 3 | 0.781 ± 0.151 | 0.927, 0.625, 0.792 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc | 3 | 0.963 ± 0.034 | 0.991, 0.926, 0.972 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc_lang | 3 | 0.979 ± 0.024 | 0.996, 0.951, 0.989 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct | 3 | 0.492 ± 0.317 | 0.831, 0.203, 0.441 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct_lang | 3 | 0.700 ± 0.228 | 0.901, 0.453, 0.746 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | all | auc | 3 | 0.850 ± 0.092 | 0.938, 0.754, 0.859 |
+| detect | lince_spaeng | wm_cs->en | all | auc_lang | 3 | 0.890 ± 0.071 | 0.936, 0.808, 0.926 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct | 3 | 0.183 ± 0.148 | 0.321, 0.027, 0.200 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct_lang | 3 | 0.369 ± 0.111 | 0.429, 0.241, 0.436 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | changed | auc | 3 | 0.832 ± 0.108 | 0.935, 0.720, 0.841 |
+| detect | lince_spaeng | wm_cs->en | changed | auc_lang | 3 | 0.874 ± 0.084 | 0.932, 0.778, 0.913 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct | 3 | 0.153 ± 0.143 | 0.305, 0.021, 0.132 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct_lang | 3 | 0.328 ± 0.121 | 0.410, 0.189, 0.385 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | copied | auc | 3 | 0.960 ± 0.022 | 0.985, 0.945, 0.948 |
+| detect | lince_spaeng | wm_cs->en | copied | auc_lang | 3 | 0.986 ± 0.008 | 0.993, 0.977, 0.986 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct | 3 | 0.386 ± 0.284 | 0.571, 0.059, 0.526 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct_lang | 3 | 0.643 ± 0.099 | 0.714, 0.529, 0.684 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | all | auc | 3 | 0.852 ± 0.075 | 0.935, 0.788, 0.834 |
+| detect | lince_spaeng | wm_cs->es | all | auc_lang | 3 | 0.877 ± 0.069 | 0.955, 0.821, 0.856 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct | 3 | 0.265 ± 0.271 | 0.568, 0.045, 0.182 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct_lang | 3 | 0.421 ± 0.284 | 0.730, 0.170, 0.364 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | changed | auc | 3 | 0.689 ± 0.082 | 0.779, 0.618, 0.669 |
+| detect | lince_spaeng | wm_cs->es | changed | auc_lang | 3 | 0.725 ± 0.095 | 0.833, 0.654, 0.688 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct | 3 | 0.082 ± 0.099 | 0.192, 0.000, 0.053 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct_lang | 3 | 0.177 ± 0.214 | 0.423, 0.030, 0.079 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | copied | auc | 3 | 0.921 ± 0.062 | 0.983, 0.859, 0.921 |
+| detect | lince_spaeng | wm_cs->es | copied | auc_lang | 3 | 0.943 ± 0.051 | 0.993, 0.891, 0.945 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct | 3 | 0.332 ± 0.318 | 0.682, 0.063, 0.250 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct_lang | 3 | 0.522 ± 0.298 | 0.824, 0.228, 0.514 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_en | all | auc | 3 | 0.985 ± 0.013 | 0.994, 0.991, 0.970 |
+| detect | lince_spaeng | wm_en | all | auc_lang | 3 | 0.995 ± 0.003 | 0.996, 0.998, 0.992 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct | 3 | 0.655 ± 0.170 | 0.830, 0.643, 0.491 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct_lang | 3 | 0.902 ± 0.041 | 0.911, 0.938, 0.857 |
+| detect | lince_spaeng | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_es | all | auc | 3 | 0.927 ± 0.046 | 0.979, 0.897, 0.903 |
+| detect | lince_spaeng | wm_es | all | auc_lang | 3 | 0.948 ± 0.037 | 0.991, 0.925, 0.928 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct | 3 | 0.327 ± 0.282 | 0.652, 0.143, 0.188 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct_lang | 3 | 0.568 ± 0.242 | 0.848, 0.429, 0.429 |
+| detect | lince_spaeng | wm_es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | gluecos_mt | wm_en->hi | k1 | auc | 3 | 0.768 ± 0.107 | 0.744, 0.884, 0.674 |
+| select | gluecos_mt | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | gluecos_mt | wm_en->hi | k1 | tpr_tau | 3 | 0.087 ± 0.120 | 0.017, 0.226, 0.018 |
+| select | gluecos_mt | wm_en->hi | k3 | auc | 3 | 0.752 ± 0.107 | 0.745, 0.862, 0.649 |
+| select | gluecos_mt | wm_en->hi | k3 | chosen | 3 | | en,tr,hinglish; en,hinglish,es; en,tr,hinglish |
+| select | gluecos_mt | wm_en->hi | k3 | tpr_tau | 3 | 0.087 ± 0.120 | 0.017, 0.226, 0.018 |
+| select | gluecos_mt | wm_hi->en | k1 | auc | 3 | 0.780 ± 0.045 | 0.739, 0.829, 0.772 |
+| select | gluecos_mt | wm_hi->en | k1 | chosen | 3 | | en; hinglish; hinglish |
+| select | gluecos_mt | wm_hi->en | k1 | tpr_tau | 3 | 0.094 ± 0.021 | 0.077, 0.118, 0.088 |
+| select | gluecos_mt | wm_hi->en | k3 | auc | 3 | 0.781 ± 0.039 | 0.796, 0.810, 0.737 |
+| select | gluecos_mt | wm_hi->en | k3 | chosen | 3 | | en,hinglish,es; hinglish,en,tr; hinglish,en,tr |
+| select | gluecos_mt | wm_hi->en | k3 | tpr_tau | 3 | 0.094 ± 0.021 | 0.077, 0.118, 0.088 |
+| select | lince_spaeng | wm_cs->en | k1 | auc | 3 | 0.897 ± 0.084 | 0.954, 0.801, 0.937 |
+| select | lince_spaeng | wm_cs->en | k1 | chosen | 3 | | es; hinglish; es |
+| select | lince_spaeng | wm_cs->en | k1 | tpr_tau | 3 | 0.330 ± 0.078 | 0.373, 0.240, 0.378 |
+| select | lince_spaeng | wm_cs->en | k3 | auc | 3 | 0.898 ± 0.077 | 0.947, 0.809, 0.938 |
+| select | lince_spaeng | wm_cs->en | k3 | chosen | 3 | | es,en,tr; hinglish,es,en; es,en,hinglish |
+| select | lince_spaeng | wm_cs->en | k3 | tpr_tau | 3 | 0.337 ± 0.084 | 0.392, 0.240, 0.378 |
+| select | lince_spaeng | wm_cs->es | k1 | auc | 3 | 0.740 ± 0.062 | 0.812, 0.704, 0.704 |
+| select | lince_spaeng | wm_cs->es | k1 | chosen | 3 | | en; en; es |
+| select | lince_spaeng | wm_cs->es | k1 | tpr_tau | 3 | 0.181 ± 0.222 | 0.438, 0.050, 0.056 |
+| select | lince_spaeng | wm_cs->es | k3 | auc | 3 | 0.779 ± 0.084 | 0.800, 0.686, 0.851 |
+| select | lince_spaeng | wm_cs->es | k3 | chosen | 3 | | en,es,hinglish; en,es,hinglish; es,en,hinglish |
+| select | lince_spaeng | wm_cs->es | k3 | tpr_tau | 3 | 0.181 ± 0.222 | 0.438, 0.050, 0.056 |
+| steam |  |  |  | tau | 3 | 2.648 ± 0.078 | 2.594, 2.737, 2.613 |
+| steam | gluecos_mt | wm_en->hi | all | auc_en | 3 | 0.801 ± 0.067 | 0.825, 0.853, 0.725 |
+| steam | gluecos_mt | wm_en->hi | all | auc_es | 3 | 0.583 ± 0.070 | 0.546, 0.663, 0.539 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hi-deva | 3 | 0.512 ± 0.015 | 0.496, 0.517, 0.525 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hinglish | 3 | 0.698 ± 0.051 | 0.689, 0.753, 0.652 |
+| steam | gluecos_mt | wm_en->hi | all | auc_max | 3 | 0.732 ± 0.090 | 0.691, 0.835, 0.670 |
+| steam | gluecos_mt | wm_en->hi | all | auc_raw | 3 | 0.706 ± 0.155 | 0.641, 0.882, 0.594 |
+| steam | gluecos_mt | wm_en->hi | all | auc_tr | 3 | 0.625 ± 0.040 | 0.671, 0.597, 0.608 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_raw | 3 | 0.123 ± 0.090 | 0.078, 0.227, 0.064 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_tau | 3 | 0.128 ± 0.087 | 0.092, 0.227, 0.064 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_en | 3 | 0.787 ± 0.072 | 0.812, 0.843, 0.706 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_es | 3 | 0.585 ± 0.065 | 0.547, 0.659, 0.549 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hi-deva | 3 | 0.517 ± 0.012 | 0.511, 0.510, 0.531 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hinglish | 3 | 0.687 ± 0.052 | 0.662, 0.747, 0.651 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_max | 3 | 0.711 ± 0.100 | 0.668, 0.825, 0.639 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_raw | 3 | 0.673 ± 0.176 | 0.592, 0.875, 0.553 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_tr | 3 | 0.619 ± 0.039 | 0.661, 0.585, 0.612 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_raw | 3 | 0.075 ± 0.101 | 0.025, 0.190, 0.008 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_tau | 3 | 0.086 ± 0.091 | 0.042, 0.190, 0.024 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_en | 3 | 0.899 ± 0.036 | 0.898, 0.936, 0.863 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_es | 3 | 0.569 ± 0.116 | 0.540, 0.697, 0.469 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hi-deva | 3 | 0.488 ± 0.082 | 0.409, 0.573, 0.480 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hinglish | 3 | 0.768 ± 0.095 | 0.838, 0.807, 0.660 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_max | 3 | 0.882 ± 0.050 | 0.826, 0.924, 0.894 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_raw | 3 | 0.918 ± 0.026 | 0.916, 0.945, 0.892 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_tr | 3 | 0.669 ± 0.079 | 0.728, 0.699, 0.578 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_raw | 3 | 0.462 ± 0.077 | 0.381, 0.533, 0.471 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_tau | 3 | 0.422 ± 0.097 | 0.381, 0.533, 0.353 |
+| steam | gluecos_mt | wm_hi->en | all | auc_en | 3 | 0.716 ± 0.028 | 0.742, 0.720, 0.686 |
+| steam | gluecos_mt | wm_hi->en | all | auc_es | 3 | 0.593 ± 0.060 | 0.660, 0.574, 0.544 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hi-deva | 3 | 0.518 ± 0.022 | 0.524, 0.494, 0.536 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hinglish | 3 | 0.772 ± 0.020 | 0.792, 0.773, 0.751 |
+| steam | gluecos_mt | wm_hi->en | all | auc_max | 3 | 0.739 ± 0.023 | 0.763, 0.738, 0.717 |
+| steam | gluecos_mt | wm_hi->en | all | auc_raw | 3 | 0.771 ± 0.023 | 0.780, 0.787, 0.745 |
+| steam | gluecos_mt | wm_hi->en | all | auc_tr | 3 | 0.582 ± 0.022 | 0.607, 0.574, 0.566 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_raw | 3 | 0.109 ± 0.011 | 0.100, 0.121, 0.106 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_tau | 3 | 0.085 ± 0.012 | 0.093, 0.092, 0.071 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_en | 3 | 0.715 ± 0.031 | 0.741, 0.722, 0.681 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_es | 3 | 0.588 ± 0.059 | 0.654, 0.571, 0.540 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hi-deva | 3 | 0.517 ± 0.027 | 0.529, 0.486, 0.537 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hinglish | 3 | 0.772 ± 0.022 | 0.791, 0.777, 0.748 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_max | 3 | 0.735 ± 0.021 | 0.755, 0.738, 0.713 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_raw | 3 | 0.768 ± 0.024 | 0.776, 0.787, 0.741 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_tr | 3 | 0.586 ± 0.026 | 0.616, 0.577, 0.566 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_raw | 3 | 0.100 ± 0.014 | 0.090, 0.116, 0.095 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_tau | 3 | 0.079 ± 0.018 | 0.090, 0.087, 0.058 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_en | 3 | 0.742 ± 0.100 | 0.759, 0.634, 0.833 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_es | 3 | 0.728 ± 0.052 | 0.776, 0.736, 0.672 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hi-deva | 3 | 0.595 ± 0.218 | 0.438, 0.844, 0.503 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hinglish | 3 | 0.736 ± 0.155 | 0.802, 0.560, 0.847 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_max | 3 | 0.836 ± 0.099 | 0.910, 0.723, 0.874 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_raw | 3 | 0.859 ± 0.029 | 0.868, 0.827, 0.881 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_tr | 3 | 0.477 ± 0.071 | 0.431, 0.440, 0.559 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_raw | 3 | 0.373 ± 0.113 | 0.286, 0.333, 0.500 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_tau | 3 | 0.325 ± 0.179 | 0.143, 0.333, 0.500 |
+| steam | lince_spaeng | wm_cs->en | all | auc_en | 3 | 0.850 ± 0.088 | 0.916, 0.749, 0.884 |
+| steam | lince_spaeng | wm_cs->en | all | auc_es | 3 | 0.865 ± 0.126 | 0.961, 0.722, 0.912 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hi-deva | 3 | 0.446 ± 0.196 | 0.323, 0.672, 0.344 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hinglish | 3 | 0.798 ± 0.031 | 0.764, 0.826, 0.803 |
+| steam | lince_spaeng | wm_cs->en | all | auc_max | 3 | 0.879 ± 0.051 | 0.913, 0.820, 0.905 |
+| steam | lince_spaeng | wm_cs->en | all | auc_raw | 3 | 0.890 ± 0.071 | 0.936, 0.808, 0.926 |
+| steam | lince_spaeng | wm_cs->en | all | auc_tr | 3 | 0.673 ± 0.143 | 0.743, 0.508, 0.766 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_raw | 3 | 0.369 ± 0.111 | 0.429, 0.241, 0.436 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_tau | 3 | 0.297 ± 0.048 | 0.330, 0.241, 0.318 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_en | 3 | 0.834 ± 0.100 | 0.913, 0.721, 0.867 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_es | 3 | 0.889 ± 0.130 | 0.969, 0.739, 0.959 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hi-deva | 3 | 0.445 ± 0.200 | 0.318, 0.676, 0.340 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hinglish | 3 | 0.788 ± 0.033 | 0.752, 0.818, 0.793 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_max | 3 | 0.865 ± 0.061 | 0.908, 0.795, 0.890 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_raw | 3 | 0.874 ± 0.084 | 0.932, 0.778, 0.913 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_tr | 3 | 0.672 ± 0.143 | 0.729, 0.509, 0.777 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_raw | 3 | 0.328 ± 0.121 | 0.410, 0.189, 0.385 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_tau | 3 | 0.249 ± 0.063 | 0.314, 0.189, 0.242 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_en | 3 | 0.944 ± 0.031 | 0.958, 0.908, 0.966 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_es | 3 | 0.713 ± 0.109 | 0.834, 0.622, 0.683 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hi-deva | 3 | 0.469 ± 0.157 | 0.388, 0.650, 0.367 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hinglish | 3 | 0.888 ± 0.050 | 0.945, 0.865, 0.854 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_max | 3 | 0.972 ± 0.012 | 0.984, 0.960, 0.974 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_raw | 3 | 0.986 ± 0.008 | 0.993, 0.977, 0.986 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_tr | 3 | 0.723 ± 0.224 | 0.952, 0.505, 0.712 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_raw | 3 | 0.643 ± 0.099 | 0.714, 0.529, 0.684 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_tau | 3 | 0.595 ± 0.080 | 0.571, 0.529, 0.684 |
+| steam | lince_spaeng | wm_cs->es | all | auc_en | 3 | 0.834 ± 0.102 | 0.917, 0.720, 0.866 |
+| steam | lince_spaeng | wm_cs->es | all | auc_es | 3 | 0.909 ± 0.072 | 0.959, 0.827, 0.941 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hi-deva | 3 | 0.427 ± 0.173 | 0.302, 0.624, 0.356 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hinglish | 3 | 0.779 ± 0.031 | 0.792, 0.744, 0.801 |
+| steam | lince_spaeng | wm_cs->es | all | auc_max | 3 | 0.879 ± 0.065 | 0.940, 0.810, 0.887 |
+| steam | lince_spaeng | wm_cs->es | all | auc_raw | 3 | 0.877 ± 0.069 | 0.955, 0.821, 0.856 |
+| steam | lince_spaeng | wm_cs->es | all | auc_tr | 3 | 0.687 ± 0.121 | 0.765, 0.547, 0.748 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_raw | 3 | 0.421 ± 0.284 | 0.730, 0.170, 0.364 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_tau | 3 | 0.391 ± 0.259 | 0.676, 0.170, 0.327 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_en | 3 | 0.824 ± 0.062 | 0.879, 0.757, 0.835 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_es | 3 | 0.795 ± 0.099 | 0.840, 0.681, 0.863 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hi-deva | 3 | 0.444 ± 0.105 | 0.357, 0.561, 0.414 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hinglish | 3 | 0.715 ± 0.034 | 0.689, 0.702, 0.754 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_max | 3 | 0.769 ± 0.063 | 0.800, 0.696, 0.810 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_raw | 3 | 0.725 ± 0.095 | 0.833, 0.654, 0.688 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_tr | 3 | 0.632 ± 0.090 | 0.641, 0.538, 0.717 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_raw | 3 | 0.177 ± 0.214 | 0.423, 0.030, 0.079 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_tau | 3 | 0.161 ± 0.165 | 0.346, 0.030, 0.105 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_en | 3 | 0.839 ± 0.119 | 0.929, 0.704, 0.883 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_es | 3 | 0.955 ± 0.059 | 0.996, 0.887, 0.983 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hi-deva | 3 | 0.420 ± 0.201 | 0.285, 0.651, 0.325 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hinglish | 3 | 0.803 ± 0.036 | 0.824, 0.761, 0.825 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_max | 3 | 0.922 ± 0.063 | 0.982, 0.858, 0.928 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_raw | 3 | 0.943 ± 0.051 | 0.993, 0.891, 0.945 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_tr | 3 | 0.706 ± 0.136 | 0.803, 0.551, 0.764 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.522 ± 0.298 | 0.824, 0.228, 0.514 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.483 ± 0.276 | 0.776, 0.228, 0.444 |
+
+## 14b_sirm_aya (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | gluecos_mt | wm_en | all | auc | 3 | 0.954 ± 0.027 | 0.967, 0.972, 0.924 |
+| detect | gluecos_mt | wm_en | all | auc_lang | 3 | 0.975 ± 0.011 | 0.968, 0.988, 0.970 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct | 3 | 0.444 ± 0.162 | 0.496, 0.574, 0.262 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct_lang | 3 | 0.733 ± 0.109 | 0.674, 0.858, 0.667 |
+| detect | gluecos_mt | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | all | auc | 3 | 0.621 ± 0.181 | 0.514, 0.830, 0.519 |
+| detect | gluecos_mt | wm_en->hi | all | auc_lang | 3 | 0.657 ± 0.185 | 0.594, 0.865, 0.511 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct | 3 | 0.021 ± 0.019 | 0.043, 0.007, 0.014 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct_lang | 3 | 0.144 ± 0.144 | 0.099, 0.305, 0.028 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | auc | 3 | 0.619 ± 0.182 | 0.509, 0.830, 0.519 |
+| detect | gluecos_mt | wm_en->hi | changed | auc_lang | 3 | 0.655 ± 0.186 | 0.588, 0.866, 0.512 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct | 3 | 0.022 ± 0.019 | 0.043, 0.007, 0.014 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.145 ± 0.145 | 0.101, 0.307, 0.029 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | auc | 3 | 0.694 ± 0.229 | 0.883, 0.760, 0.439 |
+| detect | gluecos_mt | wm_en->hi | copied | auc_lang | 3 | 0.722 ± 0.300 | 0.967, 0.811, 0.388 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct_lang | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | all | auc | 3 | 0.985 ± 0.006 | 0.985, 0.992, 0.979 |
+| detect | gluecos_mt | wm_hi | all | auc_lang | 3 | 0.990 ± 0.008 | 0.994, 0.995, 0.980 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct | 3 | 0.728 ± 0.059 | 0.660, 0.766, 0.759 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct_lang | 3 | 0.858 ± 0.019 | 0.851, 0.879, 0.844 |
+| detect | gluecos_mt | wm_hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc | 3 | 0.987 ± 0.005 | 0.985, 0.992, 0.984 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc_lang | 3 | 0.992 ± 0.005 | 0.994, 0.996, 0.985 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct | 3 | 0.730 ± 0.066 | 0.654, 0.774, 0.763 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct_lang | 3 | 0.862 ± 0.019 | 0.853, 0.883, 0.849 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc | 3 | 0.879 ± 0.187 | 0.995, 0.980, 0.663 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc_lang | 3 | 0.872 ± 0.205 | 0.992, 0.989, 0.635 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct | 3 | 0.600 ± 0.173 | 0.800, 0.500, 0.500 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct_lang | 3 | 0.683 ± 0.161 | 0.800, 0.750, 0.500 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | all | auc | 3 | 0.738 ± 0.058 | 0.802, 0.726, 0.688 |
+| detect | gluecos_mt | wm_hi->en | all | auc_lang | 3 | 0.743 ± 0.016 | 0.759, 0.741, 0.728 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct | 3 | 0.138 ± 0.043 | 0.184, 0.099, 0.129 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct_lang | 3 | 0.126 ± 0.019 | 0.128, 0.106, 0.144 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | changed | auc | 3 | 0.740 ± 0.058 | 0.802, 0.730, 0.688 |
+| detect | gluecos_mt | wm_hi->en | changed | auc_lang | 3 | 0.744 ± 0.016 | 0.760, 0.744, 0.729 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct | 3 | 0.138 ± 0.046 | 0.190, 0.100, 0.124 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.126 ± 0.017 | 0.131, 0.107, 0.139 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | copied | auc | 3 | 0.537 ± 0.317 | 0.795, 0.184, 0.633 |
+| detect | gluecos_mt | wm_hi->en | copied | auc_lang | 3 | 0.569 ± 0.221 | 0.730, 0.316, 0.661 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct | 3 | 0.167 ± 0.289 | 0.000, 0.000, 0.500 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct_lang | 3 | 0.167 ± 0.289 | 0.000, 0.000, 0.500 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | all | auc | 3 | 0.969 ± 0.022 | 0.989, 0.945, 0.972 |
+| detect | lince_spaeng | wm_cs | all | auc_lang | 3 | 0.983 ± 0.017 | 0.997, 0.965, 0.988 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct | 3 | 0.518 ± 0.240 | 0.777, 0.304, 0.473 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct_lang | 3 | 0.735 ± 0.194 | 0.911, 0.527, 0.768 |
+| detect | lince_spaeng | wm_cs | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc | 3 | 0.976 ± 0.008 | 0.986, 0.970, 0.972 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc_lang | 3 | 0.989 ± 0.008 | 0.997, 0.983, 0.986 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct | 3 | 0.543 ± 0.126 | 0.683, 0.438, 0.509 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct_lang | 3 | 0.781 ± 0.151 | 0.927, 0.625, 0.792 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc | 3 | 0.963 ± 0.034 | 0.991, 0.926, 0.972 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc_lang | 3 | 0.979 ± 0.024 | 0.996, 0.951, 0.989 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct | 3 | 0.492 ± 0.317 | 0.831, 0.203, 0.441 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct_lang | 3 | 0.700 ± 0.228 | 0.901, 0.453, 0.746 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | all | auc | 3 | 0.861 ± 0.082 | 0.949, 0.787, 0.846 |
+| detect | lince_spaeng | wm_cs->en | all | auc_lang | 3 | 0.899 ± 0.055 | 0.947, 0.839, 0.912 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct | 3 | 0.164 ± 0.165 | 0.330, 0.000, 0.161 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct_lang | 3 | 0.345 ± 0.107 | 0.420, 0.223, 0.393 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | changed | auc | 3 | 0.852 ± 0.088 | 0.948, 0.774, 0.835 |
+| detect | lince_spaeng | wm_cs->en | changed | auc_lang | 3 | 0.893 ± 0.058 | 0.944, 0.829, 0.905 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct | 3 | 0.146 ± 0.157 | 0.311, 0.000, 0.127 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct_lang | 3 | 0.315 ± 0.122 | 0.406, 0.176, 0.363 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | copied | auc | 3 | 0.949 ± 0.030 | 0.977, 0.918, 0.951 |
+| detect | lince_spaeng | wm_cs->en | copied | auc_lang | 3 | 0.973 ± 0.027 | 0.991, 0.942, 0.987 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct | 3 | 0.389 ± 0.347 | 0.667, 0.000, 0.500 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct_lang | 3 | 0.689 ± 0.019 | 0.667, 0.700, 0.700 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | all | auc | 3 | 0.836 ± 0.086 | 0.930, 0.761, 0.817 |
+| detect | lince_spaeng | wm_cs->es | all | auc_lang | 3 | 0.862 ± 0.080 | 0.950, 0.794, 0.841 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct | 3 | 0.179 ± 0.217 | 0.420, 0.000, 0.116 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct_lang | 3 | 0.336 ± 0.285 | 0.643, 0.080, 0.286 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | changed | auc | 3 | 0.761 ± 0.104 | 0.880, 0.710, 0.692 |
+| detect | lince_spaeng | wm_cs->es | changed | auc_lang | 3 | 0.784 ± 0.106 | 0.905, 0.736, 0.711 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct | 3 | 0.079 ± 0.120 | 0.217, 0.000, 0.020 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct_lang | 3 | 0.224 ± 0.204 | 0.457, 0.075, 0.140 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | copied | auc | 3 | 0.896 ± 0.081 | 0.965, 0.808, 0.917 |
+| detect | lince_spaeng | wm_cs->es | copied | auc_lang | 3 | 0.925 ± 0.070 | 0.981, 0.847, 0.946 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct | 3 | 0.251 ± 0.285 | 0.561, 0.000, 0.194 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct_lang | 3 | 0.420 ± 0.344 | 0.773, 0.085, 0.403 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_en | all | auc | 3 | 0.985 ± 0.013 | 0.994, 0.991, 0.970 |
+| detect | lince_spaeng | wm_en | all | auc_lang | 3 | 0.995 ± 0.003 | 0.996, 0.998, 0.992 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct | 3 | 0.655 ± 0.170 | 0.830, 0.643, 0.491 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct_lang | 3 | 0.902 ± 0.041 | 0.911, 0.938, 0.857 |
+| detect | lince_spaeng | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_es | all | auc | 3 | 0.927 ± 0.046 | 0.979, 0.897, 0.903 |
+| detect | lince_spaeng | wm_es | all | auc_lang | 3 | 0.948 ± 0.037 | 0.991, 0.925, 0.928 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct | 3 | 0.327 ± 0.282 | 0.652, 0.143, 0.188 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct_lang | 3 | 0.568 ± 0.242 | 0.848, 0.429, 0.429 |
+| detect | lince_spaeng | wm_es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | gluecos_mt | wm_en->hi | k1 | auc | 3 | 0.793 ± 0.096 | 0.770, 0.899, 0.711 |
+| select | gluecos_mt | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | gluecos_mt | wm_en->hi | k1 | tpr_tau | 3 | 0.191 ± 0.159 | 0.130, 0.371, 0.072 |
+| select | gluecos_mt | wm_en->hi | k3 | auc | 3 | 0.796 ± 0.087 | 0.803, 0.878, 0.706 |
+| select | gluecos_mt | wm_en->hi | k3 | chosen | 3 | | en,tr,hinglish; en,hinglish,es; en,tr,es |
+| select | gluecos_mt | wm_en->hi | k3 | tpr_tau | 3 | 0.196 ± 0.122 | 0.174, 0.329, 0.087 |
+| select | gluecos_mt | wm_hi->en | k1 | auc | 3 | 0.713 ± 0.060 | 0.730, 0.646, 0.762 |
+| select | gluecos_mt | wm_hi->en | k1 | chosen | 3 | | en; en; hinglish |
+| select | gluecos_mt | wm_hi->en | k1 | tpr_tau | 3 | 0.107 ± 0.073 | 0.191, 0.072, 0.058 |
+| select | gluecos_mt | wm_hi->en | k3 | auc | 3 | 0.738 ± 0.069 | 0.799, 0.662, 0.752 |
+| select | gluecos_mt | wm_hi->en | k3 | chosen | 3 | | en,hinglish,es; en,hinglish,es; hinglish,hi-deva,tr |
+| select | gluecos_mt | wm_hi->en | k3 | tpr_tau | 3 | 0.098 ± 0.095 | 0.206, 0.058, 0.029 |
+| select | lince_spaeng | wm_cs->en | k1 | auc | 3 | 0.931 ± 0.068 | 0.985, 0.854, 0.953 |
+| select | lince_spaeng | wm_cs->en | k1 | chosen | 3 | | es; hinglish; es |
+| select | lince_spaeng | wm_cs->en | k1 | tpr_tau | 3 | 0.508 ± 0.287 | 0.784, 0.212, 0.529 |
+| select | lince_spaeng | wm_cs->en | k3 | auc | 3 | 0.904 ± 0.089 | 0.965, 0.802, 0.946 |
+| select | lince_spaeng | wm_cs->en | k3 | chosen | 3 | | es,en,tr; hinglish,en,es; es,hinglish,en |
+| select | lince_spaeng | wm_cs->en | k3 | tpr_tau | 3 | 0.391 ± 0.179 | 0.569, 0.212, 0.392 |
+| select | lince_spaeng | wm_cs->es | k1 | auc | 3 | 0.742 ± 0.173 | 0.936, 0.602, 0.687 |
+| select | lince_spaeng | wm_cs->es | k1 | chosen | 3 | | en; es; es |
+| select | lince_spaeng | wm_cs->es | k1 | tpr_tau | 3 | 0.270 ± 0.278 | 0.577, 0.033, 0.200 |
+| select | lince_spaeng | wm_cs->es | k3 | auc | 3 | 0.861 ± 0.065 | 0.930, 0.801, 0.851 |
+| select | lince_spaeng | wm_cs->es | k3 | chosen | 3 | | en,es,tr; es,hinglish,en; es,en,tr |
+| select | lince_spaeng | wm_cs->es | k3 | tpr_tau | 3 | 0.304 ± 0.210 | 0.538, 0.133, 0.240 |
+| steam |  |  |  | tau | 3 | 3.187 ± 0.229 | 3.316, 3.322, 2.923 |
+| steam | gluecos_mt | wm_en->hi | all | auc_en | 3 | 0.765 ± 0.053 | 0.774, 0.813, 0.708 |
+| steam | gluecos_mt | wm_en->hi | all | auc_es | 3 | 0.607 ± 0.036 | 0.609, 0.642, 0.569 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hi-deva | 3 | 0.461 ± 0.042 | 0.452, 0.424, 0.506 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hinglish | 3 | 0.636 ± 0.116 | 0.597, 0.766, 0.544 |
+| steam | gluecos_mt | wm_en->hi | all | auc_max | 3 | 0.783 ± 0.086 | 0.788, 0.866, 0.694 |
+| steam | gluecos_mt | wm_en->hi | all | auc_raw | 3 | 0.657 ± 0.185 | 0.594, 0.865, 0.511 |
+| steam | gluecos_mt | wm_en->hi | all | auc_tr | 3 | 0.659 ± 0.094 | 0.764, 0.583, 0.631 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_raw | 3 | 0.144 ± 0.144 | 0.099, 0.305, 0.028 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_tau | 3 | 0.130 ± 0.043 | 0.121, 0.177, 0.092 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_en | 3 | 0.764 ± 0.053 | 0.772, 0.812, 0.708 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_es | 3 | 0.605 ± 0.037 | 0.606, 0.642, 0.567 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hi-deva | 3 | 0.464 ± 0.041 | 0.457, 0.427, 0.509 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hinglish | 3 | 0.637 ± 0.116 | 0.599, 0.768, 0.544 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_max | 3 | 0.783 ± 0.086 | 0.787, 0.867, 0.695 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_raw | 3 | 0.655 ± 0.186 | 0.588, 0.866, 0.512 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_tr | 3 | 0.659 ± 0.093 | 0.763, 0.585, 0.630 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_raw | 3 | 0.145 ± 0.145 | 0.101, 0.307, 0.029 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_tau | 3 | 0.131 ± 0.044 | 0.122, 0.179, 0.093 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_en | 3 | 0.889 ± 0.067 | 0.921, 0.934, 0.811 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_es | 3 | 0.745 ± 0.186 | 0.847, 0.531, 0.857 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hi-deva | 3 | 0.081 ± 0.053 | 0.120, 0.020, 0.102 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hinglish | 3 | 0.512 ± 0.070 | 0.500, 0.587, 0.449 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_max | 3 | 0.724 ± 0.183 | 0.852, 0.806, 0.515 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_raw | 3 | 0.722 ± 0.300 | 0.967, 0.811, 0.388 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_tr | 3 | 0.636 ± 0.277 | 0.806, 0.316, 0.786 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_raw | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_tau | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam | gluecos_mt | wm_hi->en | all | auc_en | 3 | 0.676 ± 0.050 | 0.717, 0.690, 0.621 |
+| steam | gluecos_mt | wm_hi->en | all | auc_es | 3 | 0.618 ± 0.052 | 0.677, 0.588, 0.587 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hi-deva | 3 | 0.543 ± 0.045 | 0.502, 0.535, 0.591 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hinglish | 3 | 0.693 ± 0.032 | 0.725, 0.661, 0.693 |
+| steam | gluecos_mt | wm_hi->en | all | auc_max | 3 | 0.709 ± 0.041 | 0.743, 0.663, 0.722 |
+| steam | gluecos_mt | wm_hi->en | all | auc_raw | 3 | 0.743 ± 0.016 | 0.759, 0.741, 0.728 |
+| steam | gluecos_mt | wm_hi->en | all | auc_tr | 3 | 0.607 ± 0.046 | 0.656, 0.566, 0.598 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_raw | 3 | 0.126 ± 0.019 | 0.128, 0.106, 0.144 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_tau | 3 | 0.038 ± 0.004 | 0.043, 0.035, 0.036 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_en | 3 | 0.676 ± 0.053 | 0.720, 0.692, 0.618 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_es | 3 | 0.617 ± 0.052 | 0.678, 0.587, 0.588 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hi-deva | 3 | 0.542 ± 0.045 | 0.502, 0.532, 0.591 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hinglish | 3 | 0.694 ± 0.031 | 0.725, 0.663, 0.695 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_max | 3 | 0.711 ± 0.043 | 0.748, 0.664, 0.720 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_raw | 3 | 0.744 ± 0.016 | 0.760, 0.744, 0.729 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_tr | 3 | 0.611 ± 0.048 | 0.662, 0.567, 0.605 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_raw | 3 | 0.126 ± 0.017 | 0.131, 0.107, 0.139 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_tau | 3 | 0.036 ± 0.007 | 0.044, 0.036, 0.029 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_en | 3 | 0.609 ± 0.206 | 0.621, 0.398, 0.809 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_es | 3 | 0.665 ± 0.125 | 0.654, 0.796, 0.546 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hi-deva | 3 | 0.645 ± 0.216 | 0.492, 0.893, 0.551 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hinglish | 3 | 0.554 ± 0.168 | 0.732, 0.398, 0.531 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_max | 3 | 0.657 ± 0.136 | 0.571, 0.587, 0.814 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_raw | 3 | 0.569 ± 0.221 | 0.730, 0.316, 0.661 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_tr | 3 | 0.336 ± 0.177 | 0.469, 0.403, 0.135 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_raw | 3 | 0.167 ± 0.289 | 0.000, 0.000, 0.500 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_tau | 3 | 0.167 ± 0.289 | 0.000, 0.000, 0.500 |
+| steam | lince_spaeng | wm_cs->en | all | auc_en | 3 | 0.844 ± 0.071 | 0.916, 0.773, 0.843 |
+| steam | lince_spaeng | wm_cs->en | all | auc_es | 3 | 0.890 ± 0.108 | 0.969, 0.767, 0.935 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hi-deva | 3 | 0.436 ± 0.238 | 0.241, 0.701, 0.366 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hinglish | 3 | 0.796 ± 0.055 | 0.742, 0.852, 0.794 |
+| steam | lince_spaeng | wm_cs->en | all | auc_max | 3 | 0.895 ± 0.075 | 0.951, 0.810, 0.925 |
+| steam | lince_spaeng | wm_cs->en | all | auc_raw | 3 | 0.899 ± 0.055 | 0.947, 0.839, 0.912 |
+| steam | lince_spaeng | wm_cs->en | all | auc_tr | 3 | 0.677 ± 0.155 | 0.798, 0.502, 0.730 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_raw | 3 | 0.345 ± 0.107 | 0.420, 0.223, 0.393 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_tau | 3 | 0.301 ± 0.157 | 0.348, 0.125, 0.429 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_en | 3 | 0.836 ± 0.076 | 0.914, 0.763, 0.830 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_es | 3 | 0.897 ± 0.105 | 0.972, 0.777, 0.941 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hi-deva | 3 | 0.431 ± 0.237 | 0.238, 0.696, 0.359 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hinglish | 3 | 0.796 ± 0.056 | 0.741, 0.854, 0.794 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_max | 3 | 0.892 ± 0.079 | 0.951, 0.802, 0.923 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_raw | 3 | 0.893 ± 0.058 | 0.944, 0.829, 0.905 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_tr | 3 | 0.671 ± 0.156 | 0.789, 0.494, 0.730 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_raw | 3 | 0.315 ± 0.122 | 0.406, 0.176, 0.363 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_tau | 3 | 0.286 ± 0.159 | 0.340, 0.108, 0.412 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_en | 3 | 0.931 ± 0.049 | 0.949, 0.876, 0.968 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_es | 3 | 0.811 ± 0.129 | 0.901, 0.663, 0.869 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hi-deva | 3 | 0.496 ± 0.231 | 0.300, 0.751, 0.439 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hinglish | 3 | 0.800 ± 0.039 | 0.763, 0.841, 0.797 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_max | 3 | 0.933 ± 0.030 | 0.955, 0.898, 0.945 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_raw | 3 | 0.973 ± 0.027 | 0.991, 0.942, 0.987 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_tr | 3 | 0.759 ± 0.191 | 0.963, 0.584, 0.731 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_raw | 3 | 0.689 ± 0.019 | 0.667, 0.700, 0.700 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_tau | 3 | 0.467 ± 0.153 | 0.500, 0.300, 0.600 |
+| steam | lince_spaeng | wm_cs->es | all | auc_en | 3 | 0.827 ± 0.070 | 0.892, 0.754, 0.835 |
+| steam | lince_spaeng | wm_cs->es | all | auc_es | 3 | 0.897 ± 0.080 | 0.959, 0.806, 0.925 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hi-deva | 3 | 0.419 ± 0.235 | 0.214, 0.676, 0.368 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hinglish | 3 | 0.770 ± 0.054 | 0.732, 0.831, 0.747 |
+| steam | lince_spaeng | wm_cs->es | all | auc_max | 3 | 0.873 ± 0.096 | 0.951, 0.765, 0.904 |
+| steam | lince_spaeng | wm_cs->es | all | auc_raw | 3 | 0.862 ± 0.080 | 0.950, 0.794, 0.841 |
+| steam | lince_spaeng | wm_cs->es | all | auc_tr | 3 | 0.686 ± 0.159 | 0.812, 0.507, 0.739 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_raw | 3 | 0.336 ± 0.285 | 0.643, 0.080, 0.286 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_tau | 3 | 0.312 ± 0.228 | 0.482, 0.054, 0.402 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_en | 3 | 0.848 ± 0.059 | 0.907, 0.789, 0.848 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_es | 3 | 0.840 ± 0.077 | 0.914, 0.761, 0.846 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hi-deva | 3 | 0.397 ± 0.217 | 0.196, 0.627, 0.367 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hinglish | 3 | 0.734 ± 0.073 | 0.709, 0.816, 0.677 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_max | 3 | 0.845 ± 0.080 | 0.929, 0.770, 0.835 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_raw | 3 | 0.784 ± 0.106 | 0.905, 0.736, 0.711 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_tr | 3 | 0.682 ± 0.135 | 0.792, 0.532, 0.724 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_raw | 3 | 0.224 ± 0.204 | 0.457, 0.075, 0.140 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_tau | 3 | 0.220 ± 0.126 | 0.304, 0.075, 0.280 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_en | 3 | 0.810 ± 0.081 | 0.882, 0.723, 0.824 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_es | 3 | 0.942 ± 0.082 | 0.990, 0.847, 0.989 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hi-deva | 3 | 0.438 ± 0.253 | 0.227, 0.719, 0.368 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hinglish | 3 | 0.799 ± 0.049 | 0.748, 0.845, 0.803 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_max | 3 | 0.895 ± 0.116 | 0.966, 0.761, 0.959 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_raw | 3 | 0.925 ± 0.070 | 0.981, 0.847, 0.946 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_tr | 3 | 0.688 ± 0.179 | 0.826, 0.486, 0.752 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.420 ± 0.344 | 0.773, 0.085, 0.403 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.380 ± 0.304 | 0.606, 0.034, 0.500 |
+
+## 14b_unigram (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | gluecos_mt | wm_en | all | auc | 3 | 0.989 ± 0.009 | 0.981, 0.989, 0.998 |
+| detect | gluecos_mt | wm_en | all | auc_lang | 3 | 0.992 ± 0.009 | 0.982, 0.995, 0.999 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct | 3 | 0.910 ± 0.047 | 0.887, 0.879, 0.965 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct_lang | 3 | 0.905 ± 0.073 | 0.844, 0.887, 0.986 |
+| detect | gluecos_mt | wm_en | all | tpr_z4 | 3 | 0.277 ± 0.177 | 0.454, 0.277, 0.099 |
+| detect | gluecos_mt | wm_en->hi | all | auc | 3 | 0.771 ± 0.018 | 0.790, 0.756, 0.768 |
+| detect | gluecos_mt | wm_en->hi | all | auc_lang | 3 | 0.694 ± 0.103 | 0.637, 0.633, 0.813 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct | 3 | 0.213 ± 0.065 | 0.284, 0.156, 0.199 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct_lang | 3 | 0.165 ± 0.090 | 0.149, 0.085, 0.262 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_z4 | 3 | 0.028 ± 0.028 | 0.057, 0.028, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | auc | 3 | 0.749 ± 0.015 | 0.766, 0.739, 0.741 |
+| detect | gluecos_mt | wm_en->hi | changed | auc_lang | 3 | 0.658 ± 0.115 | 0.579, 0.605, 0.790 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct | 3 | 0.146 ± 0.027 | 0.177, 0.132, 0.128 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.094 ± 0.085 | 0.035, 0.054, 0.192 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_z4 | 3 | 0.011 ± 0.010 | 0.018, 0.016, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | auc | 3 | 0.934 ± 0.044 | 0.890, 0.935, 0.977 |
+| detect | gluecos_mt | wm_en->hi | copied | auc_lang | 3 | 0.929 ± 0.059 | 0.870, 0.927, 0.989 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct | 3 | 0.627 ± 0.183 | 0.714, 0.417, 0.750 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct_lang | 3 | 0.612 ± 0.198 | 0.607, 0.417, 0.812 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_z4 | 3 | 0.127 ± 0.113 | 0.214, 0.167, 0.000 |
+| detect | gluecos_mt | wm_hi | all | auc | 3 | 0.999 ± 0.001 | 1.000, 0.998, 1.000 |
+| detect | gluecos_mt | wm_hi | all | auc_lang | 3 | 0.998 ± 0.003 | 0.999, 0.994, 1.000 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct | 3 | 0.991 ± 0.016 | 1.000, 0.972, 1.000 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct_lang | 3 | 0.972 ± 0.026 | 0.965, 0.950, 1.000 |
+| detect | gluecos_mt | wm_hi | all | tpr_z4 | 3 | 0.683 ± 0.211 | 0.794, 0.816, 0.440 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc | 3 | 0.999 ± 0.001 | 1.000, 0.998, 1.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc_lang | 3 | 0.998 ± 0.003 | 0.999, 0.994, 1.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct | 3 | 0.990 ± 0.017 | 1.000, 0.971, 1.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct_lang | 3 | 0.971 ± 0.026 | 0.964, 0.949, 1.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_z4 | 3 | 0.690 ± 0.215 | 0.804, 0.824, 0.443 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_z4 | 3 | 0.444 ± 0.139 | 0.333, 0.600, 0.400 |
+| detect | gluecos_mt | wm_hi->en | all | auc | 3 | 0.753 ± 0.054 | 0.767, 0.693, 0.800 |
+| detect | gluecos_mt | wm_hi->en | all | auc_lang | 3 | 0.806 ± 0.037 | 0.800, 0.773, 0.846 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct | 3 | 0.175 ± 0.057 | 0.184, 0.113, 0.227 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct_lang | 3 | 0.215 ± 0.117 | 0.170, 0.128, 0.348 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_z4 | 3 | 0.005 ± 0.008 | 0.000, 0.014, 0.000 |
+| detect | gluecos_mt | wm_hi->en | changed | auc | 3 | 0.746 ± 0.058 | 0.760, 0.682, 0.796 |
+| detect | gluecos_mt | wm_hi->en | changed | auc_lang | 3 | 0.800 ± 0.040 | 0.795, 0.763, 0.843 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct | 3 | 0.157 ± 0.068 | 0.176, 0.081, 0.213 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.199 ± 0.125 | 0.162, 0.096, 0.338 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_z4 | 3 | 0.002 ± 0.004 | 0.000, 0.007, 0.000 |
+| detect | gluecos_mt | wm_hi->en | copied | auc | 3 | 0.931 ± 0.033 | 0.945, 0.954, 0.893 |
+| detect | gluecos_mt | wm_hi->en | copied | auc_lang | 3 | 0.958 ± 0.017 | 0.948, 0.977, 0.948 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct | 3 | 0.611 ± 0.217 | 0.400, 0.833, 0.600 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct_lang | 3 | 0.611 ± 0.217 | 0.400, 0.833, 0.600 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_z4 | 3 | 0.056 ± 0.096 | 0.000, 0.167, 0.000 |
+| detect | lince_spaeng | wm_cs | all | auc | 3 | 1.000 ± 0.000 | 0.999, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | all | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct | 3 | 0.994 ± 0.005 | 0.991, 0.991, 1.000 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct_lang | 3 | 0.991 ± 0.000 | 0.991, 0.991, 0.991 |
+| detect | lince_spaeng | wm_cs | all | tpr_z4 | 3 | 0.839 ± 0.099 | 0.946, 0.821, 0.750 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc | 3 | 0.999 ± 0.001 | 0.998, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc_lang | 3 | 1.000 ± 0.001 | 0.999, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct | 3 | 0.990 ± 0.017 | 0.970, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct_lang | 3 | 0.982 ± 0.016 | 0.970, 1.000, 0.976 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_z4 | 3 | 0.781 ± 0.122 | 0.909, 0.766, 0.667 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct | 3 | 0.995 ± 0.009 | 1.000, 0.985, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct_lang | 3 | 0.995 ± 0.009 | 1.000, 0.985, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_z4 | 3 | 0.875 ± 0.082 | 0.962, 0.862, 0.800 |
+| detect | lince_spaeng | wm_cs->en | all | auc | 3 | 0.748 ± 0.188 | 0.539, 0.804, 0.901 |
+| detect | lince_spaeng | wm_cs->en | all | auc_lang | 3 | 0.786 ± 0.220 | 0.539, 0.858, 0.960 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct | 3 | 0.250 ± 0.142 | 0.089, 0.304, 0.357 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct_lang | 3 | 0.336 ± 0.268 | 0.062, 0.348, 0.598 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_z4 | 3 | 0.039 ± 0.019 | 0.018, 0.054, 0.045 |
+| detect | lince_spaeng | wm_cs->en | changed | auc | 3 | 0.732 ± 0.194 | 0.516, 0.787, 0.892 |
+| detect | lince_spaeng | wm_cs->en | changed | auc_lang | 3 | 0.773 ± 0.229 | 0.516, 0.845, 0.957 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct | 3 | 0.205 ± 0.124 | 0.066, 0.245, 0.304 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct_lang | 3 | 0.300 ± 0.265 | 0.038, 0.294, 0.569 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_z4 | 3 | 0.016 ± 0.011 | 0.009, 0.029, 0.010 |
+| detect | lince_spaeng | wm_cs->en | copied | auc | 3 | 0.966 ± 0.030 | 0.932, 0.979, 0.987 |
+| detect | lince_spaeng | wm_cs->en | copied | auc_lang | 3 | 0.973 ± 0.033 | 0.935, 0.988, 0.995 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct | 3 | 0.767 ± 0.231 | 0.500, 0.900, 0.900 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct_lang | 3 | 0.767 ± 0.231 | 0.500, 0.900, 0.900 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_z4 | 3 | 0.289 ± 0.117 | 0.167, 0.300, 0.400 |
+| detect | lince_spaeng | wm_cs->es | all | auc | 3 | 0.962 ± 0.030 | 0.981, 0.928, 0.977 |
+| detect | lince_spaeng | wm_cs->es | all | auc_lang | 3 | 0.959 ± 0.025 | 0.988, 0.943, 0.946 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct | 3 | 0.851 ± 0.076 | 0.929, 0.777, 0.848 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct_lang | 3 | 0.830 ± 0.112 | 0.955, 0.795, 0.741 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_z4 | 3 | 0.449 ± 0.186 | 0.661, 0.375, 0.312 |
+| detect | lince_spaeng | wm_cs->es | changed | auc | 3 | 0.852 ± 0.106 | 0.907, 0.730, 0.920 |
+| detect | lince_spaeng | wm_cs->es | changed | auc_lang | 3 | 0.849 ± 0.082 | 0.941, 0.785, 0.821 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct | 3 | 0.541 ± 0.175 | 0.727, 0.379, 0.516 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct_lang | 3 | 0.502 ± 0.235 | 0.773, 0.379, 0.355 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_z4 | 3 | 0.057 ± 0.071 | 0.136, 0.034, 0.000 |
+| detect | lince_spaeng | wm_cs->es | copied | auc | 3 | 0.999 ± 0.001 | 0.999, 0.997, 0.999 |
+| detect | lince_spaeng | wm_cs->es | copied | auc_lang | 3 | 0.998 ± 0.003 | 1.000, 0.999, 0.994 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct | 3 | 0.956 ± 0.035 | 0.978, 0.916, 0.975 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct_lang | 3 | 0.943 ± 0.056 | 1.000, 0.940, 0.889 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_z4 | 3 | 0.572 ± 0.191 | 0.789, 0.494, 0.432 |
+| detect | lince_spaeng | wm_en | all | auc | 3 | 0.993 ± 0.011 | 0.980, 0.998, 1.000 |
+| detect | lince_spaeng | wm_en | all | auc_lang | 3 | 0.993 ± 0.012 | 0.978, 1.000, 1.000 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct | 3 | 0.926 ± 0.083 | 0.830, 0.964, 0.982 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct_lang | 3 | 0.923 ± 0.119 | 0.786, 0.982, 1.000 |
+| detect | lince_spaeng | wm_en | all | tpr_z4 | 3 | 0.399 ± 0.072 | 0.393, 0.473, 0.330 |
+| detect | lince_spaeng | wm_es | all | auc | 3 | 0.993 ± 0.008 | 0.999, 0.984, 0.997 |
+| detect | lince_spaeng | wm_es | all | auc_lang | 3 | 0.993 ± 0.006 | 1.000, 0.992, 0.988 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct | 3 | 0.914 ± 0.089 | 0.982, 0.812, 0.946 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct_lang | 3 | 0.887 ± 0.090 | 0.991, 0.830, 0.839 |
+| detect | lince_spaeng | wm_es | all | tpr_z4 | 3 | 0.333 ± 0.183 | 0.545, 0.223, 0.232 |
+| select | gluecos_mt | wm_en->hi | k1 | auc | 3 | 0.830 ± 0.042 | 0.830, 0.788, 0.873 |
+| select | gluecos_mt | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | gluecos_mt | wm_en->hi | k1 | tpr_tau | 3 | 0.177 ± 0.071 | 0.200, 0.097, 0.233 |
+| select | gluecos_mt | wm_en->hi | k3 | auc | 3 | 0.824 ± 0.038 | 0.823, 0.786, 0.862 |
+| select | gluecos_mt | wm_en->hi | k3 | chosen | 3 | | en,hinglish,hi-deva; en,hinglish,hi-deva; en,hi-deva,hinglish |
+| select | gluecos_mt | wm_en->hi | k3 | tpr_tau | 3 | 0.177 ± 0.071 | 0.200, 0.097, 0.233 |
+| select | gluecos_mt | wm_hi->en | k1 | auc | 3 | 0.839 ± 0.088 | 0.743, 0.858, 0.915 |
+| select | gluecos_mt | wm_hi->en | k1 | chosen | 3 | | en; hinglish; hinglish |
+| select | gluecos_mt | wm_hi->en | k1 | tpr_tau | 3 | 0.261 ± 0.133 | 0.152, 0.224, 0.409 |
+| select | gluecos_mt | wm_hi->en | k3 | auc | 3 | 0.843 ± 0.040 | 0.827, 0.814, 0.889 |
+| select | gluecos_mt | wm_hi->en | k3 | chosen | 3 | | en,hinglish,hi-deva; hinglish,en,tr; hinglish,hi-deva,en |
+| select | gluecos_mt | wm_hi->en | k3 | tpr_tau | 3 | 0.231 ± 0.007 | 0.227, 0.239, 0.227 |
+| select | lince_spaeng | wm_cs->en | k1 | auc | 3 | 0.963 ± 0.023 | 0.949, 0.950, 0.990 |
+| select | lince_spaeng | wm_cs->en | k1 | chosen | 3 | | es; es; es |
+| select | lince_spaeng | wm_cs->en | k1 | tpr_tau | 3 | 0.641 ± 0.059 | 0.596, 0.620, 0.708 |
+| select | lince_spaeng | wm_cs->en | k3 | auc | 3 | 0.960 ± 0.025 | 0.945, 0.946, 0.989 |
+| select | lince_spaeng | wm_cs->en | k3 | chosen | 3 | | es,hi-deva,en; es,en,hinglish; es,en,hi-deva |
+| select | lince_spaeng | wm_cs->en | k3 | tpr_tau | 3 | 0.590 ± 0.135 | 0.442, 0.620, 0.708 |
+| select | lince_spaeng | wm_cs->es | k1 | auc | 3 | 0.863 ± 0.028 | 0.884, 0.873, 0.831 |
+| select | lince_spaeng | wm_cs->es | k1 | chosen | 3 | | es; en; es |
+| select | lince_spaeng | wm_cs->es | k1 | tpr_tau | 3 | 0.622 ± 0.170 | 0.750, 0.688, 0.429 |
+| select | lince_spaeng | wm_cs->es | k3 | auc | 3 | 0.920 ± 0.045 | 0.926, 0.873, 0.961 |
+| select | lince_spaeng | wm_cs->es | k3 | chosen | 3 | | es,en,hinglish; en,es,hinglish; es,en,hi-deva |
+| select | lince_spaeng | wm_cs->es | k3 | tpr_tau | 3 | 0.749 ± 0.061 | 0.750, 0.688, 0.810 |
+| steam |  |  |  | tau | 3 | 2.592 ± 0.207 | 2.532, 2.421, 2.823 |
+| steam | gluecos_mt | wm_en->hi | all | auc_en | 3 | 0.837 ± 0.054 | 0.840, 0.783, 0.890 |
+| steam | gluecos_mt | wm_en->hi | all | auc_es | 3 | 0.469 ± 0.045 | 0.425, 0.465, 0.516 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hi-deva | 3 | 0.626 ± 0.093 | 0.616, 0.538, 0.723 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hinglish | 3 | 0.718 ± 0.056 | 0.760, 0.655, 0.741 |
+| steam | gluecos_mt | wm_en->hi | all | auc_max | 3 | 0.762 ± 0.061 | 0.751, 0.708, 0.828 |
+| steam | gluecos_mt | wm_en->hi | all | auc_raw | 3 | 0.694 ± 0.103 | 0.637, 0.633, 0.813 |
+| steam | gluecos_mt | wm_en->hi | all | auc_tr | 3 | 0.512 ± 0.014 | 0.514, 0.497, 0.525 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_raw | 3 | 0.165 ± 0.090 | 0.149, 0.085, 0.262 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_tau | 3 | 0.165 ± 0.048 | 0.220, 0.128, 0.149 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_en | 3 | 0.826 ± 0.053 | 0.822, 0.774, 0.881 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_es | 3 | 0.472 ± 0.041 | 0.436, 0.462, 0.517 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hi-deva | 3 | 0.629 ± 0.090 | 0.617, 0.547, 0.725 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hinglish | 3 | 0.697 ± 0.051 | 0.729, 0.638, 0.722 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_max | 3 | 0.740 ± 0.061 | 0.720, 0.691, 0.809 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_raw | 3 | 0.658 ± 0.115 | 0.579, 0.605, 0.790 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_tr | 3 | 0.503 ± 0.018 | 0.486, 0.502, 0.522 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_raw | 3 | 0.094 ± 0.085 | 0.035, 0.054, 0.192 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_tau | 3 | 0.110 ± 0.020 | 0.133, 0.101, 0.096 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_en | 3 | 0.916 ± 0.046 | 0.910, 0.874, 0.965 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_es | 3 | 0.463 ± 0.069 | 0.383, 0.499, 0.505 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hi-deva | 3 | 0.590 ± 0.137 | 0.614, 0.443, 0.713 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hinglish | 3 | 0.867 ± 0.028 | 0.883, 0.836, 0.884 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_max | 3 | 0.917 ± 0.054 | 0.875, 0.896, 0.978 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_raw | 3 | 0.929 ± 0.059 | 0.870, 0.927, 0.989 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_tr | 3 | 0.541 ± 0.094 | 0.629, 0.442, 0.551 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_raw | 3 | 0.612 ± 0.198 | 0.607, 0.417, 0.812 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_tau | 3 | 0.517 ± 0.087 | 0.571, 0.417, 0.562 |
+| steam | gluecos_mt | wm_hi->en | all | auc_en | 3 | 0.774 ± 0.012 | 0.786, 0.762, 0.774 |
+| steam | gluecos_mt | wm_hi->en | all | auc_es | 3 | 0.509 ± 0.036 | 0.526, 0.467, 0.533 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hi-deva | 3 | 0.629 ± 0.101 | 0.617, 0.534, 0.736 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hinglish | 3 | 0.805 ± 0.031 | 0.774, 0.805, 0.836 |
+| steam | gluecos_mt | wm_hi->en | all | auc_max | 3 | 0.781 ± 0.034 | 0.768, 0.754, 0.819 |
+| steam | gluecos_mt | wm_hi->en | all | auc_raw | 3 | 0.806 ± 0.037 | 0.800, 0.773, 0.846 |
+| steam | gluecos_mt | wm_hi->en | all | auc_tr | 3 | 0.542 ± 0.023 | 0.521, 0.566, 0.539 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_raw | 3 | 0.215 ± 0.117 | 0.170, 0.128, 0.348 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_tau | 3 | 0.168 ± 0.047 | 0.156, 0.220, 0.128 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_en | 3 | 0.771 ± 0.013 | 0.779, 0.756, 0.777 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_es | 3 | 0.508 ± 0.035 | 0.531, 0.467, 0.525 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hi-deva | 3 | 0.632 ± 0.095 | 0.617, 0.544, 0.734 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hinglish | 3 | 0.804 ± 0.031 | 0.775, 0.801, 0.837 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_max | 3 | 0.776 ± 0.038 | 0.764, 0.746, 0.819 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_raw | 3 | 0.800 ± 0.040 | 0.795, 0.763, 0.843 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_tr | 3 | 0.543 ± 0.024 | 0.519, 0.566, 0.544 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_raw | 3 | 0.199 ± 0.125 | 0.162, 0.096, 0.338 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_tau | 3 | 0.155 ± 0.034 | 0.147, 0.193, 0.125 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_en | 3 | 0.857 ± 0.124 | 0.951, 0.904, 0.717 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_es | 3 | 0.533 ± 0.174 | 0.401, 0.469, 0.731 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hi-deva | 3 | 0.574 ± 0.249 | 0.608, 0.310, 0.805 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hinglish | 3 | 0.815 ± 0.089 | 0.728, 0.906, 0.811 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_max | 3 | 0.884 ± 0.046 | 0.881, 0.932, 0.841 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_raw | 3 | 0.958 ± 0.017 | 0.948, 0.977, 0.948 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_tr | 3 | 0.512 ± 0.093 | 0.576, 0.555, 0.405 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_raw | 3 | 0.611 ± 0.217 | 0.400, 0.833, 0.600 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_tau | 3 | 0.478 ± 0.324 | 0.400, 0.833, 0.200 |
+| steam | lince_spaeng | wm_cs->en | all | auc_en | 3 | 0.762 ± 0.191 | 0.545, 0.837, 0.903 |
+| steam | lince_spaeng | wm_cs->en | all | auc_es | 3 | 0.930 ± 0.023 | 0.930, 0.908, 0.953 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hi-deva | 3 | 0.680 ± 0.106 | 0.587, 0.656, 0.796 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hinglish | 3 | 0.683 ± 0.168 | 0.515, 0.681, 0.852 |
+| steam | lince_spaeng | wm_cs->en | all | auc_max | 3 | 0.945 ± 0.032 | 0.915, 0.942, 0.979 |
+| steam | lince_spaeng | wm_cs->en | all | auc_raw | 3 | 0.786 ± 0.220 | 0.539, 0.858, 0.960 |
+| steam | lince_spaeng | wm_cs->en | all | auc_tr | 3 | 0.677 ± 0.114 | 0.546, 0.733, 0.751 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_raw | 3 | 0.336 ± 0.268 | 0.062, 0.348, 0.598 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_tau | 3 | 0.595 ± 0.130 | 0.446, 0.652, 0.688 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_en | 3 | 0.748 ± 0.197 | 0.524, 0.824, 0.895 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_es | 3 | 0.938 ± 0.027 | 0.932, 0.915, 0.967 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hi-deva | 3 | 0.680 ± 0.102 | 0.592, 0.657, 0.791 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hinglish | 3 | 0.672 ± 0.171 | 0.502, 0.671, 0.845 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_max | 3 | 0.944 ± 0.034 | 0.913, 0.940, 0.980 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_raw | 3 | 0.773 ± 0.229 | 0.516, 0.845, 0.957 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_tr | 3 | 0.678 ± 0.123 | 0.537, 0.743, 0.755 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_raw | 3 | 0.300 ± 0.265 | 0.038, 0.294, 0.569 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_tau | 3 | 0.582 ± 0.114 | 0.453, 0.627, 0.667 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_en | 3 | 0.960 ± 0.033 | 0.923, 0.970, 0.986 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_es | 3 | 0.847 ± 0.042 | 0.894, 0.834, 0.812 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hi-deva | 3 | 0.669 ± 0.170 | 0.507, 0.652, 0.846 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hinglish | 3 | 0.818 ± 0.095 | 0.740, 0.790, 0.923 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_max | 3 | 0.962 ± 0.012 | 0.950, 0.962, 0.974 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_raw | 3 | 0.973 ± 0.033 | 0.935, 0.988, 0.995 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_tr | 3 | 0.680 ± 0.043 | 0.701, 0.631, 0.710 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_raw | 3 | 0.767 ± 0.231 | 0.500, 0.900, 0.900 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_tau | 3 | 0.711 ± 0.327 | 0.333, 0.900, 0.900 |
+| steam | lince_spaeng | wm_cs->es | all | auc_en | 3 | 0.749 ± 0.191 | 0.535, 0.806, 0.904 |
+| steam | lince_spaeng | wm_cs->es | all | auc_es | 3 | 0.944 ± 0.024 | 0.949, 0.918, 0.965 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hi-deva | 3 | 0.671 ± 0.118 | 0.609, 0.596, 0.807 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hinglish | 3 | 0.676 ± 0.171 | 0.505, 0.676, 0.848 |
+| steam | lince_spaeng | wm_cs->es | all | auc_max | 3 | 0.975 ± 0.016 | 0.985, 0.956, 0.983 |
+| steam | lince_spaeng | wm_cs->es | all | auc_raw | 3 | 0.959 ± 0.025 | 0.988, 0.943, 0.946 |
+| steam | lince_spaeng | wm_cs->es | all | auc_tr | 3 | 0.678 ± 0.160 | 0.494, 0.751, 0.787 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_raw | 3 | 0.830 ± 0.112 | 0.955, 0.795, 0.741 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_tau | 3 | 0.875 ± 0.047 | 0.929, 0.857, 0.839 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_en | 3 | 0.819 ± 0.124 | 0.689, 0.830, 0.937 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_es | 3 | 0.822 ± 0.088 | 0.851, 0.722, 0.891 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hi-deva | 3 | 0.677 ± 0.153 | 0.595, 0.582, 0.853 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hinglish | 3 | 0.735 ± 0.157 | 0.580, 0.733, 0.893 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_max | 3 | 0.906 ± 0.061 | 0.925, 0.838, 0.955 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_raw | 3 | 0.849 ± 0.082 | 0.941, 0.785, 0.821 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_tr | 3 | 0.649 ± 0.142 | 0.486, 0.718, 0.744 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_raw | 3 | 0.502 ± 0.235 | 0.773, 0.379, 0.355 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_tau | 3 | 0.687 ± 0.037 | 0.727, 0.655, 0.677 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_en | 3 | 0.729 ± 0.206 | 0.497, 0.798, 0.892 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_es | 3 | 0.984 ± 0.010 | 0.973, 0.986, 0.993 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hi-deva | 3 | 0.668 ± 0.106 | 0.612, 0.601, 0.789 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hinglish | 3 | 0.658 ± 0.172 | 0.487, 0.656, 0.830 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_max | 3 | 0.997 ± 0.003 | 1.000, 0.998, 0.994 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_raw | 3 | 0.998 ± 0.003 | 1.000, 0.999, 0.994 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_tr | 3 | 0.688 ± 0.167 | 0.497, 0.763, 0.803 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.943 ± 0.056 | 1.000, 0.940, 0.889 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.936 ± 0.039 | 0.978, 0.928, 0.901 |
+
+## 14b_unigram_aya (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | gluecos_mt | wm_en | all | auc | 3 | 0.989 ± 0.009 | 0.981, 0.989, 0.998 |
+| detect | gluecos_mt | wm_en | all | auc_lang | 3 | 0.992 ± 0.009 | 0.982, 0.995, 0.999 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct | 3 | 0.910 ± 0.047 | 0.887, 0.879, 0.965 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct_lang | 3 | 0.905 ± 0.073 | 0.844, 0.887, 0.986 |
+| detect | gluecos_mt | wm_en | all | tpr_z4 | 3 | 0.277 ± 0.177 | 0.454, 0.277, 0.099 |
+| detect | gluecos_mt | wm_en->hi | all | auc | 3 | 0.717 ± 0.058 | 0.754, 0.650, 0.748 |
+| detect | gluecos_mt | wm_en->hi | all | auc_lang | 3 | 0.615 ± 0.173 | 0.565, 0.472, 0.808 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct | 3 | 0.104 ± 0.029 | 0.135, 0.099, 0.078 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct_lang | 3 | 0.064 ± 0.074 | 0.021, 0.021, 0.149 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_z4 | 3 | 0.002 ± 0.004 | 0.007, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | auc | 3 | 0.716 ± 0.060 | 0.753, 0.646, 0.748 |
+| detect | gluecos_mt | wm_en->hi | changed | auc_lang | 3 | 0.613 ± 0.176 | 0.566, 0.465, 0.808 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct | 3 | 0.102 ± 0.030 | 0.136, 0.094, 0.078 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.064 ± 0.074 | 0.021, 0.022, 0.149 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_z4 | 3 | 0.002 ± 0.004 | 0.007, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | auc | 2 | 0.908 ± 0.036 | 0.883, 0.934 |
+| detect | gluecos_mt | wm_en->hi | copied | auc_lang | 2 | 0.735 ± 0.289 | 0.531, 0.939 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct | 2 | 0.250 ± 0.354 | 0.000, 0.500 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct_lang | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_z4 | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | all | auc | 3 | 0.999 ± 0.001 | 1.000, 0.998, 1.000 |
+| detect | gluecos_mt | wm_hi | all | auc_lang | 3 | 0.998 ± 0.003 | 0.999, 0.994, 1.000 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct | 3 | 0.991 ± 0.016 | 1.000, 0.972, 1.000 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct_lang | 3 | 0.972 ± 0.026 | 0.965, 0.950, 1.000 |
+| detect | gluecos_mt | wm_hi | all | tpr_z4 | 3 | 0.683 ± 0.211 | 0.794, 0.816, 0.440 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc | 3 | 0.999 ± 0.001 | 1.000, 0.998, 1.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc_lang | 3 | 0.998 ± 0.003 | 0.999, 0.994, 1.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct | 3 | 0.990 ± 0.017 | 1.000, 0.971, 1.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct_lang | 3 | 0.971 ± 0.026 | 0.964, 0.949, 1.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_z4 | 3 | 0.690 ± 0.215 | 0.804, 0.824, 0.443 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_z4 | 3 | 0.444 ± 0.139 | 0.333, 0.600, 0.400 |
+| detect | gluecos_mt | wm_hi->en | all | auc | 3 | 0.721 ± 0.102 | 0.710, 0.625, 0.829 |
+| detect | gluecos_mt | wm_hi->en | all | auc_lang | 3 | 0.775 ± 0.085 | 0.752, 0.704, 0.869 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct | 3 | 0.180 ± 0.076 | 0.213, 0.092, 0.234 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct_lang | 3 | 0.206 ± 0.100 | 0.191, 0.113, 0.312 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_z4 | 3 | 0.009 ± 0.011 | 0.021, 0.000, 0.007 |
+| detect | gluecos_mt | wm_hi->en | changed | auc | 3 | 0.719 ± 0.104 | 0.707, 0.621, 0.829 |
+| detect | gluecos_mt | wm_hi->en | changed | auc_lang | 3 | 0.773 ± 0.087 | 0.750, 0.700, 0.869 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct | 3 | 0.176 ± 0.079 | 0.209, 0.086, 0.234 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.202 ± 0.103 | 0.187, 0.108, 0.312 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_z4 | 3 | 0.007 ± 0.007 | 0.014, 0.000, 0.007 |
+| detect | gluecos_mt | wm_hi->en | copied | auc | 2 | 0.907 ± 0.020 | 0.921, 0.893 |
+| detect | gluecos_mt | wm_hi->en | copied | auc_lang | 2 | 0.935 ± 0.023 | 0.918, 0.952 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct | 2 | 0.500 ± 0.000 | 0.500, 0.500 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct_lang | 2 | 0.500 ± 0.000 | 0.500, 0.500 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_z4 | 2 | 0.250 ± 0.354 | 0.500, 0.000 |
+| detect | lince_spaeng | wm_cs | all | auc | 3 | 1.000 ± 0.000 | 0.999, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | all | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct | 3 | 0.994 ± 0.005 | 0.991, 0.991, 1.000 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct_lang | 3 | 0.991 ± 0.000 | 0.991, 0.991, 0.991 |
+| detect | lince_spaeng | wm_cs | all | tpr_z4 | 3 | 0.839 ± 0.099 | 0.946, 0.821, 0.750 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc | 3 | 0.999 ± 0.001 | 0.998, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc_lang | 3 | 1.000 ± 0.001 | 0.999, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct | 3 | 0.990 ± 0.017 | 0.970, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct_lang | 3 | 0.982 ± 0.016 | 0.970, 1.000, 0.976 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_z4 | 3 | 0.781 ± 0.122 | 0.909, 0.766, 0.667 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct | 3 | 0.995 ± 0.009 | 1.000, 0.985, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct_lang | 3 | 0.995 ± 0.009 | 1.000, 0.985, 1.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_z4 | 3 | 0.875 ± 0.082 | 0.962, 0.862, 0.800 |
+| detect | lince_spaeng | wm_cs->en | all | auc | 3 | 0.736 ± 0.192 | 0.522, 0.794, 0.892 |
+| detect | lince_spaeng | wm_cs->en | all | auc_lang | 3 | 0.775 ± 0.223 | 0.524, 0.849, 0.952 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct | 3 | 0.220 ± 0.163 | 0.045, 0.250, 0.366 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct_lang | 3 | 0.286 ± 0.264 | 0.027, 0.277, 0.554 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_z4 | 3 | 0.027 ± 0.031 | 0.009, 0.062, 0.009 |
+| detect | lince_spaeng | wm_cs->en | changed | auc | 3 | 0.727 ± 0.192 | 0.515, 0.781, 0.887 |
+| detect | lince_spaeng | wm_cs->en | changed | auc_lang | 3 | 0.768 ± 0.225 | 0.517, 0.839, 0.950 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct | 3 | 0.197 ± 0.155 | 0.036, 0.210, 0.346 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct_lang | 3 | 0.263 ± 0.264 | 0.018, 0.229, 0.542 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_z4 | 3 | 0.019 ± 0.017 | 0.009, 0.038, 0.009 |
+| detect | lince_spaeng | wm_cs->en | copied | auc | 3 | 0.963 ± 0.059 | 0.895, 0.998, 0.997 |
+| detect | lince_spaeng | wm_cs->en | copied | auc_lang | 3 | 0.968 ± 0.050 | 0.911, 1.000, 0.994 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct | 3 | 0.719 ± 0.192 | 0.500, 0.857, 0.800 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct_lang | 3 | 0.767 ± 0.252 | 0.500, 1.000, 0.800 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_z4 | 3 | 0.143 ± 0.247 | 0.000, 0.429, 0.000 |
+| detect | lince_spaeng | wm_cs->es | all | auc | 3 | 0.965 ± 0.018 | 0.975, 0.944, 0.976 |
+| detect | lince_spaeng | wm_cs->es | all | auc_lang | 3 | 0.963 ± 0.026 | 0.989, 0.962, 0.938 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct | 3 | 0.792 ± 0.107 | 0.866, 0.670, 0.839 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct_lang | 3 | 0.750 ± 0.129 | 0.893, 0.714, 0.643 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_z4 | 3 | 0.247 ± 0.197 | 0.473, 0.152, 0.116 |
+| detect | lince_spaeng | wm_cs->es | changed | auc | 3 | 0.909 ± 0.056 | 0.930, 0.846, 0.952 |
+| detect | lince_spaeng | wm_cs->es | changed | auc_lang | 3 | 0.914 ± 0.048 | 0.969, 0.894, 0.879 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct | 3 | 0.521 ± 0.248 | 0.632, 0.237, 0.694 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct_lang | 3 | 0.487 ± 0.196 | 0.711, 0.342, 0.408 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_z4 | 3 | 0.077 ± 0.093 | 0.184, 0.026, 0.020 |
+| detect | lince_spaeng | wm_cs->es | copied | auc | 3 | 0.996 ± 0.002 | 0.998, 0.994, 0.995 |
+| detect | lince_spaeng | wm_cs->es | copied | auc_lang | 3 | 0.993 ± 0.009 | 1.000, 0.997, 0.983 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct | 3 | 0.944 ± 0.048 | 0.986, 0.892, 0.952 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct_lang | 3 | 0.906 ± 0.081 | 0.986, 0.905, 0.825 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_z4 | 3 | 0.343 ± 0.242 | 0.622, 0.216, 0.190 |
+| detect | lince_spaeng | wm_en | all | auc | 3 | 0.993 ± 0.011 | 0.980, 0.998, 1.000 |
+| detect | lince_spaeng | wm_en | all | auc_lang | 3 | 0.993 ± 0.012 | 0.978, 1.000, 1.000 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct | 3 | 0.926 ± 0.083 | 0.830, 0.964, 0.982 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct_lang | 3 | 0.923 ± 0.119 | 0.786, 0.982, 1.000 |
+| detect | lince_spaeng | wm_en | all | tpr_z4 | 3 | 0.399 ± 0.072 | 0.393, 0.473, 0.330 |
+| detect | lince_spaeng | wm_es | all | auc | 3 | 0.993 ± 0.008 | 0.999, 0.984, 0.997 |
+| detect | lince_spaeng | wm_es | all | auc_lang | 3 | 0.993 ± 0.006 | 1.000, 0.992, 0.988 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct | 3 | 0.914 ± 0.089 | 0.982, 0.812, 0.946 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct_lang | 3 | 0.887 ± 0.090 | 0.991, 0.830, 0.839 |
+| detect | lince_spaeng | wm_es | all | tpr_z4 | 3 | 0.333 ± 0.183 | 0.545, 0.223, 0.232 |
+| select | gluecos_mt | wm_en->hi | k1 | auc | 3 | 0.765 ± 0.059 | 0.707, 0.764, 0.824 |
+| select | gluecos_mt | wm_en->hi | k1 | chosen | 3 | | en; en; hi-deva |
+| select | gluecos_mt | wm_en->hi | k1 | tpr_tau | 3 | 0.096 ± 0.029 | 0.086, 0.072, 0.129 |
+| select | gluecos_mt | wm_en->hi | k3 | auc | 3 | 0.747 ± 0.099 | 0.651, 0.741, 0.848 |
+| select | gluecos_mt | wm_en->hi | k3 | chosen | 3 | | en,hinglish,tr; en,hi-deva,hinglish; hi-deva,en,hinglish |
+| select | gluecos_mt | wm_en->hi | k3 | tpr_tau | 3 | 0.158 ± 0.111 | 0.100, 0.087, 0.286 |
+| select | gluecos_mt | wm_hi->en | k1 | auc | 3 | 0.812 ± 0.057 | 0.794, 0.767, 0.876 |
+| select | gluecos_mt | wm_hi->en | k1 | chosen | 3 | | hinglish; hinglish; hinglish |
+| select | gluecos_mt | wm_hi->en | k1 | tpr_tau | 3 | 0.255 ± 0.131 | 0.221, 0.145, 0.400 |
+| select | gluecos_mt | wm_hi->en | k3 | auc | 3 | 0.786 ± 0.075 | 0.747, 0.739, 0.872 |
+| select | gluecos_mt | wm_hi->en | k3 | chosen | 3 | | hinglish,en,es; hinglish,en,tr; hinglish,en,hi-deva |
+| select | gluecos_mt | wm_hi->en | k3 | tpr_tau | 3 | 0.192 ± 0.143 | 0.118, 0.101, 0.357 |
+| select | lince_spaeng | wm_cs->en | k1 | auc | 3 | 0.959 ± 0.034 | 0.926, 0.956, 0.994 |
+| select | lince_spaeng | wm_cs->en | k1 | chosen | 3 | | es; es; es |
+| select | lince_spaeng | wm_cs->en | k1 | tpr_tau | 3 | 0.627 ± 0.161 | 0.500, 0.574, 0.808 |
+| select | lince_spaeng | wm_cs->en | k3 | auc | 3 | 0.947 ± 0.046 | 0.901, 0.945, 0.993 |
+| select | lince_spaeng | wm_cs->en | k3 | chosen | 3 | | es,hi-deva,en; es,en,tr; es,en,hinglish |
+| select | lince_spaeng | wm_cs->en | k3 | tpr_tau | 3 | 0.584 ± 0.204 | 0.407, 0.537, 0.808 |
+| select | lince_spaeng | wm_cs->es | k1 | auc | 3 | 0.930 ± 0.035 | 0.968, 0.924, 0.899 |
+| select | lince_spaeng | wm_cs->es | k1 | chosen | 3 | | es; en; es |
+| select | lince_spaeng | wm_cs->es | k1 | tpr_tau | 3 | 0.594 ± 0.124 | 0.737, 0.524, 0.520 |
+| select | lince_spaeng | wm_cs->es | k3 | auc | 3 | 0.932 ± 0.049 | 0.988, 0.906, 0.901 |
+| select | lince_spaeng | wm_cs->es | k3 | chosen | 3 | | es,hi-deva,en; en,es,tr; es,hi-deva,tr |
+| select | lince_spaeng | wm_cs->es | k3 | tpr_tau | 3 | 0.584 ± 0.182 | 0.789, 0.524, 0.440 |
+| steam |  |  |  | tau | 3 | 2.516 ± 0.038 | 2.518, 2.554, 2.477 |
+| steam | gluecos_mt | wm_en->hi | all | auc_en | 3 | 0.763 ± 0.046 | 0.728, 0.747, 0.815 |
+| steam | gluecos_mt | wm_en->hi | all | auc_es | 3 | 0.474 ± 0.054 | 0.435, 0.452, 0.536 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hi-deva | 3 | 0.646 ± 0.156 | 0.506, 0.617, 0.814 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hinglish | 3 | 0.639 ± 0.081 | 0.564, 0.629, 0.725 |
+| steam | gluecos_mt | wm_en->hi | all | auc_max | 3 | 0.706 ± 0.108 | 0.663, 0.627, 0.829 |
+| steam | gluecos_mt | wm_en->hi | all | auc_raw | 3 | 0.615 ± 0.173 | 0.565, 0.472, 0.808 |
+| steam | gluecos_mt | wm_en->hi | all | auc_tr | 3 | 0.502 ± 0.009 | 0.512, 0.501, 0.493 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_raw | 3 | 0.064 ± 0.074 | 0.021, 0.021, 0.149 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_tau | 3 | 0.104 ± 0.057 | 0.071, 0.071, 0.170 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_en | 3 | 0.762 ± 0.047 | 0.726, 0.744, 0.815 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_es | 3 | 0.477 ± 0.052 | 0.437, 0.457, 0.536 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hi-deva | 3 | 0.648 ± 0.155 | 0.508, 0.622, 0.814 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hinglish | 3 | 0.639 ± 0.080 | 0.567, 0.624, 0.725 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_max | 3 | 0.704 ± 0.110 | 0.661, 0.623, 0.829 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_raw | 3 | 0.613 ± 0.176 | 0.566, 0.465, 0.808 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_tr | 3 | 0.503 ± 0.011 | 0.515, 0.500, 0.493 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_raw | 3 | 0.064 ± 0.074 | 0.021, 0.022, 0.149 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_tau | 3 | 0.102 ± 0.059 | 0.071, 0.065, 0.170 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_en | 2 | 0.949 ± 0.036 | 0.974, 0.923 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_es | 2 | 0.130 ± 0.076 | 0.184, 0.077 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hi-deva | 2 | 0.257 ± 0.071 | 0.207, 0.307 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hinglish | 2 | 0.561 ± 0.592 | 0.143, 0.980 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_max | 2 | 0.916 ± 0.011 | 0.923, 0.908 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_raw | 2 | 0.735 ± 0.289 | 0.531, 0.939 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_tr | 2 | 0.319 ± 0.343 | 0.077, 0.561 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_raw | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_tau | 2 | 0.250 ± 0.354 | 0.000, 0.500 |
+| steam | gluecos_mt | wm_hi->en | all | auc_en | 3 | 0.727 ± 0.060 | 0.713, 0.675, 0.792 |
+| steam | gluecos_mt | wm_hi->en | all | auc_es | 3 | 0.531 ± 0.075 | 0.571, 0.445, 0.579 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hi-deva | 3 | 0.608 ± 0.140 | 0.567, 0.492, 0.763 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hinglish | 3 | 0.749 ± 0.032 | 0.721, 0.742, 0.784 |
+| steam | gluecos_mt | wm_hi->en | all | auc_max | 3 | 0.767 ± 0.056 | 0.734, 0.735, 0.832 |
+| steam | gluecos_mt | wm_hi->en | all | auc_raw | 3 | 0.775 ± 0.085 | 0.752, 0.704, 0.869 |
+| steam | gluecos_mt | wm_hi->en | all | auc_tr | 3 | 0.514 ± 0.028 | 0.512, 0.543, 0.487 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_raw | 3 | 0.206 ± 0.100 | 0.191, 0.113, 0.312 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_tau | 3 | 0.165 ± 0.047 | 0.135, 0.142, 0.220 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_en | 3 | 0.724 ± 0.062 | 0.710, 0.671, 0.792 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_es | 3 | 0.535 ± 0.074 | 0.577, 0.449, 0.579 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hi-deva | 3 | 0.609 ± 0.139 | 0.571, 0.494, 0.763 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hinglish | 3 | 0.751 ± 0.030 | 0.726, 0.743, 0.784 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_max | 3 | 0.766 ± 0.057 | 0.733, 0.733, 0.832 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_raw | 3 | 0.773 ± 0.087 | 0.750, 0.700, 0.869 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_tr | 3 | 0.516 ± 0.029 | 0.514, 0.546, 0.487 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_raw | 3 | 0.202 ± 0.103 | 0.187, 0.108, 0.312 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_tau | 3 | 0.162 ± 0.050 | 0.129, 0.137, 0.220 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_en | 2 | 0.941 ± 0.025 | 0.923, 0.959 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_es | 2 | 0.128 ± 0.029 | 0.107, 0.148 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hi-deva | 2 | 0.346 ± 0.005 | 0.349, 0.342 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hinglish | 2 | 0.526 ± 0.155 | 0.416, 0.635 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_max | 2 | 0.825 ± 0.020 | 0.811, 0.839 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_raw | 2 | 0.935 ± 0.023 | 0.918, 0.952 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_tr | 2 | 0.329 ± 0.018 | 0.342, 0.316 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_raw | 2 | 0.500 ± 0.000 | 0.500, 0.500 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_tau | 2 | 0.500 ± 0.000 | 0.500, 0.500 |
+| steam | lince_spaeng | wm_cs->en | all | auc_en | 3 | 0.758 ± 0.186 | 0.545, 0.844, 0.886 |
+| steam | lince_spaeng | wm_cs->en | all | auc_es | 3 | 0.919 ± 0.030 | 0.922, 0.887, 0.948 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hi-deva | 3 | 0.705 ± 0.102 | 0.613, 0.688, 0.814 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hinglish | 3 | 0.642 ± 0.196 | 0.468, 0.602, 0.855 |
+| steam | lince_spaeng | wm_cs->en | all | auc_max | 3 | 0.931 ± 0.057 | 0.871, 0.939, 0.985 |
+| steam | lince_spaeng | wm_cs->en | all | auc_raw | 3 | 0.775 ± 0.223 | 0.524, 0.849, 0.952 |
+| steam | lince_spaeng | wm_cs->en | all | auc_tr | 3 | 0.669 ± 0.143 | 0.511, 0.708, 0.790 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_raw | 3 | 0.286 ± 0.264 | 0.027, 0.277, 0.554 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_tau | 3 | 0.571 ± 0.184 | 0.402, 0.545, 0.768 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_en | 3 | 0.751 ± 0.185 | 0.540, 0.833, 0.881 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_es | 3 | 0.929 ± 0.032 | 0.927, 0.898, 0.962 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hi-deva | 3 | 0.714 ± 0.106 | 0.615, 0.699, 0.826 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hinglish | 3 | 0.642 ± 0.194 | 0.473, 0.600, 0.854 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_max | 3 | 0.929 ± 0.058 | 0.869, 0.935, 0.984 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_raw | 3 | 0.768 ± 0.225 | 0.517, 0.839, 0.950 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_tr | 3 | 0.671 ± 0.151 | 0.505, 0.711, 0.798 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_raw | 3 | 0.263 ± 0.264 | 0.018, 0.229, 0.542 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_tau | 3 | 0.563 ± 0.186 | 0.400, 0.524, 0.766 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_en | 3 | 0.939 ± 0.104 | 0.819, 0.999, 0.999 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_es | 3 | 0.677 ± 0.045 | 0.653, 0.729, 0.648 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hi-deva | 3 | 0.518 ± 0.033 | 0.482, 0.523, 0.548 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hinglish | 3 | 0.575 ± 0.325 | 0.224, 0.636, 0.866 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_max | 3 | 0.995 ± 0.003 | 0.992, 0.998, 0.994 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_raw | 3 | 0.968 ± 0.050 | 0.911, 1.000, 0.994 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_tr | 3 | 0.706 ± 0.128 | 0.849, 0.661, 0.606 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_raw | 3 | 0.767 ± 0.252 | 0.500, 1.000, 0.800 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_tau | 3 | 0.719 ± 0.192 | 0.500, 0.857, 0.800 |
+| steam | lince_spaeng | wm_cs->es | all | auc_en | 3 | 0.735 ± 0.191 | 0.517, 0.816, 0.871 |
+| steam | lince_spaeng | wm_cs->es | all | auc_es | 3 | 0.946 ± 0.017 | 0.939, 0.934, 0.966 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hi-deva | 3 | 0.710 ± 0.108 | 0.625, 0.674, 0.832 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hinglish | 3 | 0.634 ± 0.171 | 0.481, 0.604, 0.818 |
+| steam | lince_spaeng | wm_cs->es | all | auc_max | 3 | 0.972 ± 0.009 | 0.981, 0.964, 0.971 |
+| steam | lince_spaeng | wm_cs->es | all | auc_raw | 3 | 0.963 ± 0.026 | 0.989, 0.962, 0.938 |
+| steam | lince_spaeng | wm_cs->es | all | auc_tr | 3 | 0.668 ± 0.136 | 0.519, 0.698, 0.786 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_raw | 3 | 0.750 ± 0.129 | 0.893, 0.714, 0.643 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_tau | 3 | 0.786 ± 0.073 | 0.866, 0.723, 0.768 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_en | 3 | 0.778 ± 0.134 | 0.624, 0.862, 0.848 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_es | 3 | 0.869 ± 0.056 | 0.846, 0.828, 0.932 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hi-deva | 3 | 0.711 ± 0.118 | 0.627, 0.661, 0.846 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hinglish | 3 | 0.634 ± 0.163 | 0.513, 0.568, 0.819 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_max | 3 | 0.936 ± 0.023 | 0.948, 0.910, 0.950 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_raw | 3 | 0.914 ± 0.048 | 0.969, 0.894, 0.879 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_tr | 3 | 0.652 ± 0.112 | 0.526, 0.689, 0.741 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_raw | 3 | 0.487 ± 0.196 | 0.711, 0.342, 0.408 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_tau | 3 | 0.579 ± 0.091 | 0.632, 0.474, 0.633 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_en | 3 | 0.715 ± 0.224 | 0.462, 0.793, 0.889 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_es | 3 | 0.989 ± 0.003 | 0.986, 0.988, 0.992 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hi-deva | 3 | 0.708 ± 0.102 | 0.623, 0.680, 0.821 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hinglish | 3 | 0.635 ± 0.177 | 0.465, 0.622, 0.818 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_max | 3 | 0.993 ± 0.005 | 0.998, 0.992, 0.988 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_raw | 3 | 0.993 ± 0.009 | 1.000, 0.997, 0.983 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_tr | 3 | 0.680 ± 0.154 | 0.515, 0.703, 0.821 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.906 ± 0.081 | 0.986, 0.905, 0.825 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.904 ± 0.073 | 0.986, 0.851, 0.873 |
+
 ## 14b_wide (replicates [0, 1, 2])
 
 | section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
@@ -922,6 +2137,478 @@ mean ± sd over replicates (n = number of replicates found); `chosen` lists the 
 | steam | lince_spaeng | wm_cs->es | copied | auc_zh | 3 | 0.600 ± 0.078 | 0.682, 0.527, 0.593 |
 | steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.958 ± 0.017 | 0.943, 0.976, 0.955 |
 | steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.919 ± 0.029 | 0.885, 0.939, 0.932 |
+
+## 14b_xsir (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | gluecos_mt | wm_en | all | auc | 3 | 0.910 ± 0.034 | 0.872, 0.939, 0.919 |
+| detect | gluecos_mt | wm_en | all | auc_lang | 3 | 0.916 ± 0.014 | 0.901, 0.920, 0.928 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct | 3 | 0.220 ± 0.143 | 0.057, 0.277, 0.326 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct_lang | 3 | 0.423 ± 0.074 | 0.340, 0.482, 0.447 |
+| detect | gluecos_mt | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | all | auc | 3 | 0.709 ± 0.060 | 0.732, 0.641, 0.754 |
+| detect | gluecos_mt | wm_en->hi | all | auc_lang | 3 | 0.753 ± 0.051 | 0.741, 0.709, 0.808 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct | 3 | 0.031 ± 0.030 | 0.007, 0.021, 0.064 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct_lang | 3 | 0.087 ± 0.036 | 0.078, 0.057, 0.128 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | auc | 3 | 0.680 ± 0.069 | 0.718, 0.600, 0.720 |
+| detect | gluecos_mt | wm_en->hi | changed | auc_lang | 3 | 0.730 ± 0.048 | 0.721, 0.686, 0.781 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct | 3 | 0.014 ± 0.010 | 0.008, 0.008, 0.025 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.047 ± 0.019 | 0.059, 0.025, 0.058 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | copied | auc | 3 | 0.890 ± 0.077 | 0.809, 0.900, 0.962 |
+| detect | gluecos_mt | wm_en->hi | copied | auc_lang | 3 | 0.893 ± 0.069 | 0.847, 0.859, 0.971 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct | 3 | 0.135 ± 0.152 | 0.000, 0.105, 0.300 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_1pct_lang | 3 | 0.332 ± 0.193 | 0.182, 0.263, 0.550 |
+| detect | gluecos_mt | wm_en->hi | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | all | auc | 3 | 0.970 ± 0.010 | 0.973, 0.959, 0.978 |
+| detect | gluecos_mt | wm_hi | all | auc_lang | 3 | 0.985 ± 0.007 | 0.977, 0.986, 0.991 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct | 3 | 0.444 ± 0.156 | 0.496, 0.270, 0.567 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct_lang | 3 | 0.842 ± 0.040 | 0.830, 0.809, 0.887 |
+| detect | gluecos_mt | wm_hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc | 3 | 0.969 ± 0.010 | 0.972, 0.958, 0.978 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc_lang | 3 | 0.984 ± 0.008 | 0.976, 0.986, 0.991 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct | 3 | 0.445 ± 0.159 | 0.496, 0.266, 0.571 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct_lang | 3 | 0.838 ± 0.042 | 0.822, 0.806, 0.886 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc | 3 | 0.988 ± 0.007 | 0.992, 0.992, 0.980 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc_lang | 3 | 0.996 ± 0.002 | 0.999, 0.995, 0.995 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct | 3 | 0.333 ± 0.289 | 0.500, 0.500, 0.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | all | auc | 3 | 0.751 ± 0.074 | 0.721, 0.835, 0.696 |
+| detect | gluecos_mt | wm_hi->en | all | auc_lang | 3 | 0.732 ± 0.033 | 0.723, 0.769, 0.706 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct | 3 | 0.076 ± 0.052 | 0.035, 0.135, 0.057 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct_lang | 3 | 0.052 ± 0.042 | 0.021, 0.099, 0.035 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | changed | auc | 3 | 0.746 ± 0.074 | 0.712, 0.830, 0.696 |
+| detect | gluecos_mt | wm_hi->en | changed | auc_lang | 3 | 0.727 ± 0.031 | 0.714, 0.762, 0.706 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct | 3 | 0.075 ± 0.050 | 0.037, 0.131, 0.057 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.051 ± 0.039 | 0.022, 0.095, 0.035 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | copied | auc | 2 | 0.958 ± 0.045 | 0.926, 0.990 |
+| detect | gluecos_mt | wm_hi->en | copied | auc_lang | 2 | 0.955 ± 0.044 | 0.924, 0.986 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct | 2 | 0.125 ± 0.177 | 0.000, 0.250 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct_lang | 2 | 0.125 ± 0.177 | 0.000, 0.250 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_z4 | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | all | auc | 3 | 0.953 ± 0.022 | 0.978, 0.940, 0.941 |
+| detect | lince_spaeng | wm_cs | all | auc_lang | 3 | 0.975 ± 0.021 | 0.994, 0.979, 0.952 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct | 3 | 0.307 ± 0.192 | 0.455, 0.089, 0.375 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct_lang | 3 | 0.693 ± 0.171 | 0.884, 0.554, 0.643 |
+| detect | lince_spaeng | wm_cs | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc | 3 | 0.951 ± 0.026 | 0.978, 0.948, 0.927 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc_lang | 3 | 0.972 ± 0.038 | 0.997, 0.990, 0.929 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct | 3 | 0.303 ± 0.140 | 0.419, 0.148, 0.341 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct_lang | 3 | 0.762 ± 0.184 | 0.968, 0.704, 0.614 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc | 3 | 0.953 ± 0.024 | 0.979, 0.932, 0.949 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc_lang | 3 | 0.976 ± 0.014 | 0.992, 0.968, 0.968 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct | 3 | 0.300 ± 0.233 | 0.469, 0.034, 0.397 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct_lang | 3 | 0.642 ± 0.220 | 0.852, 0.414, 0.662 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | all | auc | 3 | 0.819 ± 0.114 | 0.915, 0.850, 0.694 |
+| detect | lince_spaeng | wm_cs->en | all | auc_lang | 3 | 0.811 ± 0.111 | 0.932, 0.791, 0.712 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct | 3 | 0.089 ± 0.085 | 0.188, 0.045, 0.036 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct_lang | 3 | 0.197 ± 0.219 | 0.446, 0.107, 0.036 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | changed | auc | 3 | 0.813 ± 0.116 | 0.914, 0.841, 0.686 |
+| detect | lince_spaeng | wm_cs->en | changed | auc_lang | 3 | 0.807 ± 0.112 | 0.930, 0.779, 0.710 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct | 3 | 0.079 ± 0.092 | 0.185, 0.033, 0.021 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct_lang | 3 | 0.177 ± 0.225 | 0.435, 0.076, 0.021 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | copied | auc | 3 | 0.866 ± 0.107 | 0.960, 0.890, 0.749 |
+| detect | lince_spaeng | wm_cs->en | copied | auc_lang | 3 | 0.847 ± 0.124 | 0.972, 0.843, 0.725 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct | 3 | 0.164 ± 0.077 | 0.250, 0.100, 0.143 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct_lang | 3 | 0.381 ± 0.324 | 0.750, 0.250, 0.143 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | all | auc | 3 | 0.887 ± 0.067 | 0.945, 0.814, 0.903 |
+| detect | lince_spaeng | wm_cs->es | all | auc_lang | 3 | 0.919 ± 0.056 | 0.970, 0.860, 0.927 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct | 3 | 0.141 ± 0.132 | 0.261, 0.000, 0.161 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct_lang | 3 | 0.443 ± 0.240 | 0.694, 0.216, 0.420 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | changed | auc | 3 | 0.768 ± 0.079 | 0.835, 0.681, 0.787 |
+| detect | lince_spaeng | wm_cs->es | changed | auc_lang | 3 | 0.806 ± 0.082 | 0.881, 0.718, 0.818 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct | 3 | 0.050 ± 0.056 | 0.111, 0.000, 0.038 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct_lang | 3 | 0.197 ± 0.175 | 0.389, 0.048, 0.154 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | copied | auc | 3 | 0.933 ± 0.036 | 0.966, 0.894, 0.938 |
+| detect | lince_spaeng | wm_cs->es | copied | auc_lang | 3 | 0.965 ± 0.021 | 0.987, 0.946, 0.961 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct | 3 | 0.163 ± 0.148 | 0.290, 0.000, 0.198 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct_lang | 3 | 0.524 ± 0.218 | 0.753, 0.319, 0.500 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_en | all | auc | 3 | 0.943 ± 0.017 | 0.922, 0.952, 0.953 |
+| detect | lince_spaeng | wm_en | all | auc_lang | 3 | 0.949 ± 0.012 | 0.947, 0.939, 0.962 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct | 3 | 0.250 ± 0.110 | 0.170, 0.205, 0.375 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct_lang | 3 | 0.521 ± 0.077 | 0.589, 0.438, 0.536 |
+| detect | lince_spaeng | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_es | all | auc | 3 | 0.875 ± 0.049 | 0.854, 0.840, 0.930 |
+| detect | lince_spaeng | wm_es | all | auc_lang | 3 | 0.909 ± 0.038 | 0.884, 0.891, 0.953 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct | 3 | 0.092 ± 0.095 | 0.071, 0.009, 0.196 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct_lang | 3 | 0.330 ± 0.210 | 0.339, 0.116, 0.536 |
+| detect | lince_spaeng | wm_es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | gluecos_mt | wm_en->hi | k1 | auc | 3 | 0.772 ± 0.007 | 0.780, 0.766, 0.770 |
+| select | gluecos_mt | wm_en->hi | k1 | chosen | 3 | | en; en; hinglish |
+| select | gluecos_mt | wm_en->hi | k1 | tpr_tau | 3 | 0.047 ± 0.020 | 0.070, 0.036, 0.036 |
+| select | gluecos_mt | wm_en->hi | k3 | auc | 3 | 0.765 ± 0.015 | 0.750, 0.765, 0.780 |
+| select | gluecos_mt | wm_en->hi | k3 | chosen | 3 | | en,es,hinglish; en,hinglish,tr; hinglish,en,es |
+| select | gluecos_mt | wm_en->hi | k3 | tpr_tau | 3 | 0.047 ± 0.020 | 0.070, 0.036, 0.036 |
+| select | gluecos_mt | wm_hi->en | k1 | auc | 3 | 0.782 ± 0.048 | 0.744, 0.835, 0.765 |
+| select | gluecos_mt | wm_hi->en | k1 | chosen | 3 | | hinglish; hinglish; hinglish |
+| select | gluecos_mt | wm_hi->en | k1 | tpr_tau | 3 | 0.049 ± 0.048 | 0.015, 0.104, 0.029 |
+| select | gluecos_mt | wm_hi->en | k3 | auc | 3 | 0.747 ± 0.049 | 0.708, 0.802, 0.732 |
+| select | gluecos_mt | wm_hi->en | k3 | chosen | 3 | | hinglish,tr,en; hinglish,en,es; hinglish,en,tr |
+| select | gluecos_mt | wm_hi->en | k3 | tpr_tau | 3 | 0.054 ± 0.043 | 0.030, 0.104, 0.029 |
+| select | lince_spaeng | wm_cs->en | k1 | auc | 3 | 0.859 ± 0.079 | 0.951, 0.814, 0.813 |
+| select | lince_spaeng | wm_cs->en | k1 | chosen | 3 | | es; es; es |
+| select | lince_spaeng | wm_cs->en | k1 | tpr_tau | 3 | 0.193 ± 0.274 | 0.509, 0.024, 0.045 |
+| select | lince_spaeng | wm_cs->en | k3 | auc | 3 | 0.843 ± 0.104 | 0.945, 0.737, 0.848 |
+| select | lince_spaeng | wm_cs->en | k3 | chosen | 3 | | es,en,hinglish; es,en,hi-deva; es,hi-deva,tr |
+| select | lince_spaeng | wm_cs->en | k3 | tpr_tau | 3 | 0.185 ± 0.282 | 0.509, 0.000, 0.045 |
+| select | lince_spaeng | wm_cs->es | k1 | auc | 3 | 0.831 ± 0.053 | 0.867, 0.771, 0.856 |
+| select | lince_spaeng | wm_cs->es | k1 | chosen | 3 | | es; en; tr |
+| select | lince_spaeng | wm_cs->es | k1 | tpr_tau | 3 | 0.183 ± 0.276 | 0.500, 0.048, 0.000 |
+| select | lince_spaeng | wm_cs->es | k3 | auc | 3 | 0.804 ± 0.047 | 0.854, 0.759, 0.799 |
+| select | lince_spaeng | wm_cs->es | k3 | chosen | 3 | | es,en,tr; en,es,hi-deva; tr,es,hi-deva |
+| select | lince_spaeng | wm_cs->es | k3 | tpr_tau | 3 | 0.167 ± 0.289 | 0.500, 0.000, 0.000 |
+| steam |  |  |  | tau | 3 | 3.081 ± 0.607 | 2.853, 3.768, 2.621 |
+| steam | gluecos_mt | wm_en->hi | all | auc_en | 3 | 0.763 ± 0.007 | 0.763, 0.756, 0.770 |
+| steam | gluecos_mt | wm_en->hi | all | auc_es | 3 | 0.632 ± 0.048 | 0.634, 0.583, 0.679 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hi-deva | 3 | 0.506 ± 0.094 | 0.604, 0.417, 0.498 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hinglish | 3 | 0.765 ± 0.074 | 0.682, 0.791, 0.822 |
+| steam | gluecos_mt | wm_en->hi | all | auc_max | 3 | 0.720 ± 0.084 | 0.751, 0.626, 0.785 |
+| steam | gluecos_mt | wm_en->hi | all | auc_raw | 3 | 0.753 ± 0.051 | 0.741, 0.709, 0.808 |
+| steam | gluecos_mt | wm_en->hi | all | auc_tr | 3 | 0.660 ± 0.016 | 0.641, 0.668, 0.670 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_raw | 3 | 0.087 ± 0.036 | 0.078, 0.057, 0.128 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_tau | 3 | 0.052 ± 0.046 | 0.050, 0.007, 0.099 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_en | 3 | 0.744 ± 0.007 | 0.751, 0.743, 0.737 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_es | 3 | 0.619 ± 0.056 | 0.657, 0.555, 0.645 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hi-deva | 3 | 0.512 ± 0.102 | 0.612, 0.409, 0.515 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hinglish | 3 | 0.749 ± 0.070 | 0.670, 0.774, 0.803 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_max | 3 | 0.698 ± 0.087 | 0.739, 0.599, 0.758 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_raw | 3 | 0.730 ± 0.048 | 0.721, 0.686, 0.781 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_tr | 3 | 0.651 ± 0.020 | 0.635, 0.673, 0.643 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_raw | 3 | 0.047 ± 0.019 | 0.059, 0.025, 0.058 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_tau | 3 | 0.028 ± 0.025 | 0.034, 0.000, 0.050 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_en | 3 | 0.879 ± 0.077 | 0.828, 0.842, 0.967 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_es | 3 | 0.721 ± 0.190 | 0.514, 0.760, 0.889 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hi-deva | 3 | 0.474 ± 0.082 | 0.559, 0.466, 0.395 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_hinglish | 3 | 0.859 ± 0.101 | 0.745, 0.896, 0.937 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_max | 3 | 0.853 ± 0.082 | 0.816, 0.797, 0.947 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_raw | 3 | 0.893 ± 0.069 | 0.847, 0.859, 0.971 |
+| steam | gluecos_mt | wm_en->hi | copied | auc_tr | 3 | 0.714 ± 0.106 | 0.675, 0.633, 0.834 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_raw | 3 | 0.332 ± 0.193 | 0.182, 0.263, 0.550 |
+| steam | gluecos_mt | wm_en->hi | copied | tpr_tau | 3 | 0.196 ± 0.181 | 0.136, 0.053, 0.400 |
+| steam | gluecos_mt | wm_hi->en | all | auc_en | 3 | 0.709 ± 0.024 | 0.700, 0.736, 0.690 |
+| steam | gluecos_mt | wm_hi->en | all | auc_es | 3 | 0.594 ± 0.022 | 0.611, 0.569, 0.602 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hi-deva | 3 | 0.464 ± 0.029 | 0.494, 0.438, 0.461 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hinglish | 3 | 0.788 ± 0.023 | 0.762, 0.794, 0.808 |
+| steam | gluecos_mt | wm_hi->en | all | auc_max | 3 | 0.669 ± 0.011 | 0.673, 0.678, 0.657 |
+| steam | gluecos_mt | wm_hi->en | all | auc_raw | 3 | 0.732 ± 0.033 | 0.723, 0.769, 0.706 |
+| steam | gluecos_mt | wm_hi->en | all | auc_tr | 3 | 0.641 ± 0.023 | 0.646, 0.660, 0.615 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_raw | 3 | 0.052 ± 0.042 | 0.021, 0.099, 0.035 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_tau | 3 | 0.021 ± 0.007 | 0.014, 0.028, 0.021 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_en | 3 | 0.704 ± 0.022 | 0.693, 0.730, 0.690 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_es | 3 | 0.593 ± 0.027 | 0.614, 0.563, 0.602 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hi-deva | 3 | 0.464 ± 0.034 | 0.499, 0.431, 0.461 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hinglish | 3 | 0.787 ± 0.024 | 0.761, 0.791, 0.808 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_max | 3 | 0.663 ± 0.006 | 0.663, 0.669, 0.657 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_raw | 3 | 0.727 ± 0.031 | 0.714, 0.762, 0.706 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_tr | 3 | 0.640 ± 0.022 | 0.652, 0.652, 0.615 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_raw | 3 | 0.051 ± 0.039 | 0.022, 0.095, 0.035 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_tau | 3 | 0.019 ± 0.004 | 0.015, 0.022, 0.021 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_en | 2 | 0.905 ± 0.057 | 0.864, 0.945 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_es | 2 | 0.670 ± 0.156 | 0.560, 0.781 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hi-deva | 2 | 0.521 ± 0.194 | 0.384, 0.658 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hinglish | 2 | 0.846 ± 0.065 | 0.800, 0.892 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_max | 2 | 0.929 ± 0.069 | 0.880, 0.977 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_raw | 2 | 0.955 ± 0.044 | 0.924, 0.986 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_tr | 2 | 0.731 ± 0.298 | 0.520, 0.941 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_raw | 2 | 0.125 ± 0.177 | 0.000, 0.250 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_tau | 2 | 0.125 ± 0.177 | 0.000, 0.250 |
+| steam | lince_spaeng | wm_cs->en | all | auc_en | 3 | 0.788 ± 0.140 | 0.944, 0.747, 0.672 |
+| steam | lince_spaeng | wm_cs->en | all | auc_es | 3 | 0.909 ± 0.063 | 0.973, 0.847, 0.907 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hi-deva | 3 | 0.671 ± 0.172 | 0.485, 0.704, 0.824 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hinglish | 3 | 0.760 ± 0.062 | 0.832, 0.729, 0.720 |
+| steam | lince_spaeng | wm_cs->en | all | auc_max | 3 | 0.845 ± 0.074 | 0.921, 0.774, 0.839 |
+| steam | lince_spaeng | wm_cs->en | all | auc_raw | 3 | 0.811 ± 0.111 | 0.932, 0.791, 0.712 |
+| steam | lince_spaeng | wm_cs->en | all | auc_tr | 3 | 0.757 ± 0.066 | 0.811, 0.684, 0.776 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_raw | 3 | 0.197 ± 0.219 | 0.446, 0.107, 0.036 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_tau | 3 | 0.140 ± 0.180 | 0.348, 0.036, 0.036 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_en | 3 | 0.782 ± 0.144 | 0.942, 0.741, 0.663 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_es | 3 | 0.923 ± 0.048 | 0.974, 0.880, 0.915 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hi-deva | 3 | 0.669 ± 0.167 | 0.489, 0.699, 0.819 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hinglish | 3 | 0.756 ± 0.069 | 0.836, 0.717, 0.715 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_max | 3 | 0.840 ± 0.076 | 0.920, 0.768, 0.832 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_raw | 3 | 0.807 ± 0.112 | 0.930, 0.779, 0.710 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_tr | 3 | 0.762 ± 0.064 | 0.816, 0.691, 0.778 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_raw | 3 | 0.177 ± 0.225 | 0.435, 0.076, 0.021 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_tau | 3 | 0.125 ± 0.189 | 0.343, 0.011, 0.021 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_en | 3 | 0.832 ± 0.137 | 0.989, 0.771, 0.737 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_es | 3 | 0.827 ± 0.123 | 0.936, 0.694, 0.852 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hi-deva | 3 | 0.650 ± 0.256 | 0.364, 0.729, 0.858 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hinglish | 3 | 0.753 ± 0.031 | 0.723, 0.785, 0.751 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_max | 3 | 0.878 ± 0.075 | 0.949, 0.801, 0.886 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_raw | 3 | 0.847 ± 0.124 | 0.972, 0.843, 0.725 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_tr | 3 | 0.699 ± 0.057 | 0.685, 0.651, 0.762 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_raw | 3 | 0.381 ± 0.324 | 0.750, 0.250, 0.143 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_tau | 3 | 0.264 ± 0.204 | 0.500, 0.150, 0.143 |
+| steam | lince_spaeng | wm_cs->es | all | auc_en | 3 | 0.779 ± 0.124 | 0.919, 0.738, 0.681 |
+| steam | lince_spaeng | wm_cs->es | all | auc_es | 3 | 0.936 ± 0.051 | 0.980, 0.881, 0.949 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hi-deva | 3 | 0.686 ± 0.137 | 0.536, 0.718, 0.805 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hinglish | 3 | 0.758 ± 0.074 | 0.828, 0.681, 0.765 |
+| steam | lince_spaeng | wm_cs->es | all | auc_max | 3 | 0.901 ± 0.064 | 0.951, 0.829, 0.923 |
+| steam | lince_spaeng | wm_cs->es | all | auc_raw | 3 | 0.919 ± 0.056 | 0.970, 0.860, 0.927 |
+| steam | lince_spaeng | wm_cs->es | all | auc_tr | 3 | 0.749 ± 0.092 | 0.816, 0.645, 0.788 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_raw | 3 | 0.443 ± 0.240 | 0.694, 0.216, 0.420 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_tau | 3 | 0.305 ± 0.281 | 0.568, 0.009, 0.339 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_en | 3 | 0.764 ± 0.056 | 0.828, 0.744, 0.721 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_es | 3 | 0.837 ± 0.081 | 0.893, 0.744, 0.873 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hi-deva | 3 | 0.631 ± 0.161 | 0.452, 0.678, 0.764 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hinglish | 3 | 0.715 ± 0.047 | 0.725, 0.664, 0.757 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_max | 3 | 0.797 ± 0.060 | 0.809, 0.732, 0.850 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_raw | 3 | 0.806 ± 0.082 | 0.881, 0.718, 0.818 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_tr | 3 | 0.751 ± 0.113 | 0.722, 0.656, 0.876 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_raw | 3 | 0.197 ± 0.175 | 0.389, 0.048, 0.154 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_tau | 3 | 0.131 ± 0.140 | 0.278, 0.000, 0.115 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_en | 3 | 0.780 ± 0.139 | 0.936, 0.734, 0.669 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_es | 3 | 0.977 ± 0.017 | 0.997, 0.964, 0.972 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hi-deva | 3 | 0.704 ± 0.136 | 0.552, 0.742, 0.817 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hinglish | 3 | 0.769 ± 0.079 | 0.848, 0.691, 0.768 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_max | 3 | 0.937 ± 0.046 | 0.979, 0.888, 0.945 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_raw | 3 | 0.965 ± 0.021 | 0.987, 0.946, 0.961 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_tr | 3 | 0.744 ± 0.099 | 0.834, 0.638, 0.761 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.524 ± 0.218 | 0.753, 0.319, 0.500 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.348 ± 0.309 | 0.624, 0.014, 0.407 |
+
+## 14b_xsir_aya (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | gluecos_mt | wm_en | all | auc | 3 | 0.910 ± 0.034 | 0.872, 0.939, 0.919 |
+| detect | gluecos_mt | wm_en | all | auc_lang | 3 | 0.916 ± 0.014 | 0.901, 0.920, 0.928 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct | 3 | 0.220 ± 0.143 | 0.057, 0.277, 0.326 |
+| detect | gluecos_mt | wm_en | all | tpr_1pct_lang | 3 | 0.423 ± 0.074 | 0.340, 0.482, 0.447 |
+| detect | gluecos_mt | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | all | auc | 3 | 0.647 ± 0.078 | 0.660, 0.564, 0.717 |
+| detect | gluecos_mt | wm_en->hi | all | auc_lang | 3 | 0.704 ± 0.085 | 0.661, 0.649, 0.801 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct | 3 | 0.005 ± 0.004 | 0.007, 0.000, 0.007 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_1pct_lang | 3 | 0.080 ± 0.053 | 0.078, 0.028, 0.135 |
+| detect | gluecos_mt | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_en->hi | changed | auc | 3 | 0.647 ± 0.078 | 0.660, 0.564, 0.717 |
+| detect | gluecos_mt | wm_en->hi | changed | auc_lang | 3 | 0.704 ± 0.085 | 0.661, 0.649, 0.801 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct | 3 | 0.005 ± 0.004 | 0.007, 0.000, 0.007 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.080 ± 0.053 | 0.078, 0.028, 0.135 |
+| detect | gluecos_mt | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | all | auc | 3 | 0.970 ± 0.010 | 0.973, 0.959, 0.978 |
+| detect | gluecos_mt | wm_hi | all | auc_lang | 3 | 0.985 ± 0.007 | 0.977, 0.986, 0.991 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct | 3 | 0.444 ± 0.156 | 0.496, 0.270, 0.567 |
+| detect | gluecos_mt | wm_hi | all | tpr_1pct_lang | 3 | 0.842 ± 0.040 | 0.830, 0.809, 0.887 |
+| detect | gluecos_mt | wm_hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc | 3 | 0.969 ± 0.010 | 0.972, 0.958, 0.978 |
+| detect | gluecos_mt | wm_hi | is code-switched | auc_lang | 3 | 0.984 ± 0.008 | 0.976, 0.986, 0.991 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct | 3 | 0.445 ± 0.159 | 0.496, 0.266, 0.571 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_1pct_lang | 3 | 0.838 ± 0.042 | 0.822, 0.806, 0.886 |
+| detect | gluecos_mt | wm_hi | is code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc | 3 | 0.988 ± 0.007 | 0.992, 0.992, 0.980 |
+| detect | gluecos_mt | wm_hi | not code-switched | auc_lang | 3 | 0.996 ± 0.002 | 0.999, 0.995, 0.995 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct | 3 | 0.333 ± 0.289 | 0.500, 0.500, 0.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | gluecos_mt | wm_hi | not code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | all | auc | 3 | 0.744 ± 0.075 | 0.678, 0.826, 0.727 |
+| detect | gluecos_mt | wm_hi->en | all | auc_lang | 3 | 0.717 ± 0.038 | 0.676, 0.751, 0.723 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct | 3 | 0.093 ± 0.026 | 0.064, 0.100, 0.114 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_1pct_lang | 3 | 0.052 ± 0.041 | 0.029, 0.100, 0.029 |
+| detect | gluecos_mt | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | changed | auc | 3 | 0.741 ± 0.078 | 0.672, 0.826, 0.726 |
+| detect | gluecos_mt | wm_hi->en | changed | auc_lang | 3 | 0.714 ± 0.041 | 0.670, 0.751, 0.721 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct | 3 | 0.094 ± 0.025 | 0.066, 0.100, 0.115 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.053 ± 0.041 | 0.029, 0.100, 0.029 |
+| detect | gluecos_mt | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | copied | auc | 2 | 0.946 ± 0.002 | 0.947, 0.944 |
+| detect | gluecos_mt | wm_hi->en | copied | auc_lang | 2 | 0.952 ± 0.038 | 0.925, 0.980 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_1pct_lang | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | gluecos_mt | wm_hi->en | copied | tpr_z4 | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | all | auc | 3 | 0.953 ± 0.022 | 0.978, 0.940, 0.941 |
+| detect | lince_spaeng | wm_cs | all | auc_lang | 3 | 0.975 ± 0.021 | 0.994, 0.979, 0.952 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct | 3 | 0.307 ± 0.192 | 0.455, 0.089, 0.375 |
+| detect | lince_spaeng | wm_cs | all | tpr_1pct_lang | 3 | 0.693 ± 0.171 | 0.884, 0.554, 0.643 |
+| detect | lince_spaeng | wm_cs | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc | 3 | 0.951 ± 0.026 | 0.978, 0.948, 0.927 |
+| detect | lince_spaeng | wm_cs | is code-switched | auc_lang | 3 | 0.972 ± 0.038 | 0.997, 0.990, 0.929 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct | 3 | 0.303 ± 0.140 | 0.419, 0.148, 0.341 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_1pct_lang | 3 | 0.762 ± 0.184 | 0.968, 0.704, 0.614 |
+| detect | lince_spaeng | wm_cs | is code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc | 3 | 0.953 ± 0.024 | 0.979, 0.932, 0.949 |
+| detect | lince_spaeng | wm_cs | not code-switched | auc_lang | 3 | 0.976 ± 0.014 | 0.992, 0.968, 0.968 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct | 3 | 0.300 ± 0.233 | 0.469, 0.034, 0.397 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_1pct_lang | 3 | 0.642 ± 0.220 | 0.852, 0.414, 0.662 |
+| detect | lince_spaeng | wm_cs | not code-switched | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | all | auc | 3 | 0.835 ± 0.092 | 0.904, 0.870, 0.731 |
+| detect | lince_spaeng | wm_cs->en | all | auc_lang | 3 | 0.835 ± 0.086 | 0.925, 0.826, 0.754 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct | 3 | 0.080 ± 0.073 | 0.161, 0.062, 0.018 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_1pct_lang | 3 | 0.188 ± 0.181 | 0.393, 0.116, 0.054 |
+| detect | lince_spaeng | wm_cs->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | changed | auc | 3 | 0.834 ± 0.096 | 0.904, 0.875, 0.724 |
+| detect | lince_spaeng | wm_cs->en | changed | auc_lang | 3 | 0.833 ± 0.088 | 0.923, 0.827, 0.748 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct | 3 | 0.069 ± 0.084 | 0.165, 0.033, 0.010 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_1pct_lang | 3 | 0.174 ± 0.184 | 0.385, 0.088, 0.049 |
+| detect | lince_spaeng | wm_cs->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->en | copied | auc | 3 | 0.861 ± 0.068 | 0.935, 0.846, 0.803 |
+| detect | lince_spaeng | wm_cs->en | copied | auc_lang | 3 | 0.872 ± 0.089 | 0.974, 0.825, 0.816 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct | 3 | 0.097 ± 0.095 | 0.000, 0.190, 0.100 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_1pct_lang | 3 | 0.335 ± 0.295 | 0.667, 0.238, 0.100 |
+| detect | lince_spaeng | wm_cs->en | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | all | auc | 3 | 0.857 ± 0.080 | 0.918, 0.766, 0.887 |
+| detect | lince_spaeng | wm_cs->es | all | auc_lang | 3 | 0.894 ± 0.071 | 0.954, 0.816, 0.914 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct | 3 | 0.062 ± 0.054 | 0.089, 0.000, 0.098 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_1pct_lang | 3 | 0.289 ± 0.208 | 0.446, 0.054, 0.366 |
+| detect | lince_spaeng | wm_cs->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | changed | auc | 3 | 0.811 ± 0.098 | 0.909, 0.712, 0.813 |
+| detect | lince_spaeng | wm_cs->es | changed | auc_lang | 3 | 0.849 ± 0.096 | 0.947, 0.755, 0.844 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct | 3 | 0.018 ± 0.030 | 0.053, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_1pct_lang | 3 | 0.197 ± 0.197 | 0.395, 0.000, 0.195 |
+| detect | lince_spaeng | wm_cs->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_cs->es | copied | auc | 3 | 0.893 ± 0.057 | 0.923, 0.827, 0.929 |
+| detect | lince_spaeng | wm_cs->es | copied | auc_lang | 3 | 0.932 ± 0.041 | 0.957, 0.885, 0.954 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct | 3 | 0.088 ± 0.079 | 0.108, 0.000, 0.155 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_1pct_lang | 3 | 0.350 ± 0.205 | 0.473, 0.113, 0.465 |
+| detect | lince_spaeng | wm_cs->es | copied | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_en | all | auc | 3 | 0.943 ± 0.017 | 0.922, 0.952, 0.953 |
+| detect | lince_spaeng | wm_en | all | auc_lang | 3 | 0.949 ± 0.012 | 0.947, 0.939, 0.962 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct | 3 | 0.250 ± 0.110 | 0.170, 0.205, 0.375 |
+| detect | lince_spaeng | wm_en | all | tpr_1pct_lang | 3 | 0.521 ± 0.077 | 0.589, 0.438, 0.536 |
+| detect | lince_spaeng | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | lince_spaeng | wm_es | all | auc | 3 | 0.875 ± 0.049 | 0.854, 0.840, 0.930 |
+| detect | lince_spaeng | wm_es | all | auc_lang | 3 | 0.909 ± 0.038 | 0.884, 0.891, 0.953 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct | 3 | 0.092 ± 0.095 | 0.071, 0.009, 0.196 |
+| detect | lince_spaeng | wm_es | all | tpr_1pct_lang | 3 | 0.330 ± 0.210 | 0.339, 0.116, 0.536 |
+| detect | lince_spaeng | wm_es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | gluecos_mt | wm_en->hi | k1 | auc | 3 | 0.764 ± 0.091 | 0.724, 0.700, 0.868 |
+| select | gluecos_mt | wm_en->hi | k1 | chosen | 3 | | tr; en; en |
+| select | gluecos_mt | wm_en->hi | k1 | tpr_tau | 3 | 0.062 ± 0.008 | 0.071, 0.057, 0.057 |
+| select | gluecos_mt | wm_en->hi | k3 | auc | 3 | 0.754 ± 0.091 | 0.779, 0.654, 0.831 |
+| select | gluecos_mt | wm_en->hi | k3 | chosen | 3 | | tr,es,hi-deva; en,hinglish,tr; en,hinglish,tr |
+| select | gluecos_mt | wm_en->hi | k3 | tpr_tau | 3 | 0.038 ± 0.022 | 0.043, 0.014, 0.057 |
+| select | gluecos_mt | wm_hi->en | k1 | auc | 3 | 0.697 ± 0.038 | 0.654, 0.718, 0.721 |
+| select | gluecos_mt | wm_hi->en | k1 | chosen | 3 | | hinglish; en; hinglish |
+| select | gluecos_mt | wm_hi->en | k1 | tpr_tau | 3 | 0.068 ± 0.080 | 0.029, 0.159, 0.014 |
+| select | gluecos_mt | wm_hi->en | k3 | auc | 3 | 0.671 ± 0.036 | 0.650, 0.713, 0.650 |
+| select | gluecos_mt | wm_hi->en | k3 | chosen | 3 | | hinglish,en,tr; en,hinglish,tr; hinglish,en,tr |
+| select | gluecos_mt | wm_hi->en | k3 | tpr_tau | 3 | 0.005 ± 0.008 | 0.000, 0.014, 0.000 |
+| select | lince_spaeng | wm_cs->en | k1 | auc | 3 | 0.903 ± 0.062 | 0.975, 0.872, 0.864 |
+| select | lince_spaeng | wm_cs->en | k1 | chosen | 3 | | es; es; hi-deva |
+| select | lince_spaeng | wm_cs->en | k1 | tpr_tau | 3 | 0.295 ± 0.371 | 0.717, 0.146, 0.021 |
+| select | lince_spaeng | wm_cs->en | k3 | auc | 3 | 0.903 ± 0.052 | 0.950, 0.848, 0.910 |
+| select | lince_spaeng | wm_cs->en | k3 | chosen | 3 | | es,en,tr; es,en,hi-deva; hi-deva,es,tr |
+| select | lince_spaeng | wm_cs->en | k3 | tpr_tau | 3 | 0.180 ± 0.031 | 0.208, 0.146, 0.188 |
+| select | lince_spaeng | wm_cs->es | k1 | auc | 3 | 0.853 ± 0.109 | 0.962, 0.745, 0.851 |
+| select | lince_spaeng | wm_cs->es | k1 | chosen | 3 | | es; es; hi-deva |
+| select | lince_spaeng | wm_cs->es | k1 | tpr_tau | 3 | 0.253 ± 0.344 | 0.650, 0.065, 0.045 |
+| select | lince_spaeng | wm_cs->es | k3 | auc | 3 | 0.872 ± 0.071 | 0.954, 0.830, 0.833 |
+| select | lince_spaeng | wm_cs->es | k3 | chosen | 3 | | es,en,tr; es,hi-deva,en; hi-deva,es,tr |
+| select | lince_spaeng | wm_cs->es | k3 | tpr_tau | 3 | 0.114 ± 0.079 | 0.200, 0.097, 0.045 |
+| steam |  |  |  | tau | 3 | 3.542 ± 0.485 | 3.872, 3.768, 2.986 |
+| steam | gluecos_mt | wm_en->hi | all | auc_en | 3 | 0.721 ± 0.065 | 0.651, 0.730, 0.781 |
+| steam | gluecos_mt | wm_en->hi | all | auc_es | 3 | 0.623 ± 0.060 | 0.608, 0.571, 0.689 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hi-deva | 3 | 0.525 ± 0.123 | 0.664, 0.484, 0.428 |
+| steam | gluecos_mt | wm_en->hi | all | auc_hinglish | 3 | 0.642 ± 0.095 | 0.532, 0.693, 0.701 |
+| steam | gluecos_mt | wm_en->hi | all | auc_max | 3 | 0.737 ± 0.084 | 0.761, 0.644, 0.807 |
+| steam | gluecos_mt | wm_en->hi | all | auc_raw | 3 | 0.704 ± 0.085 | 0.661, 0.649, 0.801 |
+| steam | gluecos_mt | wm_en->hi | all | auc_tr | 3 | 0.647 ± 0.055 | 0.692, 0.585, 0.664 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_raw | 3 | 0.080 ± 0.053 | 0.078, 0.028, 0.135 |
+| steam | gluecos_mt | wm_en->hi | all | tpr_tau | 3 | 0.052 ± 0.032 | 0.050, 0.021, 0.085 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_en | 3 | 0.721 ± 0.065 | 0.651, 0.730, 0.781 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_es | 3 | 0.623 ± 0.060 | 0.608, 0.571, 0.689 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hi-deva | 3 | 0.525 ± 0.123 | 0.664, 0.484, 0.428 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_hinglish | 3 | 0.642 ± 0.095 | 0.532, 0.693, 0.701 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_max | 3 | 0.737 ± 0.084 | 0.761, 0.644, 0.807 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_raw | 3 | 0.704 ± 0.085 | 0.661, 0.649, 0.801 |
+| steam | gluecos_mt | wm_en->hi | changed | auc_tr | 3 | 0.647 ± 0.055 | 0.692, 0.585, 0.664 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_raw | 3 | 0.080 ± 0.053 | 0.078, 0.028, 0.135 |
+| steam | gluecos_mt | wm_en->hi | changed | tpr_tau | 3 | 0.052 ± 0.032 | 0.050, 0.021, 0.085 |
+| steam | gluecos_mt | wm_hi->en | all | auc_en | 3 | 0.685 ± 0.023 | 0.659, 0.702, 0.695 |
+| steam | gluecos_mt | wm_hi->en | all | auc_es | 3 | 0.578 ± 0.027 | 0.606, 0.553, 0.574 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hi-deva | 3 | 0.499 ± 0.016 | 0.517, 0.489, 0.492 |
+| steam | gluecos_mt | wm_hi->en | all | auc_hinglish | 3 | 0.675 ± 0.037 | 0.635, 0.680, 0.710 |
+| steam | gluecos_mt | wm_hi->en | all | auc_max | 3 | 0.614 ± 0.009 | 0.604, 0.621, 0.617 |
+| steam | gluecos_mt | wm_hi->en | all | auc_raw | 3 | 0.717 ± 0.038 | 0.676, 0.751, 0.723 |
+| steam | gluecos_mt | wm_hi->en | all | auc_tr | 3 | 0.619 ± 0.019 | 0.610, 0.607, 0.641 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_raw | 3 | 0.052 ± 0.041 | 0.029, 0.100, 0.029 |
+| steam | gluecos_mt | wm_hi->en | all | tpr_tau | 3 | 0.012 ± 0.008 | 0.007, 0.007, 0.021 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_en | 3 | 0.684 ± 0.027 | 0.653, 0.702, 0.696 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_es | 3 | 0.577 ± 0.024 | 0.602, 0.553, 0.575 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hi-deva | 3 | 0.500 ± 0.016 | 0.518, 0.489, 0.494 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_hinglish | 3 | 0.673 ± 0.040 | 0.630, 0.680, 0.708 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_max | 3 | 0.611 ± 0.012 | 0.597, 0.621, 0.615 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_raw | 3 | 0.714 ± 0.041 | 0.670, 0.751, 0.721 |
+| steam | gluecos_mt | wm_hi->en | changed | auc_tr | 3 | 0.616 ± 0.020 | 0.603, 0.607, 0.639 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_raw | 3 | 0.053 ± 0.041 | 0.029, 0.100, 0.029 |
+| steam | gluecos_mt | wm_hi->en | changed | tpr_tau | 3 | 0.012 ± 0.008 | 0.007, 0.007, 0.022 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_en | 2 | 0.746 ± 0.232 | 0.910, 0.582 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_es | 2 | 0.576 ± 0.352 | 0.825, 0.327 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hi-deva | 2 | 0.389 ± 0.131 | 0.481, 0.296 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_hinglish | 2 | 0.892 ± 0.008 | 0.886, 0.898 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_max | 2 | 0.900 ± 0.026 | 0.881, 0.918 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_raw | 2 | 0.952 ± 0.038 | 0.925, 0.980 |
+| steam | gluecos_mt | wm_hi->en | copied | auc_tr | 2 | 0.887 ± 0.028 | 0.906, 0.867 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_raw | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| steam | gluecos_mt | wm_hi->en | copied | tpr_tau | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| steam | lince_spaeng | wm_cs->en | all | auc_en | 3 | 0.795 ± 0.124 | 0.931, 0.765, 0.688 |
+| steam | lince_spaeng | wm_cs->en | all | auc_es | 3 | 0.900 ± 0.068 | 0.967, 0.830, 0.904 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hi-deva | 3 | 0.731 ± 0.175 | 0.539, 0.774, 0.880 |
+| steam | lince_spaeng | wm_cs->en | all | auc_hinglish | 3 | 0.693 ± 0.059 | 0.756, 0.640, 0.682 |
+| steam | lince_spaeng | wm_cs->en | all | auc_max | 3 | 0.873 ± 0.066 | 0.933, 0.802, 0.885 |
+| steam | lince_spaeng | wm_cs->en | all | auc_raw | 3 | 0.835 ± 0.086 | 0.925, 0.826, 0.754 |
+| steam | lince_spaeng | wm_cs->en | all | auc_tr | 3 | 0.746 ± 0.101 | 0.807, 0.629, 0.802 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_raw | 3 | 0.188 ± 0.181 | 0.393, 0.116, 0.054 |
+| steam | lince_spaeng | wm_cs->en | all | tpr_tau | 3 | 0.113 ± 0.068 | 0.161, 0.036, 0.143 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_en | 3 | 0.794 ± 0.125 | 0.930, 0.772, 0.682 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_es | 3 | 0.911 ± 0.052 | 0.967, 0.865, 0.902 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hi-deva | 3 | 0.734 ± 0.168 | 0.548, 0.778, 0.876 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_hinglish | 3 | 0.688 ± 0.057 | 0.752, 0.641, 0.672 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_max | 3 | 0.874 ± 0.063 | 0.932, 0.807, 0.884 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_raw | 3 | 0.833 ± 0.088 | 0.923, 0.827, 0.748 |
+| steam | lince_spaeng | wm_cs->en | changed | auc_tr | 3 | 0.746 ± 0.097 | 0.806, 0.634, 0.799 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_raw | 3 | 0.174 ± 0.184 | 0.385, 0.088, 0.049 |
+| steam | lince_spaeng | wm_cs->en | changed | tpr_tau | 3 | 0.105 ± 0.074 | 0.165, 0.022, 0.127 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_en | 3 | 0.820 ± 0.130 | 0.969, 0.734, 0.757 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_es | 3 | 0.851 ± 0.150 | 0.951, 0.679, 0.923 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hi-deva | 3 | 0.620 ± 0.391 | 0.179, 0.760, 0.921 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_hinglish | 3 | 0.768 ± 0.127 | 0.891, 0.638, 0.774 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_max | 3 | 0.883 ± 0.097 | 0.974, 0.781, 0.895 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_raw | 3 | 0.872 ± 0.089 | 0.974, 0.825, 0.816 |
+| steam | lince_spaeng | wm_cs->en | copied | auc_tr | 3 | 0.756 ± 0.129 | 0.832, 0.606, 0.829 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_raw | 3 | 0.335 ± 0.295 | 0.667, 0.238, 0.100 |
+| steam | lince_spaeng | wm_cs->en | copied | tpr_tau | 3 | 0.132 ± 0.153 | 0.000, 0.095, 0.300 |
+| steam | lince_spaeng | wm_cs->es | all | auc_en | 3 | 0.786 ± 0.126 | 0.924, 0.758, 0.676 |
+| steam | lince_spaeng | wm_cs->es | all | auc_es | 3 | 0.919 ± 0.064 | 0.978, 0.850, 0.927 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hi-deva | 3 | 0.725 ± 0.186 | 0.513, 0.804, 0.859 |
+| steam | lince_spaeng | wm_cs->es | all | auc_hinglish | 3 | 0.687 ± 0.074 | 0.765, 0.617, 0.678 |
+| steam | lince_spaeng | wm_cs->es | all | auc_max | 3 | 0.884 ± 0.062 | 0.943, 0.820, 0.887 |
+| steam | lince_spaeng | wm_cs->es | all | auc_raw | 3 | 0.894 ± 0.071 | 0.954, 0.816, 0.914 |
+| steam | lince_spaeng | wm_cs->es | all | auc_tr | 3 | 0.749 ± 0.091 | 0.806, 0.644, 0.796 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_raw | 3 | 0.289 ± 0.208 | 0.446, 0.054, 0.366 |
+| steam | lince_spaeng | wm_cs->es | all | tpr_tau | 3 | 0.131 ± 0.106 | 0.188, 0.009, 0.196 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_en | 3 | 0.792 ± 0.146 | 0.945, 0.778, 0.654 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_es | 3 | 0.876 ± 0.082 | 0.963, 0.799, 0.867 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hi-deva | 3 | 0.700 ± 0.197 | 0.474, 0.797, 0.830 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_hinglish | 3 | 0.698 ± 0.065 | 0.767, 0.638, 0.690 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_max | 3 | 0.858 ± 0.078 | 0.947, 0.813, 0.813 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_raw | 3 | 0.849 ± 0.096 | 0.947, 0.755, 0.844 |
+| steam | lince_spaeng | wm_cs->es | changed | auc_tr | 3 | 0.759 ± 0.092 | 0.820, 0.653, 0.804 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_raw | 3 | 0.197 ± 0.197 | 0.395, 0.000, 0.195 |
+| steam | lince_spaeng | wm_cs->es | changed | tpr_tau | 3 | 0.086 ± 0.093 | 0.184, 0.000, 0.073 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_en | 3 | 0.779 ± 0.118 | 0.913, 0.735, 0.689 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_es | 3 | 0.952 ± 0.041 | 0.986, 0.907, 0.962 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hi-deva | 3 | 0.741 ± 0.183 | 0.533, 0.813, 0.876 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_hinglish | 3 | 0.676 ± 0.085 | 0.764, 0.594, 0.671 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_max | 3 | 0.900 ± 0.062 | 0.941, 0.828, 0.930 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_raw | 3 | 0.932 ± 0.041 | 0.957, 0.885, 0.954 |
+| steam | lince_spaeng | wm_cs->es | copied | auc_tr | 3 | 0.742 ± 0.093 | 0.800, 0.634, 0.791 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.350 ± 0.205 | 0.473, 0.113, 0.465 |
+| steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.159 ± 0.127 | 0.189, 0.019, 0.268 |
 
 ## 7b (replicates [0, 1, 2])
 
@@ -2824,6 +4511,1433 @@ mean ± sd over replicates (n = number of replicates found); `chosen` lists the 
 | steam | lince_spaeng | wm_cs->es | copied | auc_tr | 3 | 0.759 ± 0.059 | 0.777, 0.693, 0.806 |
 | steam | lince_spaeng | wm_cs->es | copied | tpr_raw | 3 | 0.377 ± 0.138 | 0.457, 0.217, 0.456 |
 | steam | lince_spaeng | wm_cs->es | copied | tpr_tau | 3 | 0.187 ± 0.077 | 0.210, 0.101, 0.250 |
+
+## flores_14b (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | flores_mono | wm_en | all | auc | 3 | 1.000 ± 0.000 | 1.000, 0.999, 1.000 |
+| detect | flores_mono | wm_en | all | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | all | tpr_1pct | 3 | 0.995 ± 0.005 | 0.995, 0.990, 1.000 |
+| detect | flores_mono | wm_en | all | tpr_1pct_lang | 3 | 0.997 ± 0.006 | 1.000, 0.990, 1.000 |
+| detect | flores_mono | wm_en | all | tpr_z4 | 3 | 0.892 ± 0.058 | 0.825, 0.920, 0.930 |
+| detect | flores_mono | wm_en | in target language | auc | 3 | 1.000 ± 0.000 | 1.000, 0.999, 1.000 |
+| detect | flores_mono | wm_en | in target language | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct | 3 | 0.995 ± 0.005 | 0.995, 0.990, 1.000 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct_lang | 3 | 0.997 ± 0.006 | 1.000, 0.990, 1.000 |
+| detect | flores_mono | wm_en | in target language | tpr_z4 | 3 | 0.892 ± 0.058 | 0.825, 0.920, 0.930 |
+| detect | flores_mono | wm_en | other language | auc | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en | other language | auc_lang | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct_lang | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_z4 | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en->es | all | auc | 3 | 0.441 ± 0.047 | 0.490, 0.439, 0.395 |
+| detect | flores_mono | wm_en->es | all | auc_lang | 3 | 0.499 ± 0.076 | 0.494, 0.577, 0.426 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct | 3 | 0.015 ± 0.005 | 0.015, 0.010, 0.020 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct_lang | 3 | 0.018 ± 0.003 | 0.015, 0.020, 0.020 |
+| detect | flores_mono | wm_en->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | auc | 3 | 0.441 ± 0.047 | 0.490, 0.439, 0.395 |
+| detect | flores_mono | wm_en->es | changed | auc_lang | 3 | 0.499 ± 0.076 | 0.494, 0.577, 0.426 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct | 3 | 0.015 ± 0.005 | 0.015, 0.010, 0.020 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct_lang | 3 | 0.018 ± 0.003 | 0.015, 0.020, 0.020 |
+| detect | flores_mono | wm_en->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | auc | 3 | 0.593 ± 0.138 | 0.436, 0.695, 0.649 |
+| detect | flores_mono | wm_en->hi | all | auc_lang | 3 | 0.435 ± 0.085 | 0.363, 0.413, 0.529 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct | 3 | 0.013 ± 0.014 | 0.005, 0.005, 0.030 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct_lang | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| detect | flores_mono | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | auc | 3 | 0.593 ± 0.138 | 0.436, 0.695, 0.649 |
+| detect | flores_mono | wm_en->hi | changed | auc_lang | 3 | 0.435 ± 0.085 | 0.363, 0.413, 0.529 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct | 3 | 0.013 ± 0.014 | 0.005, 0.005, 0.030 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| detect | flores_mono | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | all | auc | 3 | 0.999 ± 0.001 | 1.000, 0.999, 0.998 |
+| detect | flores_mono | wm_es | all | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | flores_mono | wm_es | all | tpr_1pct | 3 | 0.978 ± 0.026 | 1.000, 0.950, 0.985 |
+| detect | flores_mono | wm_es | all | tpr_1pct_lang | 3 | 0.992 ± 0.008 | 0.990, 1.000, 0.985 |
+| detect | flores_mono | wm_es | all | tpr_z4 | 3 | 0.688 ± 0.045 | 0.670, 0.740, 0.655 |
+| detect | flores_mono | wm_es | in target language | auc | 3 | 0.999 ± 0.001 | 1.000, 0.999, 0.998 |
+| detect | flores_mono | wm_es | in target language | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct | 3 | 0.978 ± 0.026 | 1.000, 0.950, 0.985 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct_lang | 3 | 0.992 ± 0.008 | 0.990, 1.000, 0.985 |
+| detect | flores_mono | wm_es | in target language | tpr_z4 | 3 | 0.688 ± 0.045 | 0.670, 0.740, 0.655 |
+| detect | flores_mono | wm_es->en | all | auc | 3 | 0.461 ± 0.019 | 0.453, 0.446, 0.483 |
+| detect | flores_mono | wm_es->en | all | auc_lang | 3 | 0.500 ± 0.035 | 0.536, 0.497, 0.466 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct | 3 | 0.013 ± 0.006 | 0.010, 0.010, 0.020 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct_lang | 3 | 0.015 ± 0.005 | 0.020, 0.010, 0.015 |
+| detect | flores_mono | wm_es->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | changed | auc | 3 | 0.461 ± 0.019 | 0.453, 0.446, 0.483 |
+| detect | flores_mono | wm_es->en | changed | auc_lang | 3 | 0.500 ± 0.035 | 0.536, 0.497, 0.466 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct | 3 | 0.013 ± 0.006 | 0.010, 0.010, 0.020 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct_lang | 3 | 0.015 ± 0.005 | 0.020, 0.010, 0.015 |
+| detect | flores_mono | wm_es->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | all | auc | 3 | 0.970 ± 0.021 | 0.947, 0.988, 0.974 |
+| detect | flores_mono | wm_hi | all | auc_lang | 3 | 0.959 ± 0.025 | 0.931, 0.977, 0.971 |
+| detect | flores_mono | wm_hi | all | tpr_1pct | 3 | 0.717 ± 0.127 | 0.570, 0.780, 0.800 |
+| detect | flores_mono | wm_hi | all | tpr_1pct_lang | 3 | 0.600 ± 0.122 | 0.460, 0.660, 0.680 |
+| detect | flores_mono | wm_hi | all | tpr_z4 | 3 | 0.123 ± 0.131 | 0.020, 0.270, 0.080 |
+| detect | flores_mono | wm_hi | in target language | auc | 3 | 0.970 ± 0.021 | 0.947, 0.988, 0.974 |
+| detect | flores_mono | wm_hi | in target language | auc_lang | 3 | 0.959 ± 0.025 | 0.930, 0.977, 0.971 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct | 3 | 0.716 ± 0.129 | 0.568, 0.780, 0.800 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct_lang | 3 | 0.599 ± 0.123 | 0.457, 0.660, 0.680 |
+| detect | flores_mono | wm_hi | in target language | tpr_z4 | 3 | 0.123 ± 0.130 | 0.020, 0.270, 0.080 |
+| detect | flores_mono | wm_hi | other language | auc | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_hi | other language | auc_lang | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct_lang | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_hi | other language | tpr_z4 | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi->en | all | auc | 3 | 0.459 ± 0.033 | 0.477, 0.421, 0.480 |
+| detect | flores_mono | wm_hi->en | all | auc_lang | 3 | 0.509 ± 0.010 | 0.516, 0.498, 0.513 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct | 3 | 0.015 ± 0.005 | 0.020, 0.010, 0.015 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct_lang | 3 | 0.017 ± 0.008 | 0.025, 0.010, 0.015 |
+| detect | flores_mono | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | auc | 3 | 0.459 ± 0.033 | 0.477, 0.421, 0.480 |
+| detect | flores_mono | wm_hi->en | changed | auc_lang | 3 | 0.509 ± 0.010 | 0.516, 0.498, 0.513 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct | 3 | 0.015 ± 0.005 | 0.020, 0.010, 0.015 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.017 ± 0.008 | 0.025, 0.010, 0.015 |
+| detect | flores_mono | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | flores_mono | wm_en->es | k1 | auc | 3 | 0.973 ± 0.006 | 0.971, 0.968, 0.980 |
+| select | flores_mono | wm_en->es | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->es | k1 | tpr_tau | 3 | 0.783 ± 0.065 | 0.780, 0.720, 0.850 |
+| select | flores_mono | wm_en->es | k3 | auc | 3 | 0.970 ± 0.015 | 0.954, 0.970, 0.984 |
+| select | flores_mono | wm_en->es | k3 | chosen | 3 | | en,hinglish,es; en,hinglish,es; en,hinglish,hi-deva |
+| select | flores_mono | wm_en->es | k3 | tpr_tau | 3 | 0.747 ± 0.078 | 0.660, 0.770, 0.810 |
+| select | flores_mono | wm_en->hi | k1 | auc | 3 | 0.727 ± 0.032 | 0.763, 0.717, 0.700 |
+| select | flores_mono | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->hi | k1 | tpr_tau | 3 | 0.153 ± 0.025 | 0.180, 0.130, 0.150 |
+| select | flores_mono | wm_en->hi | k3 | auc | 3 | 0.697 ± 0.040 | 0.730, 0.709, 0.652 |
+| select | flores_mono | wm_en->hi | k3 | chosen | 3 | | en,hinglish,es; en,hinglish,es; en,hinglish,hi-deva |
+| select | flores_mono | wm_en->hi | k3 | tpr_tau | 3 | 0.113 ± 0.035 | 0.080, 0.150, 0.110 |
+| select | flores_mono | wm_es->en | k1 | auc | 3 | 0.951 ± 0.011 | 0.947, 0.964, 0.942 |
+| select | flores_mono | wm_es->en | k1 | chosen | 3 | | es; es; es |
+| select | flores_mono | wm_es->en | k1 | tpr_tau | 3 | 0.617 ± 0.110 | 0.580, 0.740, 0.530 |
+| select | flores_mono | wm_es->en | k3 | auc | 3 | 0.926 ± 0.019 | 0.922, 0.946, 0.909 |
+| select | flores_mono | wm_es->en | k3 | chosen | 3 | | es,hinglish,tr; es,tr,hinglish; es,hinglish,hi-deva |
+| select | flores_mono | wm_es->en | k3 | tpr_tau | 3 | 0.530 ± 0.087 | 0.480, 0.630, 0.480 |
+| select | flores_mono | wm_hi->en | k1 | auc | 3 | 0.683 ± 0.037 | 0.650, 0.722, 0.676 |
+| select | flores_mono | wm_hi->en | k1 | chosen | 3 | | hi-deva; hi-deva; hi-deva |
+| select | flores_mono | wm_hi->en | k1 | tpr_tau | 3 | 0.053 ± 0.021 | 0.030, 0.070, 0.060 |
+| select | flores_mono | wm_hi->en | k3 | auc | 3 | 0.619 ± 0.035 | 0.592, 0.658, 0.606 |
+| select | flores_mono | wm_hi->en | k3 | chosen | 3 | | hi-deva,hinglish,tr; hi-deva,en,es; hi-deva,hinglish,tr |
+| select | flores_mono | wm_hi->en | k3 | tpr_tau | 3 | 0.030 ± 0.026 | 0.010, 0.060, 0.020 |
+| steam |  |  |  | tau | 3 | 2.776 ± 0.258 | 2.883, 2.482, 2.964 |
+| steam | flores_mono | wm_en->es | all | auc_en | 3 | 0.985 ± 0.006 | 0.991, 0.979, 0.986 |
+| steam | flores_mono | wm_en->es | all | auc_es | 3 | 0.520 ± 0.056 | 0.543, 0.560, 0.456 |
+| steam | flores_mono | wm_en->es | all | auc_hi-deva | 3 | 0.453 ± 0.065 | 0.388, 0.455, 0.518 |
+| steam | flores_mono | wm_en->es | all | auc_hinglish | 3 | 0.945 ± 0.011 | 0.934, 0.945, 0.956 |
+| steam | flores_mono | wm_en->es | all | auc_max | 3 | 0.964 ± 0.002 | 0.962, 0.963, 0.967 |
+| steam | flores_mono | wm_en->es | all | auc_raw | 3 | 0.499 ± 0.076 | 0.494, 0.577, 0.426 |
+| steam | flores_mono | wm_en->es | all | auc_tr | 3 | 0.516 ± 0.044 | 0.513, 0.562, 0.473 |
+| steam | flores_mono | wm_en->es | all | tpr_raw | 3 | 0.018 ± 0.003 | 0.015, 0.020, 0.020 |
+| steam | flores_mono | wm_en->es | all | tpr_tau | 3 | 0.732 ± 0.060 | 0.705, 0.800, 0.690 |
+| steam | flores_mono | wm_en->es | changed | auc_en | 3 | 0.985 ± 0.006 | 0.991, 0.979, 0.986 |
+| steam | flores_mono | wm_en->es | changed | auc_es | 3 | 0.520 ± 0.056 | 0.543, 0.560, 0.456 |
+| steam | flores_mono | wm_en->es | changed | auc_hi-deva | 3 | 0.453 ± 0.065 | 0.388, 0.455, 0.518 |
+| steam | flores_mono | wm_en->es | changed | auc_hinglish | 3 | 0.945 ± 0.011 | 0.934, 0.945, 0.956 |
+| steam | flores_mono | wm_en->es | changed | auc_max | 3 | 0.964 ± 0.002 | 0.962, 0.963, 0.967 |
+| steam | flores_mono | wm_en->es | changed | auc_raw | 3 | 0.499 ± 0.076 | 0.494, 0.577, 0.426 |
+| steam | flores_mono | wm_en->es | changed | auc_tr | 3 | 0.516 ± 0.044 | 0.513, 0.562, 0.473 |
+| steam | flores_mono | wm_en->es | changed | tpr_raw | 3 | 0.018 ± 0.003 | 0.015, 0.020, 0.020 |
+| steam | flores_mono | wm_en->es | changed | tpr_tau | 3 | 0.732 ± 0.060 | 0.705, 0.800, 0.690 |
+| steam | flores_mono | wm_en->hi | all | auc_en | 3 | 0.793 ± 0.039 | 0.838, 0.768, 0.774 |
+| steam | flores_mono | wm_en->hi | all | auc_es | 3 | 0.534 ± 0.040 | 0.533, 0.575, 0.495 |
+| steam | flores_mono | wm_en->hi | all | auc_hi-deva | 3 | 0.441 ± 0.063 | 0.405, 0.406, 0.514 |
+| steam | flores_mono | wm_en->hi | all | auc_hinglish | 3 | 0.677 ± 0.017 | 0.660, 0.694, 0.678 |
+| steam | flores_mono | wm_en->hi | all | auc_max | 3 | 0.675 ± 0.037 | 0.688, 0.704, 0.633 |
+| steam | flores_mono | wm_en->hi | all | auc_raw | 3 | 0.435 ± 0.085 | 0.363, 0.413, 0.529 |
+| steam | flores_mono | wm_en->hi | all | auc_tr | 3 | 0.523 ± 0.045 | 0.525, 0.567, 0.477 |
+| steam | flores_mono | wm_en->hi | all | tpr_raw | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| steam | flores_mono | wm_en->hi | all | tpr_tau | 3 | 0.118 ± 0.045 | 0.100, 0.170, 0.085 |
+| steam | flores_mono | wm_en->hi | changed | auc_en | 3 | 0.793 ± 0.039 | 0.838, 0.768, 0.774 |
+| steam | flores_mono | wm_en->hi | changed | auc_es | 3 | 0.534 ± 0.040 | 0.533, 0.575, 0.495 |
+| steam | flores_mono | wm_en->hi | changed | auc_hi-deva | 3 | 0.441 ± 0.063 | 0.405, 0.406, 0.514 |
+| steam | flores_mono | wm_en->hi | changed | auc_hinglish | 3 | 0.677 ± 0.017 | 0.660, 0.694, 0.678 |
+| steam | flores_mono | wm_en->hi | changed | auc_max | 3 | 0.675 ± 0.037 | 0.688, 0.704, 0.633 |
+| steam | flores_mono | wm_en->hi | changed | auc_raw | 3 | 0.435 ± 0.085 | 0.363, 0.413, 0.529 |
+| steam | flores_mono | wm_en->hi | changed | auc_tr | 3 | 0.523 ± 0.045 | 0.525, 0.567, 0.477 |
+| steam | flores_mono | wm_en->hi | changed | tpr_raw | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| steam | flores_mono | wm_en->hi | changed | tpr_tau | 3 | 0.118 ± 0.045 | 0.100, 0.170, 0.085 |
+| steam | flores_mono | wm_es->en | all | auc_en | 3 | 0.509 ± 0.027 | 0.536, 0.483, 0.507 |
+| steam | flores_mono | wm_es->en | all | auc_es | 3 | 0.967 ± 0.010 | 0.968, 0.977, 0.957 |
+| steam | flores_mono | wm_es->en | all | auc_hi-deva | 3 | 0.489 ± 0.018 | 0.470, 0.492, 0.506 |
+| steam | flores_mono | wm_es->en | all | auc_hinglish | 3 | 0.538 ± 0.030 | 0.508, 0.540, 0.567 |
+| steam | flores_mono | wm_es->en | all | auc_max | 3 | 0.912 ± 0.032 | 0.911, 0.944, 0.881 |
+| steam | flores_mono | wm_es->en | all | auc_raw | 3 | 0.500 ± 0.035 | 0.536, 0.497, 0.466 |
+| steam | flores_mono | wm_es->en | all | auc_tr | 3 | 0.516 ± 0.045 | 0.537, 0.547, 0.464 |
+| steam | flores_mono | wm_es->en | all | tpr_raw | 3 | 0.015 ± 0.005 | 0.020, 0.010, 0.015 |
+| steam | flores_mono | wm_es->en | all | tpr_tau | 3 | 0.485 ± 0.158 | 0.490, 0.640, 0.325 |
+| steam | flores_mono | wm_es->en | changed | auc_en | 3 | 0.509 ± 0.027 | 0.536, 0.483, 0.507 |
+| steam | flores_mono | wm_es->en | changed | auc_es | 3 | 0.967 ± 0.010 | 0.968, 0.977, 0.957 |
+| steam | flores_mono | wm_es->en | changed | auc_hi-deva | 3 | 0.489 ± 0.018 | 0.470, 0.492, 0.506 |
+| steam | flores_mono | wm_es->en | changed | auc_hinglish | 3 | 0.538 ± 0.030 | 0.508, 0.540, 0.567 |
+| steam | flores_mono | wm_es->en | changed | auc_max | 3 | 0.912 ± 0.032 | 0.911, 0.944, 0.881 |
+| steam | flores_mono | wm_es->en | changed | auc_raw | 3 | 0.500 ± 0.035 | 0.536, 0.497, 0.466 |
+| steam | flores_mono | wm_es->en | changed | auc_tr | 3 | 0.516 ± 0.045 | 0.537, 0.547, 0.464 |
+| steam | flores_mono | wm_es->en | changed | tpr_raw | 3 | 0.015 ± 0.005 | 0.020, 0.010, 0.015 |
+| steam | flores_mono | wm_es->en | changed | tpr_tau | 3 | 0.485 ± 0.158 | 0.490, 0.640, 0.325 |
+| steam | flores_mono | wm_hi->en | all | auc_en | 3 | 0.527 ± 0.022 | 0.516, 0.512, 0.552 |
+| steam | flores_mono | wm_hi->en | all | auc_es | 3 | 0.495 ± 0.019 | 0.495, 0.513, 0.476 |
+| steam | flores_mono | wm_hi->en | all | auc_hi-deva | 3 | 0.720 ± 0.053 | 0.680, 0.780, 0.699 |
+| steam | flores_mono | wm_hi->en | all | auc_hinglish | 3 | 0.539 ± 0.067 | 0.538, 0.473, 0.606 |
+| steam | flores_mono | wm_hi->en | all | auc_max | 3 | 0.611 ± 0.027 | 0.609, 0.639, 0.585 |
+| steam | flores_mono | wm_hi->en | all | auc_raw | 3 | 0.509 ± 0.010 | 0.516, 0.498, 0.513 |
+| steam | flores_mono | wm_hi->en | all | auc_tr | 3 | 0.491 ± 0.030 | 0.514, 0.503, 0.457 |
+| steam | flores_mono | wm_hi->en | all | tpr_raw | 3 | 0.017 ± 0.008 | 0.025, 0.010, 0.015 |
+| steam | flores_mono | wm_hi->en | all | tpr_tau | 3 | 0.025 ± 0.026 | 0.015, 0.055, 0.005 |
+| steam | flores_mono | wm_hi->en | changed | auc_en | 3 | 0.527 ± 0.022 | 0.516, 0.512, 0.552 |
+| steam | flores_mono | wm_hi->en | changed | auc_es | 3 | 0.495 ± 0.019 | 0.495, 0.513, 0.476 |
+| steam | flores_mono | wm_hi->en | changed | auc_hi-deva | 3 | 0.720 ± 0.053 | 0.680, 0.780, 0.699 |
+| steam | flores_mono | wm_hi->en | changed | auc_hinglish | 3 | 0.539 ± 0.067 | 0.538, 0.473, 0.606 |
+| steam | flores_mono | wm_hi->en | changed | auc_max | 3 | 0.611 ± 0.027 | 0.609, 0.639, 0.585 |
+| steam | flores_mono | wm_hi->en | changed | auc_raw | 3 | 0.509 ± 0.010 | 0.516, 0.498, 0.513 |
+| steam | flores_mono | wm_hi->en | changed | auc_tr | 3 | 0.491 ± 0.030 | 0.514, 0.503, 0.457 |
+| steam | flores_mono | wm_hi->en | changed | tpr_raw | 3 | 0.017 ± 0.008 | 0.025, 0.010, 0.015 |
+| steam | flores_mono | wm_hi->en | changed | tpr_tau | 3 | 0.025 ± 0.026 | 0.015, 0.055, 0.005 |
+
+## flores_14b_nllb (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | flores_mono | wm_en | all | auc | 3 | 1.000 ± 0.000 | 1.000, 0.999, 1.000 |
+| detect | flores_mono | wm_en | all | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | all | tpr_1pct | 3 | 0.995 ± 0.005 | 0.995, 0.990, 1.000 |
+| detect | flores_mono | wm_en | all | tpr_1pct_lang | 3 | 0.997 ± 0.006 | 1.000, 0.990, 1.000 |
+| detect | flores_mono | wm_en | all | tpr_z4 | 3 | 0.892 ± 0.058 | 0.825, 0.920, 0.930 |
+| detect | flores_mono | wm_en | in target language | auc | 3 | 1.000 ± 0.000 | 1.000, 0.999, 1.000 |
+| detect | flores_mono | wm_en | in target language | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct | 3 | 0.995 ± 0.005 | 0.995, 0.990, 1.000 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct_lang | 3 | 0.997 ± 0.006 | 1.000, 0.990, 1.000 |
+| detect | flores_mono | wm_en | in target language | tpr_z4 | 3 | 0.892 ± 0.058 | 0.825, 0.920, 0.930 |
+| detect | flores_mono | wm_en | other language | auc | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en | other language | auc_lang | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct_lang | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_z4 | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_en->es | all | auc | 3 | 0.453 ± 0.051 | 0.502, 0.455, 0.401 |
+| detect | flores_mono | wm_en->es | all | auc_lang | 3 | 0.511 ± 0.080 | 0.506, 0.593, 0.433 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct | 3 | 0.012 ± 0.012 | 0.005, 0.005, 0.025 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct_lang | 3 | 0.018 ± 0.016 | 0.000, 0.030, 0.025 |
+| detect | flores_mono | wm_en->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | auc | 3 | 0.453 ± 0.051 | 0.502, 0.455, 0.401 |
+| detect | flores_mono | wm_en->es | changed | auc_lang | 3 | 0.511 ± 0.080 | 0.506, 0.593, 0.433 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct | 3 | 0.012 ± 0.012 | 0.005, 0.005, 0.025 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct_lang | 3 | 0.018 ± 0.016 | 0.000, 0.030, 0.025 |
+| detect | flores_mono | wm_en->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | auc | 3 | 0.603 ± 0.150 | 0.435, 0.723, 0.649 |
+| detect | flores_mono | wm_en->hi | all | auc_lang | 3 | 0.442 ± 0.082 | 0.361, 0.439, 0.525 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct | 3 | 0.022 ± 0.019 | 0.000, 0.030, 0.035 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct_lang | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| detect | flores_mono | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | auc | 3 | 0.603 ± 0.150 | 0.435, 0.723, 0.649 |
+| detect | flores_mono | wm_en->hi | changed | auc_lang | 3 | 0.442 ± 0.082 | 0.361, 0.439, 0.525 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct | 3 | 0.022 ± 0.019 | 0.000, 0.030, 0.035 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| detect | flores_mono | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | all | auc | 3 | 0.999 ± 0.001 | 1.000, 0.999, 0.998 |
+| detect | flores_mono | wm_es | all | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | flores_mono | wm_es | all | tpr_1pct | 3 | 0.978 ± 0.026 | 1.000, 0.950, 0.985 |
+| detect | flores_mono | wm_es | all | tpr_1pct_lang | 3 | 0.992 ± 0.008 | 0.990, 1.000, 0.985 |
+| detect | flores_mono | wm_es | all | tpr_z4 | 3 | 0.688 ± 0.045 | 0.670, 0.740, 0.655 |
+| detect | flores_mono | wm_es | in target language | auc | 3 | 0.999 ± 0.001 | 1.000, 0.999, 0.998 |
+| detect | flores_mono | wm_es | in target language | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 0.999 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct | 3 | 0.978 ± 0.026 | 1.000, 0.950, 0.985 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct_lang | 3 | 0.992 ± 0.008 | 0.990, 1.000, 0.985 |
+| detect | flores_mono | wm_es | in target language | tpr_z4 | 3 | 0.688 ± 0.045 | 0.670, 0.740, 0.655 |
+| detect | flores_mono | wm_es->en | all | auc | 3 | 0.467 ± 0.034 | 0.469, 0.432, 0.500 |
+| detect | flores_mono | wm_es->en | all | auc_lang | 3 | 0.508 ± 0.040 | 0.554, 0.485, 0.483 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct | 3 | 0.012 ± 0.008 | 0.010, 0.005, 0.020 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct_lang | 3 | 0.012 ± 0.003 | 0.010, 0.010, 0.015 |
+| detect | flores_mono | wm_es->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | changed | auc | 3 | 0.467 ± 0.034 | 0.469, 0.432, 0.500 |
+| detect | flores_mono | wm_es->en | changed | auc_lang | 3 | 0.508 ± 0.040 | 0.554, 0.485, 0.483 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct | 3 | 0.012 ± 0.008 | 0.010, 0.005, 0.020 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct_lang | 3 | 0.012 ± 0.003 | 0.010, 0.010, 0.015 |
+| detect | flores_mono | wm_es->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | all | auc | 3 | 0.970 ± 0.021 | 0.947, 0.988, 0.974 |
+| detect | flores_mono | wm_hi | all | auc_lang | 3 | 0.959 ± 0.025 | 0.931, 0.977, 0.971 |
+| detect | flores_mono | wm_hi | all | tpr_1pct | 3 | 0.717 ± 0.127 | 0.570, 0.780, 0.800 |
+| detect | flores_mono | wm_hi | all | tpr_1pct_lang | 3 | 0.600 ± 0.122 | 0.460, 0.660, 0.680 |
+| detect | flores_mono | wm_hi | all | tpr_z4 | 3 | 0.123 ± 0.131 | 0.020, 0.270, 0.080 |
+| detect | flores_mono | wm_hi | in target language | auc | 3 | 0.970 ± 0.021 | 0.947, 0.988, 0.974 |
+| detect | flores_mono | wm_hi | in target language | auc_lang | 3 | 0.959 ± 0.025 | 0.930, 0.977, 0.971 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct | 3 | 0.716 ± 0.129 | 0.568, 0.780, 0.800 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct_lang | 3 | 0.599 ± 0.123 | 0.457, 0.660, 0.680 |
+| detect | flores_mono | wm_hi | in target language | tpr_z4 | 3 | 0.123 ± 0.130 | 0.020, 0.270, 0.080 |
+| detect | flores_mono | wm_hi | other language | auc | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_hi | other language | auc_lang | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct_lang | 1 | 1.000 | 1.000 |
+| detect | flores_mono | wm_hi | other language | tpr_z4 | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi->en | all | auc | 3 | 0.482 ± 0.025 | 0.511, 0.467, 0.469 |
+| detect | flores_mono | wm_hi->en | all | auc_lang | 3 | 0.533 ± 0.026 | 0.549, 0.547, 0.502 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct | 3 | 0.017 ± 0.010 | 0.020, 0.005, 0.025 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct_lang | 3 | 0.022 ± 0.006 | 0.025, 0.015, 0.025 |
+| detect | flores_mono | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | auc | 3 | 0.482 ± 0.025 | 0.511, 0.467, 0.469 |
+| detect | flores_mono | wm_hi->en | changed | auc_lang | 3 | 0.533 ± 0.026 | 0.549, 0.547, 0.502 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct | 3 | 0.017 ± 0.010 | 0.020, 0.005, 0.025 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.022 ± 0.006 | 0.025, 0.015, 0.025 |
+| detect | flores_mono | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | flores_mono | wm_en->es | k1 | auc | 3 | 0.982 ± 0.006 | 0.977, 0.980, 0.989 |
+| select | flores_mono | wm_en->es | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->es | k1 | tpr_tau | 3 | 0.753 ± 0.046 | 0.700, 0.780, 0.780 |
+| select | flores_mono | wm_en->es | k3 | auc | 3 | 0.969 ± 0.005 | 0.964, 0.968, 0.974 |
+| select | flores_mono | wm_en->es | k3 | chosen | 3 | | en,es,tr; en,tr,es; en,tr,hi-deva |
+| select | flores_mono | wm_en->es | k3 | tpr_tau | 3 | 0.713 ± 0.059 | 0.670, 0.780, 0.690 |
+| select | flores_mono | wm_en->hi | k1 | auc | 3 | 0.922 ± 0.011 | 0.909, 0.929, 0.929 |
+| select | flores_mono | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->hi | k1 | tpr_tau | 3 | 0.487 ± 0.104 | 0.370, 0.570, 0.520 |
+| select | flores_mono | wm_en->hi | k3 | auc | 3 | 0.899 ± 0.020 | 0.879, 0.920, 0.898 |
+| select | flores_mono | wm_en->hi | k3 | chosen | 3 | | en,es,tr; en,tr,es; en,hi-deva,es |
+| select | flores_mono | wm_en->hi | k3 | tpr_tau | 3 | 0.480 ± 0.142 | 0.320, 0.590, 0.530 |
+| select | flores_mono | wm_es->en | k1 | auc | 3 | 0.969 ± 0.014 | 0.959, 0.984, 0.963 |
+| select | flores_mono | wm_es->en | k1 | chosen | 3 | | es; es; es |
+| select | flores_mono | wm_es->en | k1 | tpr_tau | 3 | 0.653 ± 0.135 | 0.520, 0.790, 0.650 |
+| select | flores_mono | wm_es->en | k3 | auc | 3 | 0.947 ± 0.024 | 0.939, 0.975, 0.929 |
+| select | flores_mono | wm_es->en | k3 | chosen | 3 | | es,en,tr; es,tr,hi-deva; es,tr,en |
+| select | flores_mono | wm_es->en | k3 | tpr_tau | 3 | 0.587 ± 0.169 | 0.470, 0.780, 0.510 |
+| select | flores_mono | wm_hi->en | k1 | auc | 3 | 0.795 ± 0.067 | 0.754, 0.872, 0.758 |
+| select | flores_mono | wm_hi->en | k1 | chosen | 3 | | hi-deva; hi-deva; hi-deva |
+| select | flores_mono | wm_hi->en | k1 | tpr_tau | 3 | 0.137 ± 0.045 | 0.090, 0.180, 0.140 |
+| select | flores_mono | wm_hi->en | k3 | auc | 3 | 0.722 ± 0.091 | 0.663, 0.826, 0.676 |
+| select | flores_mono | wm_hi->en | k3 | chosen | 3 | | hi-deva,en,tr; hi-deva,en,es; hi-deva,en,es |
+| select | flores_mono | wm_hi->en | k3 | tpr_tau | 3 | 0.093 ± 0.081 | 0.000, 0.150, 0.130 |
+| steam |  |  |  | tau | 3 | 2.638 ± 0.345 | 2.982, 2.292, 2.641 |
+| steam | flores_mono | wm_en->es | all | auc_en | 3 | 0.984 ± 0.003 | 0.987, 0.985, 0.981 |
+| steam | flores_mono | wm_en->es | all | auc_es | 3 | 0.515 ± 0.062 | 0.539, 0.562, 0.445 |
+| steam | flores_mono | wm_en->es | all | auc_hi-deva | 3 | 0.431 ± 0.041 | 0.410, 0.405, 0.479 |
+| steam | flores_mono | wm_en->es | all | auc_max | 3 | 0.966 ± 0.007 | 0.970, 0.970, 0.957 |
+| steam | flores_mono | wm_en->es | all | auc_raw | 3 | 0.511 ± 0.080 | 0.506, 0.593, 0.433 |
+| steam | flores_mono | wm_en->es | all | auc_tr | 3 | 0.529 ± 0.060 | 0.501, 0.598, 0.488 |
+| steam | flores_mono | wm_en->es | all | tpr_raw | 3 | 0.018 ± 0.016 | 0.000, 0.030, 0.025 |
+| steam | flores_mono | wm_en->es | all | tpr_tau | 3 | 0.698 ± 0.090 | 0.665, 0.800, 0.630 |
+| steam | flores_mono | wm_en->es | changed | auc_en | 3 | 0.984 ± 0.003 | 0.987, 0.985, 0.981 |
+| steam | flores_mono | wm_en->es | changed | auc_es | 3 | 0.515 ± 0.062 | 0.539, 0.562, 0.445 |
+| steam | flores_mono | wm_en->es | changed | auc_hi-deva | 3 | 0.431 ± 0.041 | 0.410, 0.405, 0.479 |
+| steam | flores_mono | wm_en->es | changed | auc_max | 3 | 0.966 ± 0.007 | 0.970, 0.970, 0.957 |
+| steam | flores_mono | wm_en->es | changed | auc_raw | 3 | 0.511 ± 0.080 | 0.506, 0.593, 0.433 |
+| steam | flores_mono | wm_en->es | changed | auc_tr | 3 | 0.529 ± 0.060 | 0.501, 0.598, 0.488 |
+| steam | flores_mono | wm_en->es | changed | tpr_raw | 3 | 0.018 ± 0.016 | 0.000, 0.030, 0.025 |
+| steam | flores_mono | wm_en->es | changed | tpr_tau | 3 | 0.698 ± 0.090 | 0.665, 0.800, 0.630 |
+| steam | flores_mono | wm_en->hi | all | auc_en | 3 | 0.950 ± 0.001 | 0.952, 0.951, 0.949 |
+| steam | flores_mono | wm_en->hi | all | auc_es | 3 | 0.513 ± 0.053 | 0.499, 0.572, 0.469 |
+| steam | flores_mono | wm_en->hi | all | auc_hi-deva | 3 | 0.432 ± 0.048 | 0.409, 0.399, 0.487 |
+| steam | flores_mono | wm_en->hi | all | auc_max | 3 | 0.893 ± 0.025 | 0.892, 0.920, 0.869 |
+| steam | flores_mono | wm_en->hi | all | auc_raw | 3 | 0.442 ± 0.082 | 0.361, 0.439, 0.525 |
+| steam | flores_mono | wm_en->hi | all | auc_tr | 3 | 0.514 ± 0.073 | 0.499, 0.592, 0.449 |
+| steam | flores_mono | wm_en->hi | all | tpr_raw | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| steam | flores_mono | wm_en->hi | all | tpr_tau | 3 | 0.438 ± 0.137 | 0.345, 0.595, 0.375 |
+| steam | flores_mono | wm_en->hi | changed | auc_en | 3 | 0.950 ± 0.001 | 0.952, 0.951, 0.949 |
+| steam | flores_mono | wm_en->hi | changed | auc_es | 3 | 0.513 ± 0.053 | 0.499, 0.572, 0.469 |
+| steam | flores_mono | wm_en->hi | changed | auc_hi-deva | 3 | 0.432 ± 0.048 | 0.409, 0.399, 0.487 |
+| steam | flores_mono | wm_en->hi | changed | auc_max | 3 | 0.893 ± 0.025 | 0.892, 0.920, 0.869 |
+| steam | flores_mono | wm_en->hi | changed | auc_raw | 3 | 0.442 ± 0.082 | 0.361, 0.439, 0.525 |
+| steam | flores_mono | wm_en->hi | changed | auc_tr | 3 | 0.514 ± 0.073 | 0.499, 0.592, 0.449 |
+| steam | flores_mono | wm_en->hi | changed | tpr_raw | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| steam | flores_mono | wm_en->hi | changed | tpr_tau | 3 | 0.438 ± 0.137 | 0.345, 0.595, 0.375 |
+| steam | flores_mono | wm_es->en | all | auc_en | 3 | 0.520 ± 0.023 | 0.542, 0.497, 0.520 |
+| steam | flores_mono | wm_es->en | all | auc_es | 3 | 0.976 ± 0.008 | 0.976, 0.984, 0.968 |
+| steam | flores_mono | wm_es->en | all | auc_hi-deva | 3 | 0.470 ± 0.020 | 0.481, 0.483, 0.447 |
+| steam | flores_mono | wm_es->en | all | auc_max | 3 | 0.943 ± 0.023 | 0.937, 0.969, 0.924 |
+| steam | flores_mono | wm_es->en | all | auc_raw | 3 | 0.508 ± 0.040 | 0.554, 0.485, 0.483 |
+| steam | flores_mono | wm_es->en | all | auc_tr | 3 | 0.517 ± 0.031 | 0.496, 0.552, 0.503 |
+| steam | flores_mono | wm_es->en | all | tpr_raw | 3 | 0.012 ± 0.003 | 0.010, 0.010, 0.015 |
+| steam | flores_mono | wm_es->en | all | tpr_tau | 3 | 0.603 ± 0.171 | 0.485, 0.800, 0.525 |
+| steam | flores_mono | wm_es->en | changed | auc_en | 3 | 0.520 ± 0.023 | 0.542, 0.497, 0.520 |
+| steam | flores_mono | wm_es->en | changed | auc_es | 3 | 0.976 ± 0.008 | 0.976, 0.984, 0.968 |
+| steam | flores_mono | wm_es->en | changed | auc_hi-deva | 3 | 0.470 ± 0.020 | 0.481, 0.483, 0.447 |
+| steam | flores_mono | wm_es->en | changed | auc_max | 3 | 0.943 ± 0.023 | 0.937, 0.969, 0.924 |
+| steam | flores_mono | wm_es->en | changed | auc_raw | 3 | 0.508 ± 0.040 | 0.554, 0.485, 0.483 |
+| steam | flores_mono | wm_es->en | changed | auc_tr | 3 | 0.517 ± 0.031 | 0.496, 0.552, 0.503 |
+| steam | flores_mono | wm_es->en | changed | tpr_raw | 3 | 0.012 ± 0.003 | 0.010, 0.010, 0.015 |
+| steam | flores_mono | wm_es->en | changed | tpr_tau | 3 | 0.603 ± 0.171 | 0.485, 0.800, 0.525 |
+| steam | flores_mono | wm_hi->en | all | auc_en | 3 | 0.550 ± 0.011 | 0.556, 0.556, 0.537 |
+| steam | flores_mono | wm_hi->en | all | auc_es | 3 | 0.482 ± 0.043 | 0.482, 0.526, 0.439 |
+| steam | flores_mono | wm_hi->en | all | auc_hi-deva | 3 | 0.833 ± 0.060 | 0.795, 0.902, 0.802 |
+| steam | flores_mono | wm_hi->en | all | auc_max | 3 | 0.707 ± 0.081 | 0.653, 0.800, 0.668 |
+| steam | flores_mono | wm_hi->en | all | auc_raw | 3 | 0.533 ± 0.026 | 0.549, 0.547, 0.502 |
+| steam | flores_mono | wm_hi->en | all | auc_tr | 3 | 0.476 ± 0.038 | 0.518, 0.466, 0.444 |
+| steam | flores_mono | wm_hi->en | all | tpr_raw | 3 | 0.022 ± 0.006 | 0.025, 0.015, 0.025 |
+| steam | flores_mono | wm_hi->en | all | tpr_tau | 3 | 0.082 ± 0.089 | 0.005, 0.180, 0.060 |
+| steam | flores_mono | wm_hi->en | changed | auc_en | 3 | 0.550 ± 0.011 | 0.556, 0.556, 0.537 |
+| steam | flores_mono | wm_hi->en | changed | auc_es | 3 | 0.482 ± 0.043 | 0.482, 0.526, 0.439 |
+| steam | flores_mono | wm_hi->en | changed | auc_hi-deva | 3 | 0.833 ± 0.060 | 0.795, 0.902, 0.802 |
+| steam | flores_mono | wm_hi->en | changed | auc_max | 3 | 0.707 ± 0.081 | 0.653, 0.800, 0.668 |
+| steam | flores_mono | wm_hi->en | changed | auc_raw | 3 | 0.533 ± 0.026 | 0.549, 0.547, 0.502 |
+| steam | flores_mono | wm_hi->en | changed | auc_tr | 3 | 0.476 ± 0.038 | 0.518, 0.466, 0.444 |
+| steam | flores_mono | wm_hi->en | changed | tpr_raw | 3 | 0.022 ± 0.006 | 0.025, 0.015, 0.025 |
+| steam | flores_mono | wm_hi->en | changed | tpr_tau | 3 | 0.082 ± 0.089 | 0.005, 0.180, 0.060 |
+
+## flores_14b_sirm (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | flores_mono | wm_en | all | auc | 3 | 0.945 ± 0.024 | 0.960, 0.957, 0.916 |
+| detect | flores_mono | wm_en | all | auc_lang | 3 | 0.935 ± 0.026 | 0.906, 0.940, 0.958 |
+| detect | flores_mono | wm_en | all | tpr_1pct | 3 | 0.380 ± 0.151 | 0.330, 0.550, 0.260 |
+| detect | flores_mono | wm_en | all | tpr_1pct_lang | 3 | 0.590 ± 0.113 | 0.485, 0.575, 0.710 |
+| detect | flores_mono | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | in target language | auc | 3 | 0.944 ± 0.025 | 0.960, 0.957, 0.916 |
+| detect | flores_mono | wm_en | in target language | auc_lang | 3 | 0.934 ± 0.027 | 0.906, 0.940, 0.958 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct | 3 | 0.381 ± 0.151 | 0.332, 0.550, 0.261 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct_lang | 3 | 0.590 ± 0.116 | 0.482, 0.575, 0.714 |
+| detect | flores_mono | wm_en | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | auc | 2 | 0.975 ± 0.016 | 0.987, 0.963 |
+| detect | flores_mono | wm_en | other language | auc_lang | 2 | 0.957 ± 0.061 | 1.000, 0.913 |
+| detect | flores_mono | wm_en | other language | tpr_1pct | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct_lang | 2 | 0.500 ± 0.707 | 1.000, 0.000 |
+| detect | flores_mono | wm_en | other language | tpr_z4 | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | all | auc | 3 | 0.543 ± 0.063 | 0.472, 0.592, 0.564 |
+| detect | flores_mono | wm_en->es | all | auc_lang | 3 | 0.541 ± 0.022 | 0.520, 0.564, 0.540 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct_lang | 3 | 0.037 ± 0.003 | 0.035, 0.040, 0.035 |
+| detect | flores_mono | wm_en->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | auc | 3 | 0.543 ± 0.063 | 0.472, 0.592, 0.564 |
+| detect | flores_mono | wm_en->es | changed | auc_lang | 3 | 0.541 ± 0.022 | 0.520, 0.564, 0.540 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct_lang | 3 | 0.037 ± 0.003 | 0.035, 0.040, 0.035 |
+| detect | flores_mono | wm_en->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | auc | 3 | 0.341 ± 0.117 | 0.239, 0.316, 0.469 |
+| detect | flores_mono | wm_en->hi | all | auc_lang | 3 | 0.459 ± 0.055 | 0.396, 0.481, 0.500 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct | 3 | 0.003 ± 0.006 | 0.000, 0.000, 0.010 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct_lang | 3 | 0.083 ± 0.030 | 0.080, 0.055, 0.115 |
+| detect | flores_mono | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | auc | 3 | 0.341 ± 0.117 | 0.239, 0.316, 0.469 |
+| detect | flores_mono | wm_en->hi | changed | auc_lang | 3 | 0.459 ± 0.055 | 0.396, 0.481, 0.500 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct | 3 | 0.003 ± 0.006 | 0.000, 0.000, 0.010 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.083 ± 0.030 | 0.080, 0.055, 0.115 |
+| detect | flores_mono | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | all | auc | 3 | 0.887 ± 0.015 | 0.871, 0.897, 0.895 |
+| detect | flores_mono | wm_es | all | auc_lang | 3 | 0.936 ± 0.013 | 0.950, 0.924, 0.933 |
+| detect | flores_mono | wm_es | all | tpr_1pct | 3 | 0.112 ± 0.094 | 0.010, 0.195, 0.130 |
+| detect | flores_mono | wm_es | all | tpr_1pct_lang | 3 | 0.537 ± 0.045 | 0.565, 0.485, 0.560 |
+| detect | flores_mono | wm_es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | in target language | auc | 3 | 0.887 ± 0.015 | 0.871, 0.897, 0.895 |
+| detect | flores_mono | wm_es | in target language | auc_lang | 3 | 0.936 ± 0.013 | 0.950, 0.924, 0.933 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct | 3 | 0.112 ± 0.094 | 0.010, 0.195, 0.130 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct_lang | 3 | 0.537 ± 0.045 | 0.565, 0.485, 0.560 |
+| detect | flores_mono | wm_es | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | all | auc | 3 | 0.662 ± 0.093 | 0.751, 0.671, 0.565 |
+| detect | flores_mono | wm_es->en | all | auc_lang | 3 | 0.535 ± 0.052 | 0.499, 0.511, 0.594 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct | 3 | 0.007 ± 0.008 | 0.005, 0.015, 0.000 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct_lang | 3 | 0.020 ± 0.022 | 0.005, 0.010, 0.045 |
+| detect | flores_mono | wm_es->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | changed | auc | 3 | 0.662 ± 0.093 | 0.751, 0.671, 0.565 |
+| detect | flores_mono | wm_es->en | changed | auc_lang | 3 | 0.535 ± 0.052 | 0.499, 0.511, 0.594 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct | 3 | 0.007 ± 0.008 | 0.005, 0.015, 0.000 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct_lang | 3 | 0.020 ± 0.022 | 0.005, 0.010, 0.045 |
+| detect | flores_mono | wm_es->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | all | auc | 3 | 0.661 ± 0.152 | 0.494, 0.699, 0.791 |
+| detect | flores_mono | wm_hi | all | auc_lang | 3 | 0.743 ± 0.044 | 0.699, 0.787, 0.742 |
+| detect | flores_mono | wm_hi | all | tpr_1pct | 3 | 0.052 ± 0.058 | 0.000, 0.040, 0.115 |
+| detect | flores_mono | wm_hi | all | tpr_1pct_lang | 3 | 0.035 ± 0.026 | 0.065, 0.025, 0.015 |
+| detect | flores_mono | wm_hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | in target language | auc | 3 | 0.661 ± 0.152 | 0.494, 0.699, 0.791 |
+| detect | flores_mono | wm_hi | in target language | auc_lang | 3 | 0.743 ± 0.044 | 0.699, 0.787, 0.742 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct | 3 | 0.052 ± 0.058 | 0.000, 0.040, 0.115 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct_lang | 3 | 0.035 ± 0.026 | 0.065, 0.025, 0.015 |
+| detect | flores_mono | wm_hi | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | all | auc | 3 | 0.622 ± 0.023 | 0.606, 0.649, 0.613 |
+| detect | flores_mono | wm_hi->en | all | auc_lang | 3 | 0.514 ± 0.106 | 0.398, 0.539, 0.606 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct | 3 | 0.062 ± 0.028 | 0.030, 0.085, 0.070 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct_lang | 3 | 0.013 ± 0.015 | 0.000, 0.010, 0.030 |
+| detect | flores_mono | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | auc | 3 | 0.622 ± 0.023 | 0.606, 0.649, 0.613 |
+| detect | flores_mono | wm_hi->en | changed | auc_lang | 3 | 0.514 ± 0.106 | 0.398, 0.539, 0.606 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct | 3 | 0.062 ± 0.028 | 0.030, 0.085, 0.070 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.013 ± 0.015 | 0.000, 0.010, 0.030 |
+| detect | flores_mono | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | flores_mono | wm_en->es | k1 | auc | 3 | 0.869 ± 0.040 | 0.891, 0.823, 0.894 |
+| select | flores_mono | wm_en->es | k1 | chosen | 3 | | hinglish; en; en |
+| select | flores_mono | wm_en->es | k1 | tpr_tau | 3 | 0.320 ± 0.130 | 0.450, 0.190, 0.320 |
+| select | flores_mono | wm_en->es | k3 | auc | 3 | 0.832 ± 0.064 | 0.875, 0.759, 0.863 |
+| select | flores_mono | wm_en->es | k3 | chosen | 3 | | hinglish,en,tr; en,hinglish,es; en,hinglish,tr |
+| select | flores_mono | wm_en->es | k3 | tpr_tau | 3 | 0.310 ± 0.177 | 0.470, 0.120, 0.340 |
+| select | flores_mono | wm_en->hi | k1 | auc | 3 | 0.785 ± 0.038 | 0.770, 0.757, 0.827 |
+| select | flores_mono | wm_en->hi | k1 | chosen | 3 | | hinglish; en; en |
+| select | flores_mono | wm_en->hi | k1 | tpr_tau | 3 | 0.167 ± 0.105 | 0.170, 0.060, 0.270 |
+| select | flores_mono | wm_en->hi | k3 | auc | 3 | 0.754 ± 0.068 | 0.786, 0.676, 0.801 |
+| select | flores_mono | wm_en->hi | k3 | chosen | 3 | | hinglish,en,tr; en,es,hinglish; en,hinglish,tr |
+| select | flores_mono | wm_en->hi | k3 | tpr_tau | 3 | 0.160 ± 0.104 | 0.210, 0.040, 0.230 |
+| select | flores_mono | wm_es->en | k1 | auc | 3 | 0.798 ± 0.050 | 0.808, 0.744, 0.843 |
+| select | flores_mono | wm_es->en | k1 | chosen | 3 | | es; es; es |
+| select | flores_mono | wm_es->en | k1 | tpr_tau | 3 | 0.143 ± 0.042 | 0.130, 0.110, 0.190 |
+| select | flores_mono | wm_es->en | k3 | auc | 3 | 0.753 ± 0.054 | 0.773, 0.692, 0.795 |
+| select | flores_mono | wm_es->en | k3 | chosen | 3 | | es,hinglish,tr; es,hinglish,en; es,en,hi-deva |
+| select | flores_mono | wm_es->en | k3 | tpr_tau | 3 | 0.107 ± 0.042 | 0.140, 0.060, 0.120 |
+| select | flores_mono | wm_hi->en | k1 | auc | 3 | 0.553 ± 0.054 | 0.495, 0.560, 0.603 |
+| select | flores_mono | wm_hi->en | k1 | chosen | 3 | | hi-deva; hi-deva; hi-deva |
+| select | flores_mono | wm_hi->en | k1 | tpr_tau | 3 | 0.010 ± 0.000 | 0.010, 0.010, 0.010 |
+| select | flores_mono | wm_hi->en | k3 | auc | 3 | 0.498 ± 0.077 | 0.409, 0.535, 0.550 |
+| select | flores_mono | wm_hi->en | k3 | chosen | 3 | | hi-deva,tr,es; hi-deva,tr,es; hi-deva,en,es |
+| select | flores_mono | wm_hi->en | k3 | tpr_tau | 3 | 0.007 ± 0.012 | 0.000, 0.020, 0.000 |
+| steam |  |  |  | tau | 3 | 2.724 ± 0.259 | 2.519, 3.015, 2.638 |
+| steam | flores_mono | wm_en->es | all | auc_en | 3 | 0.896 ± 0.028 | 0.864, 0.915, 0.909 |
+| steam | flores_mono | wm_en->es | all | auc_es | 3 | 0.524 ± 0.056 | 0.464, 0.534, 0.575 |
+| steam | flores_mono | wm_en->es | all | auc_hi-deva | 3 | 0.447 ± 0.052 | 0.389, 0.464, 0.489 |
+| steam | flores_mono | wm_en->es | all | auc_hinglish | 3 | 0.880 ± 0.025 | 0.908, 0.859, 0.873 |
+| steam | flores_mono | wm_en->es | all | auc_max | 3 | 0.833 ± 0.031 | 0.849, 0.798, 0.853 |
+| steam | flores_mono | wm_en->es | all | auc_raw | 3 | 0.541 ± 0.022 | 0.520, 0.564, 0.540 |
+| steam | flores_mono | wm_en->es | all | auc_tr | 3 | 0.523 ± 0.050 | 0.545, 0.466, 0.559 |
+| steam | flores_mono | wm_en->es | all | tpr_raw | 3 | 0.037 ± 0.003 | 0.035, 0.040, 0.035 |
+| steam | flores_mono | wm_en->es | all | tpr_tau | 3 | 0.258 ± 0.099 | 0.240, 0.170, 0.365 |
+| steam | flores_mono | wm_en->es | changed | auc_en | 3 | 0.896 ± 0.028 | 0.864, 0.915, 0.909 |
+| steam | flores_mono | wm_en->es | changed | auc_es | 3 | 0.524 ± 0.056 | 0.464, 0.534, 0.575 |
+| steam | flores_mono | wm_en->es | changed | auc_hi-deva | 3 | 0.447 ± 0.052 | 0.389, 0.464, 0.489 |
+| steam | flores_mono | wm_en->es | changed | auc_hinglish | 3 | 0.880 ± 0.025 | 0.908, 0.859, 0.873 |
+| steam | flores_mono | wm_en->es | changed | auc_max | 3 | 0.833 ± 0.031 | 0.849, 0.798, 0.853 |
+| steam | flores_mono | wm_en->es | changed | auc_raw | 3 | 0.541 ± 0.022 | 0.520, 0.564, 0.540 |
+| steam | flores_mono | wm_en->es | changed | auc_tr | 3 | 0.523 ± 0.050 | 0.545, 0.466, 0.559 |
+| steam | flores_mono | wm_en->es | changed | tpr_raw | 3 | 0.037 ± 0.003 | 0.035, 0.040, 0.035 |
+| steam | flores_mono | wm_en->es | changed | tpr_tau | 3 | 0.258 ± 0.099 | 0.240, 0.170, 0.365 |
+| steam | flores_mono | wm_en->hi | all | auc_en | 3 | 0.756 ± 0.047 | 0.706, 0.799, 0.764 |
+| steam | flores_mono | wm_en->hi | all | auc_es | 3 | 0.519 ± 0.065 | 0.446, 0.538, 0.572 |
+| steam | flores_mono | wm_en->hi | all | auc_hi-deva | 3 | 0.444 ± 0.058 | 0.390, 0.438, 0.504 |
+| steam | flores_mono | wm_en->hi | all | auc_hinglish | 3 | 0.645 ± 0.100 | 0.756, 0.560, 0.619 |
+| steam | flores_mono | wm_en->hi | all | auc_max | 3 | 0.716 ± 0.054 | 0.723, 0.659, 0.765 |
+| steam | flores_mono | wm_en->hi | all | auc_raw | 3 | 0.459 ± 0.055 | 0.396, 0.481, 0.500 |
+| steam | flores_mono | wm_en->hi | all | auc_tr | 3 | 0.523 ± 0.044 | 0.546, 0.472, 0.552 |
+| steam | flores_mono | wm_en->hi | all | tpr_raw | 3 | 0.083 ± 0.030 | 0.080, 0.055, 0.115 |
+| steam | flores_mono | wm_en->hi | all | tpr_tau | 3 | 0.118 ± 0.075 | 0.115, 0.045, 0.195 |
+| steam | flores_mono | wm_en->hi | changed | auc_en | 3 | 0.756 ± 0.047 | 0.706, 0.799, 0.764 |
+| steam | flores_mono | wm_en->hi | changed | auc_es | 3 | 0.519 ± 0.065 | 0.446, 0.538, 0.572 |
+| steam | flores_mono | wm_en->hi | changed | auc_hi-deva | 3 | 0.444 ± 0.058 | 0.390, 0.438, 0.504 |
+| steam | flores_mono | wm_en->hi | changed | auc_hinglish | 3 | 0.645 ± 0.100 | 0.756, 0.560, 0.619 |
+| steam | flores_mono | wm_en->hi | changed | auc_max | 3 | 0.716 ± 0.054 | 0.723, 0.659, 0.765 |
+| steam | flores_mono | wm_en->hi | changed | auc_raw | 3 | 0.459 ± 0.055 | 0.396, 0.481, 0.500 |
+| steam | flores_mono | wm_en->hi | changed | auc_tr | 3 | 0.523 ± 0.044 | 0.546, 0.472, 0.552 |
+| steam | flores_mono | wm_en->hi | changed | tpr_raw | 3 | 0.083 ± 0.030 | 0.080, 0.055, 0.115 |
+| steam | flores_mono | wm_en->hi | changed | tpr_tau | 3 | 0.118 ± 0.075 | 0.115, 0.045, 0.195 |
+| steam | flores_mono | wm_es->en | all | auc_en | 3 | 0.568 ± 0.030 | 0.538, 0.598, 0.569 |
+| steam | flores_mono | wm_es->en | all | auc_es | 3 | 0.838 ± 0.045 | 0.839, 0.791, 0.882 |
+| steam | flores_mono | wm_es->en | all | auc_hi-deva | 3 | 0.477 ± 0.060 | 0.417, 0.476, 0.536 |
+| steam | flores_mono | wm_es->en | all | auc_hinglish | 3 | 0.543 ± 0.031 | 0.560, 0.562, 0.507 |
+| steam | flores_mono | wm_es->en | all | auc_max | 3 | 0.734 ± 0.056 | 0.784, 0.673, 0.746 |
+| steam | flores_mono | wm_es->en | all | auc_raw | 3 | 0.535 ± 0.052 | 0.499, 0.511, 0.594 |
+| steam | flores_mono | wm_es->en | all | auc_tr | 3 | 0.515 ± 0.026 | 0.512, 0.492, 0.543 |
+| steam | flores_mono | wm_es->en | all | tpr_raw | 3 | 0.020 ± 0.022 | 0.005, 0.010, 0.045 |
+| steam | flores_mono | wm_es->en | all | tpr_tau | 3 | 0.107 ± 0.063 | 0.175, 0.050, 0.095 |
+| steam | flores_mono | wm_es->en | changed | auc_en | 3 | 0.568 ± 0.030 | 0.538, 0.598, 0.569 |
+| steam | flores_mono | wm_es->en | changed | auc_es | 3 | 0.838 ± 0.045 | 0.839, 0.791, 0.882 |
+| steam | flores_mono | wm_es->en | changed | auc_hi-deva | 3 | 0.477 ± 0.060 | 0.417, 0.476, 0.536 |
+| steam | flores_mono | wm_es->en | changed | auc_hinglish | 3 | 0.543 ± 0.031 | 0.560, 0.562, 0.507 |
+| steam | flores_mono | wm_es->en | changed | auc_max | 3 | 0.734 ± 0.056 | 0.784, 0.673, 0.746 |
+| steam | flores_mono | wm_es->en | changed | auc_raw | 3 | 0.535 ± 0.052 | 0.499, 0.511, 0.594 |
+| steam | flores_mono | wm_es->en | changed | auc_tr | 3 | 0.515 ± 0.026 | 0.512, 0.492, 0.543 |
+| steam | flores_mono | wm_es->en | changed | tpr_raw | 3 | 0.020 ± 0.022 | 0.005, 0.010, 0.045 |
+| steam | flores_mono | wm_es->en | changed | tpr_tau | 3 | 0.107 ± 0.063 | 0.175, 0.050, 0.095 |
+| steam | flores_mono | wm_hi->en | all | auc_en | 3 | 0.533 ± 0.097 | 0.425, 0.613, 0.561 |
+| steam | flores_mono | wm_hi->en | all | auc_es | 3 | 0.521 ± 0.114 | 0.401, 0.533, 0.627 |
+| steam | flores_mono | wm_hi->en | all | auc_hi-deva | 3 | 0.571 ± 0.019 | 0.558, 0.593, 0.563 |
+| steam | flores_mono | wm_hi->en | all | auc_hinglish | 3 | 0.509 ± 0.067 | 0.466, 0.586, 0.475 |
+| steam | flores_mono | wm_hi->en | all | auc_max | 3 | 0.469 ± 0.071 | 0.389, 0.519, 0.501 |
+| steam | flores_mono | wm_hi->en | all | auc_raw | 3 | 0.514 ± 0.106 | 0.398, 0.539, 0.606 |
+| steam | flores_mono | wm_hi->en | all | auc_tr | 3 | 0.524 ± 0.043 | 0.493, 0.572, 0.506 |
+| steam | flores_mono | wm_hi->en | all | tpr_raw | 3 | 0.013 ± 0.015 | 0.000, 0.010, 0.030 |
+| steam | flores_mono | wm_hi->en | all | tpr_tau | 3 | 0.008 ± 0.008 | 0.000, 0.015, 0.010 |
+| steam | flores_mono | wm_hi->en | changed | auc_en | 3 | 0.533 ± 0.097 | 0.425, 0.613, 0.561 |
+| steam | flores_mono | wm_hi->en | changed | auc_es | 3 | 0.521 ± 0.114 | 0.401, 0.533, 0.627 |
+| steam | flores_mono | wm_hi->en | changed | auc_hi-deva | 3 | 0.571 ± 0.019 | 0.558, 0.593, 0.563 |
+| steam | flores_mono | wm_hi->en | changed | auc_hinglish | 3 | 0.509 ± 0.067 | 0.466, 0.586, 0.475 |
+| steam | flores_mono | wm_hi->en | changed | auc_max | 3 | 0.469 ± 0.071 | 0.389, 0.519, 0.501 |
+| steam | flores_mono | wm_hi->en | changed | auc_raw | 3 | 0.514 ± 0.106 | 0.398, 0.539, 0.606 |
+| steam | flores_mono | wm_hi->en | changed | auc_tr | 3 | 0.524 ± 0.043 | 0.493, 0.572, 0.506 |
+| steam | flores_mono | wm_hi->en | changed | tpr_raw | 3 | 0.013 ± 0.015 | 0.000, 0.010, 0.030 |
+| steam | flores_mono | wm_hi->en | changed | tpr_tau | 3 | 0.008 ± 0.008 | 0.000, 0.015, 0.010 |
+
+## flores_14b_sirm_nllb (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | flores_mono | wm_en | all | auc | 3 | 0.945 ± 0.024 | 0.960, 0.957, 0.916 |
+| detect | flores_mono | wm_en | all | auc_lang | 3 | 0.935 ± 0.026 | 0.906, 0.940, 0.958 |
+| detect | flores_mono | wm_en | all | tpr_1pct | 3 | 0.380 ± 0.151 | 0.330, 0.550, 0.260 |
+| detect | flores_mono | wm_en | all | tpr_1pct_lang | 3 | 0.590 ± 0.113 | 0.485, 0.575, 0.710 |
+| detect | flores_mono | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | in target language | auc | 3 | 0.944 ± 0.025 | 0.960, 0.957, 0.916 |
+| detect | flores_mono | wm_en | in target language | auc_lang | 3 | 0.934 ± 0.027 | 0.906, 0.940, 0.958 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct | 3 | 0.381 ± 0.151 | 0.332, 0.550, 0.261 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct_lang | 3 | 0.590 ± 0.116 | 0.482, 0.575, 0.714 |
+| detect | flores_mono | wm_en | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | auc | 2 | 0.975 ± 0.016 | 0.987, 0.963 |
+| detect | flores_mono | wm_en | other language | auc_lang | 2 | 0.957 ± 0.061 | 1.000, 0.913 |
+| detect | flores_mono | wm_en | other language | tpr_1pct | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct_lang | 2 | 0.500 ± 0.707 | 1.000, 0.000 |
+| detect | flores_mono | wm_en | other language | tpr_z4 | 2 | 0.000 ± 0.000 | 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | all | auc | 3 | 0.544 ± 0.068 | 0.470, 0.603, 0.560 |
+| detect | flores_mono | wm_en->es | all | auc_lang | 3 | 0.543 ± 0.033 | 0.516, 0.580, 0.533 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct | 3 | 0.002 ± 0.003 | 0.000, 0.005, 0.000 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct_lang | 3 | 0.035 ± 0.017 | 0.025, 0.055, 0.025 |
+| detect | flores_mono | wm_en->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | auc | 3 | 0.544 ± 0.068 | 0.470, 0.603, 0.560 |
+| detect | flores_mono | wm_en->es | changed | auc_lang | 3 | 0.543 ± 0.033 | 0.516, 0.580, 0.533 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct | 3 | 0.002 ± 0.003 | 0.000, 0.005, 0.000 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct_lang | 3 | 0.035 ± 0.017 | 0.025, 0.055, 0.025 |
+| detect | flores_mono | wm_en->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | auc | 3 | 0.342 ± 0.123 | 0.264, 0.278, 0.483 |
+| detect | flores_mono | wm_en->hi | all | auc_lang | 3 | 0.467 ± 0.045 | 0.457, 0.428, 0.516 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct_lang | 3 | 0.062 ± 0.049 | 0.090, 0.005, 0.090 |
+| detect | flores_mono | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | auc | 3 | 0.342 ± 0.123 | 0.264, 0.278, 0.483 |
+| detect | flores_mono | wm_en->hi | changed | auc_lang | 3 | 0.467 ± 0.045 | 0.457, 0.428, 0.516 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.062 ± 0.049 | 0.090, 0.005, 0.090 |
+| detect | flores_mono | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | all | auc | 3 | 0.887 ± 0.015 | 0.871, 0.897, 0.895 |
+| detect | flores_mono | wm_es | all | auc_lang | 3 | 0.936 ± 0.013 | 0.950, 0.924, 0.933 |
+| detect | flores_mono | wm_es | all | tpr_1pct | 3 | 0.112 ± 0.094 | 0.010, 0.195, 0.130 |
+| detect | flores_mono | wm_es | all | tpr_1pct_lang | 3 | 0.537 ± 0.045 | 0.565, 0.485, 0.560 |
+| detect | flores_mono | wm_es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | in target language | auc | 3 | 0.887 ± 0.015 | 0.871, 0.897, 0.895 |
+| detect | flores_mono | wm_es | in target language | auc_lang | 3 | 0.936 ± 0.013 | 0.950, 0.924, 0.933 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct | 3 | 0.112 ± 0.094 | 0.010, 0.195, 0.130 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct_lang | 3 | 0.537 ± 0.045 | 0.565, 0.485, 0.560 |
+| detect | flores_mono | wm_es | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | all | auc | 3 | 0.670 ± 0.082 | 0.757, 0.658, 0.595 |
+| detect | flores_mono | wm_es->en | all | auc_lang | 3 | 0.546 ± 0.071 | 0.508, 0.502, 0.627 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct | 3 | 0.013 ± 0.003 | 0.010, 0.015, 0.015 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct_lang | 3 | 0.033 ± 0.049 | 0.005, 0.005, 0.090 |
+| detect | flores_mono | wm_es->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | changed | auc | 3 | 0.670 ± 0.082 | 0.757, 0.658, 0.595 |
+| detect | flores_mono | wm_es->en | changed | auc_lang | 3 | 0.546 ± 0.071 | 0.508, 0.502, 0.627 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct | 3 | 0.013 ± 0.003 | 0.010, 0.015, 0.015 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct_lang | 3 | 0.033 ± 0.049 | 0.005, 0.005, 0.090 |
+| detect | flores_mono | wm_es->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | all | auc | 3 | 0.661 ± 0.152 | 0.494, 0.699, 0.791 |
+| detect | flores_mono | wm_hi | all | auc_lang | 3 | 0.743 ± 0.044 | 0.699, 0.787, 0.742 |
+| detect | flores_mono | wm_hi | all | tpr_1pct | 3 | 0.052 ± 0.058 | 0.000, 0.040, 0.115 |
+| detect | flores_mono | wm_hi | all | tpr_1pct_lang | 3 | 0.035 ± 0.026 | 0.065, 0.025, 0.015 |
+| detect | flores_mono | wm_hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | in target language | auc | 3 | 0.661 ± 0.152 | 0.494, 0.699, 0.791 |
+| detect | flores_mono | wm_hi | in target language | auc_lang | 3 | 0.743 ± 0.044 | 0.699, 0.787, 0.742 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct | 3 | 0.052 ± 0.058 | 0.000, 0.040, 0.115 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct_lang | 3 | 0.035 ± 0.026 | 0.065, 0.025, 0.015 |
+| detect | flores_mono | wm_hi | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | all | auc | 3 | 0.617 ± 0.006 | 0.624, 0.618, 0.611 |
+| detect | flores_mono | wm_hi->en | all | auc_lang | 3 | 0.515 ± 0.090 | 0.424, 0.516, 0.604 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct | 3 | 0.082 ± 0.038 | 0.045, 0.120, 0.080 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct_lang | 3 | 0.007 ± 0.006 | 0.000, 0.010, 0.010 |
+| detect | flores_mono | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | auc | 3 | 0.617 ± 0.006 | 0.624, 0.618, 0.611 |
+| detect | flores_mono | wm_hi->en | changed | auc_lang | 3 | 0.515 ± 0.090 | 0.424, 0.516, 0.604 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct | 3 | 0.082 ± 0.038 | 0.045, 0.120, 0.080 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.007 ± 0.006 | 0.000, 0.010, 0.010 |
+| detect | flores_mono | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | flores_mono | wm_en->es | k1 | auc | 3 | 0.857 ± 0.036 | 0.845, 0.828, 0.897 |
+| select | flores_mono | wm_en->es | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->es | k1 | tpr_tau | 3 | 0.317 ± 0.107 | 0.340, 0.200, 0.410 |
+| select | flores_mono | wm_en->es | k3 | auc | 3 | 0.799 ± 0.064 | 0.768, 0.758, 0.873 |
+| select | flores_mono | wm_en->es | k3 | chosen | 3 | | en,es,tr; en,es,tr; en,hi-deva,es |
+| select | flores_mono | wm_en->es | k3 | tpr_tau | 3 | 0.143 ± 0.181 | 0.010, 0.070, 0.350 |
+| select | flores_mono | wm_en->hi | k1 | auc | 3 | 0.841 ± 0.026 | 0.836, 0.818, 0.869 |
+| select | flores_mono | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->hi | k1 | tpr_tau | 3 | 0.210 ± 0.078 | 0.250, 0.120, 0.260 |
+| select | flores_mono | wm_en->hi | k3 | auc | 3 | 0.790 ± 0.031 | 0.776, 0.768, 0.825 |
+| select | flores_mono | wm_en->hi | k3 | chosen | 3 | | en,es,tr; en,es,tr; en,es,hi-deva |
+| select | flores_mono | wm_en->hi | k3 | tpr_tau | 3 | 0.107 ± 0.125 | 0.020, 0.050, 0.250 |
+| select | flores_mono | wm_es->en | k1 | auc | 3 | 0.818 ± 0.037 | 0.804, 0.790, 0.860 |
+| select | flores_mono | wm_es->en | k1 | chosen | 3 | | es; es; es |
+| select | flores_mono | wm_es->en | k1 | tpr_tau | 3 | 0.127 ± 0.067 | 0.050, 0.160, 0.170 |
+| select | flores_mono | wm_es->en | k3 | auc | 3 | 0.778 ± 0.018 | 0.769, 0.766, 0.799 |
+| select | flores_mono | wm_es->en | k3 | chosen | 3 | | es,en,tr; es,tr,en; es,en,hi-deva |
+| select | flores_mono | wm_es->en | k3 | tpr_tau | 3 | 0.073 ± 0.032 | 0.050, 0.060, 0.110 |
+| select | flores_mono | wm_hi->en | k1 | auc | 3 | 0.585 ± 0.072 | 0.503, 0.612, 0.640 |
+| select | flores_mono | wm_hi->en | k1 | chosen | 3 | | hi-deva; hi-deva; hi-deva |
+| select | flores_mono | wm_hi->en | k1 | tpr_tau | 3 | 0.003 ± 0.006 | 0.000, 0.010, 0.000 |
+| select | flores_mono | wm_hi->en | k3 | auc | 3 | 0.556 ± 0.098 | 0.444, 0.596, 0.627 |
+| select | flores_mono | wm_hi->en | k3 | chosen | 3 | | hi-deva,tr,es; hi-deva,es,tr; hi-deva,es,tr |
+| select | flores_mono | wm_hi->en | k3 | tpr_tau | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam |  |  |  | tau | 3 | 3.744 ± 0.429 | 4.212, 3.652, 3.368 |
+| steam | flores_mono | wm_en->es | all | auc_en | 3 | 0.899 ± 0.015 | 0.883, 0.912, 0.904 |
+| steam | flores_mono | wm_en->es | all | auc_es | 3 | 0.514 ± 0.046 | 0.461, 0.542, 0.539 |
+| steam | flores_mono | wm_en->es | all | auc_hi-deva | 3 | 0.445 ± 0.051 | 0.409, 0.424, 0.503 |
+| steam | flores_mono | wm_en->es | all | auc_max | 3 | 0.810 ± 0.050 | 0.768, 0.797, 0.866 |
+| steam | flores_mono | wm_en->es | all | auc_raw | 3 | 0.543 ± 0.033 | 0.516, 0.580, 0.533 |
+| steam | flores_mono | wm_en->es | all | auc_tr | 3 | 0.490 ± 0.037 | 0.453, 0.491, 0.527 |
+| steam | flores_mono | wm_en->es | all | tpr_raw | 3 | 0.035 ± 0.017 | 0.025, 0.055, 0.025 |
+| steam | flores_mono | wm_en->es | all | tpr_tau | 3 | 0.087 ± 0.098 | 0.005, 0.060, 0.195 |
+| steam | flores_mono | wm_en->es | changed | auc_en | 3 | 0.899 ± 0.015 | 0.883, 0.912, 0.904 |
+| steam | flores_mono | wm_en->es | changed | auc_es | 3 | 0.514 ± 0.046 | 0.461, 0.542, 0.539 |
+| steam | flores_mono | wm_en->es | changed | auc_hi-deva | 3 | 0.445 ± 0.051 | 0.409, 0.424, 0.503 |
+| steam | flores_mono | wm_en->es | changed | auc_max | 3 | 0.810 ± 0.050 | 0.768, 0.797, 0.866 |
+| steam | flores_mono | wm_en->es | changed | auc_raw | 3 | 0.543 ± 0.033 | 0.516, 0.580, 0.533 |
+| steam | flores_mono | wm_en->es | changed | auc_tr | 3 | 0.490 ± 0.037 | 0.453, 0.491, 0.527 |
+| steam | flores_mono | wm_en->es | changed | tpr_raw | 3 | 0.035 ± 0.017 | 0.025, 0.055, 0.025 |
+| steam | flores_mono | wm_en->es | changed | tpr_tau | 3 | 0.087 ± 0.098 | 0.005, 0.060, 0.195 |
+| steam | flores_mono | wm_en->hi | all | auc_en | 3 | 0.852 ± 0.030 | 0.820, 0.880, 0.854 |
+| steam | flores_mono | wm_en->hi | all | auc_es | 3 | 0.526 ± 0.040 | 0.488, 0.521, 0.568 |
+| steam | flores_mono | wm_en->hi | all | auc_hi-deva | 3 | 0.430 ± 0.054 | 0.395, 0.403, 0.493 |
+| steam | flores_mono | wm_en->hi | all | auc_max | 3 | 0.786 ± 0.041 | 0.755, 0.769, 0.833 |
+| steam | flores_mono | wm_en->hi | all | auc_raw | 3 | 0.467 ± 0.045 | 0.457, 0.428, 0.516 |
+| steam | flores_mono | wm_en->hi | all | auc_tr | 3 | 0.496 ± 0.061 | 0.471, 0.452, 0.566 |
+| steam | flores_mono | wm_en->hi | all | tpr_raw | 3 | 0.062 ± 0.049 | 0.090, 0.005, 0.090 |
+| steam | flores_mono | wm_en->hi | all | tpr_tau | 3 | 0.063 ± 0.059 | 0.020, 0.040, 0.130 |
+| steam | flores_mono | wm_en->hi | changed | auc_en | 3 | 0.852 ± 0.030 | 0.820, 0.880, 0.854 |
+| steam | flores_mono | wm_en->hi | changed | auc_es | 3 | 0.526 ± 0.040 | 0.488, 0.521, 0.568 |
+| steam | flores_mono | wm_en->hi | changed | auc_hi-deva | 3 | 0.430 ± 0.054 | 0.395, 0.403, 0.493 |
+| steam | flores_mono | wm_en->hi | changed | auc_max | 3 | 0.786 ± 0.041 | 0.755, 0.769, 0.833 |
+| steam | flores_mono | wm_en->hi | changed | auc_raw | 3 | 0.467 ± 0.045 | 0.457, 0.428, 0.516 |
+| steam | flores_mono | wm_en->hi | changed | auc_tr | 3 | 0.496 ± 0.061 | 0.471, 0.452, 0.566 |
+| steam | flores_mono | wm_en->hi | changed | tpr_raw | 3 | 0.062 ± 0.049 | 0.090, 0.005, 0.090 |
+| steam | flores_mono | wm_en->hi | changed | tpr_tau | 3 | 0.063 ± 0.059 | 0.020, 0.040, 0.130 |
+| steam | flores_mono | wm_es->en | all | auc_en | 3 | 0.573 ± 0.025 | 0.544, 0.587, 0.586 |
+| steam | flores_mono | wm_es->en | all | auc_es | 3 | 0.846 ± 0.034 | 0.842, 0.814, 0.882 |
+| steam | flores_mono | wm_es->en | all | auc_hi-deva | 3 | 0.477 ± 0.053 | 0.440, 0.454, 0.537 |
+| steam | flores_mono | wm_es->en | all | auc_max | 3 | 0.768 ± 0.011 | 0.775, 0.756, 0.774 |
+| steam | flores_mono | wm_es->en | all | auc_raw | 3 | 0.546 ± 0.071 | 0.508, 0.502, 0.627 |
+| steam | flores_mono | wm_es->en | all | auc_tr | 3 | 0.525 ± 0.040 | 0.485, 0.524, 0.565 |
+| steam | flores_mono | wm_es->en | all | tpr_raw | 3 | 0.033 ± 0.049 | 0.005, 0.005, 0.090 |
+| steam | flores_mono | wm_es->en | all | tpr_tau | 3 | 0.030 ± 0.028 | 0.000, 0.035, 0.055 |
+| steam | flores_mono | wm_es->en | changed | auc_en | 3 | 0.573 ± 0.025 | 0.544, 0.587, 0.586 |
+| steam | flores_mono | wm_es->en | changed | auc_es | 3 | 0.846 ± 0.034 | 0.842, 0.814, 0.882 |
+| steam | flores_mono | wm_es->en | changed | auc_hi-deva | 3 | 0.477 ± 0.053 | 0.440, 0.454, 0.537 |
+| steam | flores_mono | wm_es->en | changed | auc_max | 3 | 0.768 ± 0.011 | 0.775, 0.756, 0.774 |
+| steam | flores_mono | wm_es->en | changed | auc_raw | 3 | 0.546 ± 0.071 | 0.508, 0.502, 0.627 |
+| steam | flores_mono | wm_es->en | changed | auc_tr | 3 | 0.525 ± 0.040 | 0.485, 0.524, 0.565 |
+| steam | flores_mono | wm_es->en | changed | tpr_raw | 3 | 0.033 ± 0.049 | 0.005, 0.005, 0.090 |
+| steam | flores_mono | wm_es->en | changed | tpr_tau | 3 | 0.030 ± 0.028 | 0.000, 0.035, 0.055 |
+| steam | flores_mono | wm_hi->en | all | auc_en | 3 | 0.536 ± 0.080 | 0.448, 0.605, 0.556 |
+| steam | flores_mono | wm_hi->en | all | auc_es | 3 | 0.521 ± 0.103 | 0.408, 0.542, 0.612 |
+| steam | flores_mono | wm_hi->en | all | auc_hi-deva | 3 | 0.625 ± 0.034 | 0.588, 0.655, 0.633 |
+| steam | flores_mono | wm_hi->en | all | auc_max | 3 | 0.496 ± 0.093 | 0.389, 0.559, 0.539 |
+| steam | flores_mono | wm_hi->en | all | auc_raw | 3 | 0.515 ± 0.090 | 0.424, 0.516, 0.604 |
+| steam | flores_mono | wm_hi->en | all | auc_tr | 3 | 0.567 ± 0.022 | 0.542, 0.572, 0.586 |
+| steam | flores_mono | wm_hi->en | all | tpr_raw | 3 | 0.007 ± 0.006 | 0.000, 0.010, 0.010 |
+| steam | flores_mono | wm_hi->en | all | tpr_tau | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| steam | flores_mono | wm_hi->en | changed | auc_en | 3 | 0.536 ± 0.080 | 0.448, 0.605, 0.556 |
+| steam | flores_mono | wm_hi->en | changed | auc_es | 3 | 0.521 ± 0.103 | 0.408, 0.542, 0.612 |
+| steam | flores_mono | wm_hi->en | changed | auc_hi-deva | 3 | 0.625 ± 0.034 | 0.588, 0.655, 0.633 |
+| steam | flores_mono | wm_hi->en | changed | auc_max | 3 | 0.496 ± 0.093 | 0.389, 0.559, 0.539 |
+| steam | flores_mono | wm_hi->en | changed | auc_raw | 3 | 0.515 ± 0.090 | 0.424, 0.516, 0.604 |
+| steam | flores_mono | wm_hi->en | changed | auc_tr | 3 | 0.567 ± 0.022 | 0.542, 0.572, 0.586 |
+| steam | flores_mono | wm_hi->en | changed | tpr_raw | 3 | 0.007 ± 0.006 | 0.000, 0.010, 0.010 |
+| steam | flores_mono | wm_hi->en | changed | tpr_tau | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+
+## flores_14b_unigram (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | flores_mono | wm_en | all | auc | 3 | 0.982 ± 0.027 | 0.996, 0.999, 0.951 |
+| detect | flores_mono | wm_en | all | auc_lang | 3 | 0.998 ± 0.001 | 0.998, 0.999, 0.998 |
+| detect | flores_mono | wm_en | all | tpr_1pct | 3 | 0.840 ± 0.180 | 0.915, 0.970, 0.635 |
+| detect | flores_mono | wm_en | all | tpr_1pct_lang | 3 | 0.962 ± 0.018 | 0.945, 0.980, 0.960 |
+| detect | flores_mono | wm_en | all | tpr_z4 | 3 | 0.477 ± 0.101 | 0.460, 0.585, 0.385 |
+| detect | flores_mono | wm_en | in target language | auc | 3 | 0.982 ± 0.027 | 0.996, 0.999, 0.951 |
+| detect | flores_mono | wm_en | in target language | auc_lang | 3 | 0.998 ± 0.001 | 0.998, 0.999, 0.998 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct | 3 | 0.839 ± 0.181 | 0.915, 0.970, 0.633 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct_lang | 3 | 0.961 ± 0.018 | 0.945, 0.980, 0.960 |
+| detect | flores_mono | wm_en | in target language | tpr_z4 | 3 | 0.477 ± 0.099 | 0.462, 0.583, 0.387 |
+| detect | flores_mono | wm_en | other language | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | other language | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_z4 | 3 | 0.333 ± 0.577 | 0.000, 1.000, 0.000 |
+| detect | flores_mono | wm_en->es | all | auc | 3 | 0.465 ± 0.117 | 0.553, 0.511, 0.332 |
+| detect | flores_mono | wm_en->es | all | auc_lang | 3 | 0.393 ± 0.127 | 0.336, 0.305, 0.539 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct | 3 | 0.010 ± 0.010 | 0.010, 0.020, 0.000 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct_lang | 3 | 0.008 ± 0.010 | 0.000, 0.005, 0.020 |
+| detect | flores_mono | wm_en->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | auc | 3 | 0.465 ± 0.117 | 0.553, 0.511, 0.332 |
+| detect | flores_mono | wm_en->es | changed | auc_lang | 3 | 0.393 ± 0.127 | 0.336, 0.305, 0.539 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct | 3 | 0.010 ± 0.010 | 0.010, 0.020, 0.000 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct_lang | 3 | 0.008 ± 0.010 | 0.000, 0.005, 0.020 |
+| detect | flores_mono | wm_en->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | auc | 3 | 0.605 ± 0.275 | 0.339, 0.590, 0.887 |
+| detect | flores_mono | wm_en->hi | all | auc_lang | 3 | 0.478 ± 0.093 | 0.387, 0.574, 0.471 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct | 3 | 0.022 ± 0.038 | 0.000, 0.000, 0.065 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct_lang | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | auc | 3 | 0.605 ± 0.275 | 0.339, 0.590, 0.887 |
+| detect | flores_mono | wm_en->hi | changed | auc_lang | 3 | 0.478 ± 0.093 | 0.387, 0.574, 0.471 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct | 3 | 0.022 ± 0.038 | 0.000, 0.000, 0.065 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | all | auc | 3 | 0.948 ± 0.072 | 0.988, 0.992, 0.865 |
+| detect | flores_mono | wm_es | all | auc_lang | 3 | 0.980 ± 0.007 | 0.974, 0.979, 0.988 |
+| detect | flores_mono | wm_es | all | tpr_1pct | 3 | 0.647 ± 0.307 | 0.720, 0.910, 0.310 |
+| detect | flores_mono | wm_es | all | tpr_1pct_lang | 3 | 0.642 ± 0.146 | 0.525, 0.595, 0.805 |
+| detect | flores_mono | wm_es | all | tpr_z4 | 3 | 0.138 ± 0.062 | 0.190, 0.155, 0.070 |
+| detect | flores_mono | wm_es | in target language | auc | 3 | 0.948 ± 0.072 | 0.988, 0.992, 0.865 |
+| detect | flores_mono | wm_es | in target language | auc_lang | 3 | 0.980 ± 0.007 | 0.974, 0.979, 0.988 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct | 3 | 0.647 ± 0.307 | 0.720, 0.910, 0.310 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct_lang | 3 | 0.642 ± 0.146 | 0.525, 0.595, 0.805 |
+| detect | flores_mono | wm_es | in target language | tpr_z4 | 3 | 0.138 ± 0.062 | 0.190, 0.155, 0.070 |
+| detect | flores_mono | wm_es->en | all | auc | 3 | 0.428 ± 0.103 | 0.515, 0.456, 0.314 |
+| detect | flores_mono | wm_es->en | all | auc_lang | 3 | 0.562 ± 0.041 | 0.585, 0.587, 0.516 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct | 3 | 0.007 ± 0.008 | 0.005, 0.015, 0.000 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct_lang | 3 | 0.012 ± 0.008 | 0.010, 0.020, 0.005 |
+| detect | flores_mono | wm_es->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | changed | auc | 3 | 0.428 ± 0.103 | 0.515, 0.456, 0.314 |
+| detect | flores_mono | wm_es->en | changed | auc_lang | 3 | 0.562 ± 0.041 | 0.585, 0.587, 0.516 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct | 3 | 0.007 ± 0.008 | 0.005, 0.015, 0.000 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct_lang | 3 | 0.012 ± 0.008 | 0.010, 0.020, 0.005 |
+| detect | flores_mono | wm_es->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | all | auc | 3 | 0.862 ± 0.109 | 0.739, 0.896, 0.949 |
+| detect | flores_mono | wm_hi | all | auc_lang | 3 | 0.849 ± 0.053 | 0.803, 0.907, 0.838 |
+| detect | flores_mono | wm_hi | all | tpr_1pct | 3 | 0.205 ± 0.252 | 0.010, 0.115, 0.490 |
+| detect | flores_mono | wm_hi | all | tpr_1pct_lang | 3 | 0.032 ± 0.033 | 0.010, 0.070, 0.015 |
+| detect | flores_mono | wm_hi | all | tpr_z4 | 3 | 0.013 ± 0.023 | 0.000, 0.000, 0.040 |
+| detect | flores_mono | wm_hi | in target language | auc | 3 | 0.861 ± 0.111 | 0.737, 0.896, 0.949 |
+| detect | flores_mono | wm_hi | in target language | auc_lang | 3 | 0.849 ± 0.054 | 0.801, 0.907, 0.838 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct | 3 | 0.203 ± 0.254 | 0.005, 0.115, 0.490 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct_lang | 3 | 0.030 ± 0.035 | 0.005, 0.070, 0.015 |
+| detect | flores_mono | wm_hi | in target language | tpr_z4 | 3 | 0.013 ± 0.023 | 0.000, 0.000, 0.040 |
+| detect | flores_mono | wm_hi | other language | auc | 1 | 0.988 | 0.988 |
+| detect | flores_mono | wm_hi | other language | auc_lang | 1 | 0.990 | 0.990 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct | 1 | 0.500 | 0.500 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct_lang | 1 | 0.500 | 0.500 |
+| detect | flores_mono | wm_hi | other language | tpr_z4 | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi->en | all | auc | 3 | 0.419 ± 0.129 | 0.564, 0.375, 0.318 |
+| detect | flores_mono | wm_hi->en | all | auc_lang | 3 | 0.535 ± 0.081 | 0.629, 0.497, 0.481 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct | 3 | 0.005 ± 0.005 | 0.005, 0.010, 0.000 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct_lang | 3 | 0.013 ± 0.003 | 0.010, 0.015, 0.015 |
+| detect | flores_mono | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | auc | 3 | 0.419 ± 0.129 | 0.564, 0.375, 0.318 |
+| detect | flores_mono | wm_hi->en | changed | auc_lang | 3 | 0.535 ± 0.081 | 0.629, 0.497, 0.481 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct | 3 | 0.005 ± 0.005 | 0.005, 0.010, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.013 ± 0.003 | 0.010, 0.015, 0.015 |
+| detect | flores_mono | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | flores_mono | wm_en->es | k1 | auc | 3 | 0.968 ± 0.011 | 0.955, 0.974, 0.974 |
+| select | flores_mono | wm_en->es | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->es | k1 | tpr_tau | 3 | 0.613 ± 0.136 | 0.540, 0.770, 0.530 |
+| select | flores_mono | wm_en->es | k3 | auc | 3 | 0.950 ± 0.026 | 0.920, 0.963, 0.968 |
+| select | flores_mono | wm_en->es | k3 | chosen | 3 | | en,hinglish,tr; en,hinglish,tr; en,hinglish,hi-deva |
+| select | flores_mono | wm_en->es | k3 | tpr_tau | 3 | 0.543 ± 0.081 | 0.470, 0.630, 0.530 |
+| select | flores_mono | wm_en->hi | k1 | auc | 3 | 0.784 ± 0.045 | 0.752, 0.835, 0.766 |
+| select | flores_mono | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->hi | k1 | tpr_tau | 3 | 0.107 ± 0.075 | 0.110, 0.180, 0.030 |
+| select | flores_mono | wm_en->hi | k3 | auc | 3 | 0.730 ± 0.049 | 0.684, 0.782, 0.726 |
+| select | flores_mono | wm_en->hi | k3 | chosen | 3 | | en,hinglish,tr; en,hinglish,tr; en,hinglish,hi-deva |
+| select | flores_mono | wm_en->hi | k3 | tpr_tau | 3 | 0.087 ± 0.049 | 0.110, 0.120, 0.030 |
+| select | flores_mono | wm_es->en | k1 | auc | 3 | 0.879 ± 0.017 | 0.860, 0.894, 0.884 |
+| select | flores_mono | wm_es->en | k1 | chosen | 3 | | es; es; es |
+| select | flores_mono | wm_es->en | k1 | tpr_tau | 3 | 0.237 ± 0.095 | 0.140, 0.240, 0.330 |
+| select | flores_mono | wm_es->en | k3 | auc | 3 | 0.847 ± 0.038 | 0.804, 0.871, 0.866 |
+| select | flores_mono | wm_es->en | k3 | chosen | 3 | | es,hi-deva,en; es,hi-deva,tr; es,hi-deva,tr |
+| select | flores_mono | wm_es->en | k3 | tpr_tau | 3 | 0.213 ± 0.074 | 0.130, 0.240, 0.270 |
+| select | flores_mono | wm_hi->en | k1 | auc | 3 | 0.734 ± 0.028 | 0.709, 0.764, 0.730 |
+| select | flores_mono | wm_hi->en | k1 | chosen | 3 | | hi-deva; hi-deva; hi-deva |
+| select | flores_mono | wm_hi->en | k1 | tpr_tau | 3 | 0.017 ± 0.012 | 0.010, 0.030, 0.010 |
+| select | flores_mono | wm_hi->en | k3 | auc | 3 | 0.655 ± 0.004 | 0.659, 0.654, 0.651 |
+| select | flores_mono | wm_hi->en | k3 | chosen | 3 | | hi-deva,hinglish,tr; hi-deva,hinglish,en; hi-deva,es,hinglish |
+| select | flores_mono | wm_hi->en | k3 | tpr_tau | 3 | 0.013 ± 0.015 | 0.030, 0.010, 0.000 |
+| steam |  |  |  | tau | 3 | 2.706 ± 0.013 | 2.714, 2.713, 2.692 |
+| steam | flores_mono | wm_en->es | all | auc_en | 3 | 0.974 ± 0.012 | 0.960, 0.979, 0.983 |
+| steam | flores_mono | wm_en->es | all | auc_es | 3 | 0.401 ± 0.074 | 0.341, 0.380, 0.484 |
+| steam | flores_mono | wm_en->es | all | auc_hi-deva | 3 | 0.549 ± 0.012 | 0.536, 0.559, 0.552 |
+| steam | flores_mono | wm_en->es | all | auc_hinglish | 3 | 0.912 ± 0.029 | 0.880, 0.936, 0.919 |
+| steam | flores_mono | wm_en->es | all | auc_max | 3 | 0.935 ± 0.030 | 0.901, 0.958, 0.947 |
+| steam | flores_mono | wm_en->es | all | auc_raw | 3 | 0.393 ± 0.127 | 0.336, 0.305, 0.539 |
+| steam | flores_mono | wm_en->es | all | auc_tr | 3 | 0.517 ± 0.047 | 0.521, 0.562, 0.468 |
+| steam | flores_mono | wm_en->es | all | tpr_raw | 3 | 0.008 ± 0.010 | 0.000, 0.005, 0.020 |
+| steam | flores_mono | wm_en->es | all | tpr_tau | 3 | 0.550 ± 0.085 | 0.455, 0.620, 0.575 |
+| steam | flores_mono | wm_en->es | changed | auc_en | 3 | 0.974 ± 0.012 | 0.960, 0.979, 0.983 |
+| steam | flores_mono | wm_en->es | changed | auc_es | 3 | 0.401 ± 0.074 | 0.341, 0.380, 0.484 |
+| steam | flores_mono | wm_en->es | changed | auc_hi-deva | 3 | 0.549 ± 0.012 | 0.536, 0.559, 0.552 |
+| steam | flores_mono | wm_en->es | changed | auc_hinglish | 3 | 0.912 ± 0.029 | 0.880, 0.936, 0.919 |
+| steam | flores_mono | wm_en->es | changed | auc_max | 3 | 0.935 ± 0.030 | 0.901, 0.958, 0.947 |
+| steam | flores_mono | wm_en->es | changed | auc_raw | 3 | 0.393 ± 0.127 | 0.336, 0.305, 0.539 |
+| steam | flores_mono | wm_en->es | changed | auc_tr | 3 | 0.517 ± 0.047 | 0.521, 0.562, 0.468 |
+| steam | flores_mono | wm_en->es | changed | tpr_raw | 3 | 0.008 ± 0.010 | 0.000, 0.005, 0.020 |
+| steam | flores_mono | wm_en->es | changed | tpr_tau | 3 | 0.550 ± 0.085 | 0.455, 0.620, 0.575 |
+| steam | flores_mono | wm_en->hi | all | auc_en | 3 | 0.831 ± 0.032 | 0.801, 0.865, 0.827 |
+| steam | flores_mono | wm_en->hi | all | auc_es | 3 | 0.377 ± 0.094 | 0.323, 0.322, 0.486 |
+| steam | flores_mono | wm_en->hi | all | auc_hi-deva | 3 | 0.543 ± 0.008 | 0.537, 0.540, 0.552 |
+| steam | flores_mono | wm_en->hi | all | auc_hinglish | 3 | 0.638 ± 0.037 | 0.677, 0.634, 0.603 |
+| steam | flores_mono | wm_en->hi | all | auc_max | 3 | 0.703 ± 0.040 | 0.672, 0.749, 0.689 |
+| steam | flores_mono | wm_en->hi | all | auc_raw | 3 | 0.478 ± 0.093 | 0.387, 0.574, 0.471 |
+| steam | flores_mono | wm_en->hi | all | auc_tr | 3 | 0.513 ± 0.045 | 0.517, 0.556, 0.465 |
+| steam | flores_mono | wm_en->hi | all | tpr_raw | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam | flores_mono | wm_en->hi | all | tpr_tau | 3 | 0.102 ± 0.025 | 0.105, 0.125, 0.075 |
+| steam | flores_mono | wm_en->hi | changed | auc_en | 3 | 0.831 ± 0.032 | 0.801, 0.865, 0.827 |
+| steam | flores_mono | wm_en->hi | changed | auc_es | 3 | 0.377 ± 0.094 | 0.323, 0.322, 0.486 |
+| steam | flores_mono | wm_en->hi | changed | auc_hi-deva | 3 | 0.543 ± 0.008 | 0.537, 0.540, 0.552 |
+| steam | flores_mono | wm_en->hi | changed | auc_hinglish | 3 | 0.638 ± 0.037 | 0.677, 0.634, 0.603 |
+| steam | flores_mono | wm_en->hi | changed | auc_max | 3 | 0.703 ± 0.040 | 0.672, 0.749, 0.689 |
+| steam | flores_mono | wm_en->hi | changed | auc_raw | 3 | 0.478 ± 0.093 | 0.387, 0.574, 0.471 |
+| steam | flores_mono | wm_en->hi | changed | auc_tr | 3 | 0.513 ± 0.045 | 0.517, 0.556, 0.465 |
+| steam | flores_mono | wm_en->hi | changed | tpr_raw | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam | flores_mono | wm_en->hi | changed | tpr_tau | 3 | 0.102 ± 0.025 | 0.105, 0.125, 0.075 |
+| steam | flores_mono | wm_es->en | all | auc_en | 3 | 0.521 ± 0.007 | 0.513, 0.525, 0.525 |
+| steam | flores_mono | wm_es->en | all | auc_es | 3 | 0.886 ± 0.027 | 0.855, 0.895, 0.907 |
+| steam | flores_mono | wm_es->en | all | auc_hi-deva | 3 | 0.608 ± 0.022 | 0.592, 0.598, 0.633 |
+| steam | flores_mono | wm_es->en | all | auc_hinglish | 3 | 0.492 ± 0.004 | 0.494, 0.488, 0.495 |
+| steam | flores_mono | wm_es->en | all | auc_max | 3 | 0.777 ± 0.069 | 0.713, 0.768, 0.849 |
+| steam | flores_mono | wm_es->en | all | auc_raw | 3 | 0.562 ± 0.041 | 0.585, 0.587, 0.516 |
+| steam | flores_mono | wm_es->en | all | auc_tr | 3 | 0.525 ± 0.038 | 0.498, 0.569, 0.508 |
+| steam | flores_mono | wm_es->en | all | tpr_raw | 3 | 0.012 ± 0.008 | 0.010, 0.020, 0.005 |
+| steam | flores_mono | wm_es->en | all | tpr_tau | 3 | 0.153 ± 0.075 | 0.110, 0.110, 0.240 |
+| steam | flores_mono | wm_es->en | changed | auc_en | 3 | 0.521 ± 0.007 | 0.513, 0.525, 0.525 |
+| steam | flores_mono | wm_es->en | changed | auc_es | 3 | 0.886 ± 0.027 | 0.855, 0.895, 0.907 |
+| steam | flores_mono | wm_es->en | changed | auc_hi-deva | 3 | 0.608 ± 0.022 | 0.592, 0.598, 0.633 |
+| steam | flores_mono | wm_es->en | changed | auc_hinglish | 3 | 0.492 ± 0.004 | 0.494, 0.488, 0.495 |
+| steam | flores_mono | wm_es->en | changed | auc_max | 3 | 0.777 ± 0.069 | 0.713, 0.768, 0.849 |
+| steam | flores_mono | wm_es->en | changed | auc_raw | 3 | 0.562 ± 0.041 | 0.585, 0.587, 0.516 |
+| steam | flores_mono | wm_es->en | changed | auc_tr | 3 | 0.525 ± 0.038 | 0.498, 0.569, 0.508 |
+| steam | flores_mono | wm_es->en | changed | tpr_raw | 3 | 0.012 ± 0.008 | 0.010, 0.020, 0.005 |
+| steam | flores_mono | wm_es->en | changed | tpr_tau | 3 | 0.153 ± 0.075 | 0.110, 0.110, 0.240 |
+| steam | flores_mono | wm_hi->en | all | auc_en | 3 | 0.519 ± 0.046 | 0.572, 0.495, 0.491 |
+| steam | flores_mono | wm_hi->en | all | auc_es | 3 | 0.512 ± 0.072 | 0.591, 0.449, 0.495 |
+| steam | flores_mono | wm_hi->en | all | auc_hi-deva | 3 | 0.799 ± 0.044 | 0.755, 0.843, 0.799 |
+| steam | flores_mono | wm_hi->en | all | auc_hinglish | 3 | 0.592 ± 0.045 | 0.641, 0.581, 0.553 |
+| steam | flores_mono | wm_hi->en | all | auc_max | 3 | 0.611 ± 0.026 | 0.640, 0.603, 0.590 |
+| steam | flores_mono | wm_hi->en | all | auc_raw | 3 | 0.535 ± 0.081 | 0.629, 0.497, 0.481 |
+| steam | flores_mono | wm_hi->en | all | auc_tr | 3 | 0.547 ± 0.050 | 0.605, 0.521, 0.515 |
+| steam | flores_mono | wm_hi->en | all | tpr_raw | 3 | 0.013 ± 0.003 | 0.010, 0.015, 0.015 |
+| steam | flores_mono | wm_hi->en | all | tpr_tau | 3 | 0.012 ± 0.008 | 0.005, 0.020, 0.010 |
+| steam | flores_mono | wm_hi->en | changed | auc_en | 3 | 0.519 ± 0.046 | 0.572, 0.495, 0.491 |
+| steam | flores_mono | wm_hi->en | changed | auc_es | 3 | 0.512 ± 0.072 | 0.591, 0.449, 0.495 |
+| steam | flores_mono | wm_hi->en | changed | auc_hi-deva | 3 | 0.799 ± 0.044 | 0.755, 0.843, 0.799 |
+| steam | flores_mono | wm_hi->en | changed | auc_hinglish | 3 | 0.592 ± 0.045 | 0.641, 0.581, 0.553 |
+| steam | flores_mono | wm_hi->en | changed | auc_max | 3 | 0.611 ± 0.026 | 0.640, 0.603, 0.590 |
+| steam | flores_mono | wm_hi->en | changed | auc_raw | 3 | 0.535 ± 0.081 | 0.629, 0.497, 0.481 |
+| steam | flores_mono | wm_hi->en | changed | auc_tr | 3 | 0.547 ± 0.050 | 0.605, 0.521, 0.515 |
+| steam | flores_mono | wm_hi->en | changed | tpr_raw | 3 | 0.013 ± 0.003 | 0.010, 0.015, 0.015 |
+| steam | flores_mono | wm_hi->en | changed | tpr_tau | 3 | 0.012 ± 0.008 | 0.005, 0.020, 0.010 |
+
+## flores_14b_unigram_nllb (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | flores_mono | wm_en | all | auc | 3 | 0.982 ± 0.027 | 0.996, 0.999, 0.951 |
+| detect | flores_mono | wm_en | all | auc_lang | 3 | 0.998 ± 0.001 | 0.998, 0.999, 0.998 |
+| detect | flores_mono | wm_en | all | tpr_1pct | 3 | 0.840 ± 0.180 | 0.915, 0.970, 0.635 |
+| detect | flores_mono | wm_en | all | tpr_1pct_lang | 3 | 0.962 ± 0.018 | 0.945, 0.980, 0.960 |
+| detect | flores_mono | wm_en | all | tpr_z4 | 3 | 0.477 ± 0.101 | 0.460, 0.585, 0.385 |
+| detect | flores_mono | wm_en | in target language | auc | 3 | 0.982 ± 0.027 | 0.996, 0.999, 0.951 |
+| detect | flores_mono | wm_en | in target language | auc_lang | 3 | 0.998 ± 0.001 | 0.998, 0.999, 0.998 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct | 3 | 0.839 ± 0.181 | 0.915, 0.970, 0.633 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct_lang | 3 | 0.961 ± 0.018 | 0.945, 0.980, 0.960 |
+| detect | flores_mono | wm_en | in target language | tpr_z4 | 3 | 0.477 ± 0.099 | 0.462, 0.583, 0.387 |
+| detect | flores_mono | wm_en | other language | auc | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | other language | auc_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct_lang | 3 | 1.000 ± 0.000 | 1.000, 1.000, 1.000 |
+| detect | flores_mono | wm_en | other language | tpr_z4 | 3 | 0.333 ± 0.577 | 0.000, 1.000, 0.000 |
+| detect | flores_mono | wm_en->es | all | auc | 3 | 0.465 ± 0.108 | 0.529, 0.525, 0.340 |
+| detect | flores_mono | wm_en->es | all | auc_lang | 3 | 0.405 ± 0.128 | 0.333, 0.329, 0.552 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct | 3 | 0.008 ± 0.010 | 0.005, 0.020, 0.000 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct_lang | 3 | 0.005 ± 0.005 | 0.000, 0.005, 0.010 |
+| detect | flores_mono | wm_en->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | auc | 3 | 0.465 ± 0.108 | 0.529, 0.525, 0.340 |
+| detect | flores_mono | wm_en->es | changed | auc_lang | 3 | 0.405 ± 0.128 | 0.333, 0.329, 0.552 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct | 3 | 0.008 ± 0.010 | 0.005, 0.020, 0.000 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct_lang | 3 | 0.005 ± 0.005 | 0.000, 0.005, 0.010 |
+| detect | flores_mono | wm_en->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | auc | 3 | 0.614 ± 0.296 | 0.308, 0.634, 0.899 |
+| detect | flores_mono | wm_en->hi | all | auc_lang | 3 | 0.496 ± 0.135 | 0.356, 0.625, 0.507 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct | 3 | 0.015 ± 0.026 | 0.000, 0.000, 0.045 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct_lang | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | auc | 3 | 0.614 ± 0.296 | 0.308, 0.634, 0.899 |
+| detect | flores_mono | wm_en->hi | changed | auc_lang | 3 | 0.496 ± 0.135 | 0.356, 0.625, 0.507 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct | 3 | 0.015 ± 0.026 | 0.000, 0.000, 0.045 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | all | auc | 3 | 0.948 ± 0.072 | 0.988, 0.992, 0.865 |
+| detect | flores_mono | wm_es | all | auc_lang | 3 | 0.980 ± 0.007 | 0.974, 0.979, 0.988 |
+| detect | flores_mono | wm_es | all | tpr_1pct | 3 | 0.647 ± 0.307 | 0.720, 0.910, 0.310 |
+| detect | flores_mono | wm_es | all | tpr_1pct_lang | 3 | 0.642 ± 0.146 | 0.525, 0.595, 0.805 |
+| detect | flores_mono | wm_es | all | tpr_z4 | 3 | 0.138 ± 0.062 | 0.190, 0.155, 0.070 |
+| detect | flores_mono | wm_es | in target language | auc | 3 | 0.948 ± 0.072 | 0.988, 0.992, 0.865 |
+| detect | flores_mono | wm_es | in target language | auc_lang | 3 | 0.980 ± 0.007 | 0.974, 0.979, 0.988 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct | 3 | 0.647 ± 0.307 | 0.720, 0.910, 0.310 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct_lang | 3 | 0.642 ± 0.146 | 0.525, 0.595, 0.805 |
+| detect | flores_mono | wm_es | in target language | tpr_z4 | 3 | 0.138 ± 0.062 | 0.190, 0.155, 0.070 |
+| detect | flores_mono | wm_es->en | all | auc | 3 | 0.431 ± 0.097 | 0.516, 0.454, 0.325 |
+| detect | flores_mono | wm_es->en | all | auc_lang | 3 | 0.566 ± 0.030 | 0.583, 0.582, 0.531 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct | 3 | 0.008 ± 0.008 | 0.015, 0.010, 0.000 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct_lang | 3 | 0.015 ± 0.005 | 0.020, 0.015, 0.010 |
+| detect | flores_mono | wm_es->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | changed | auc | 3 | 0.431 ± 0.097 | 0.516, 0.454, 0.325 |
+| detect | flores_mono | wm_es->en | changed | auc_lang | 3 | 0.566 ± 0.030 | 0.583, 0.582, 0.531 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct | 3 | 0.008 ± 0.008 | 0.015, 0.010, 0.000 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct_lang | 3 | 0.015 ± 0.005 | 0.020, 0.015, 0.010 |
+| detect | flores_mono | wm_es->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | all | auc | 3 | 0.862 ± 0.109 | 0.739, 0.896, 0.949 |
+| detect | flores_mono | wm_hi | all | auc_lang | 3 | 0.849 ± 0.053 | 0.803, 0.907, 0.838 |
+| detect | flores_mono | wm_hi | all | tpr_1pct | 3 | 0.205 ± 0.252 | 0.010, 0.115, 0.490 |
+| detect | flores_mono | wm_hi | all | tpr_1pct_lang | 3 | 0.032 ± 0.033 | 0.010, 0.070, 0.015 |
+| detect | flores_mono | wm_hi | all | tpr_z4 | 3 | 0.013 ± 0.023 | 0.000, 0.000, 0.040 |
+| detect | flores_mono | wm_hi | in target language | auc | 3 | 0.861 ± 0.111 | 0.737, 0.896, 0.949 |
+| detect | flores_mono | wm_hi | in target language | auc_lang | 3 | 0.849 ± 0.054 | 0.801, 0.907, 0.838 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct | 3 | 0.203 ± 0.254 | 0.005, 0.115, 0.490 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct_lang | 3 | 0.030 ± 0.035 | 0.005, 0.070, 0.015 |
+| detect | flores_mono | wm_hi | in target language | tpr_z4 | 3 | 0.013 ± 0.023 | 0.000, 0.000, 0.040 |
+| detect | flores_mono | wm_hi | other language | auc | 1 | 0.988 | 0.988 |
+| detect | flores_mono | wm_hi | other language | auc_lang | 1 | 0.990 | 0.990 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct | 1 | 0.500 | 0.500 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct_lang | 1 | 0.500 | 0.500 |
+| detect | flores_mono | wm_hi | other language | tpr_z4 | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi->en | all | auc | 3 | 0.424 ± 0.123 | 0.563, 0.378, 0.330 |
+| detect | flores_mono | wm_hi->en | all | auc_lang | 3 | 0.538 ± 0.076 | 0.626, 0.493, 0.496 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct | 3 | 0.005 ± 0.005 | 0.005, 0.010, 0.000 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct_lang | 3 | 0.010 ± 0.005 | 0.010, 0.015, 0.005 |
+| detect | flores_mono | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | auc | 3 | 0.424 ± 0.123 | 0.563, 0.378, 0.330 |
+| detect | flores_mono | wm_hi->en | changed | auc_lang | 3 | 0.538 ± 0.076 | 0.626, 0.493, 0.496 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct | 3 | 0.005 ± 0.005 | 0.005, 0.010, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.010 ± 0.005 | 0.010, 0.015, 0.005 |
+| detect | flores_mono | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | flores_mono | wm_en->es | k1 | auc | 3 | 0.973 ± 0.016 | 0.957, 0.989, 0.973 |
+| select | flores_mono | wm_en->es | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->es | k1 | tpr_tau | 3 | 0.643 ± 0.153 | 0.560, 0.820, 0.550 |
+| select | flores_mono | wm_en->es | k3 | auc | 3 | 0.958 ± 0.027 | 0.929, 0.983, 0.962 |
+| select | flores_mono | wm_en->es | k3 | chosen | 3 | | en,tr,hi-deva; en,tr,hi-deva; en,es,hi-deva |
+| select | flores_mono | wm_en->es | k3 | tpr_tau | 3 | 0.597 ± 0.168 | 0.510, 0.790, 0.490 |
+| select | flores_mono | wm_en->hi | k1 | auc | 3 | 0.936 ± 0.039 | 0.892, 0.968, 0.947 |
+| select | flores_mono | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->hi | k1 | tpr_tau | 3 | 0.483 ± 0.154 | 0.380, 0.660, 0.410 |
+| select | flores_mono | wm_en->hi | k3 | auc | 3 | 0.914 ± 0.056 | 0.851, 0.956, 0.937 |
+| select | flores_mono | wm_en->hi | k3 | chosen | 3 | | en,tr,hi-deva; en,tr,hi-deva; en,es,hi-deva |
+| select | flores_mono | wm_en->hi | k3 | tpr_tau | 3 | 0.407 ± 0.122 | 0.380, 0.540, 0.300 |
+| select | flores_mono | wm_es->en | k1 | auc | 3 | 0.900 ± 0.020 | 0.879, 0.902, 0.919 |
+| select | flores_mono | wm_es->en | k1 | chosen | 3 | | es; es; es |
+| select | flores_mono | wm_es->en | k1 | tpr_tau | 3 | 0.287 ± 0.045 | 0.240, 0.290, 0.330 |
+| select | flores_mono | wm_es->en | k3 | auc | 3 | 0.857 ± 0.051 | 0.800, 0.871, 0.900 |
+| select | flores_mono | wm_es->en | k3 | chosen | 3 | | es,tr,en; es,hi-deva,tr; es,hi-deva,en |
+| select | flores_mono | wm_es->en | k3 | tpr_tau | 3 | 0.237 ± 0.068 | 0.160, 0.290, 0.260 |
+| select | flores_mono | wm_hi->en | k1 | auc | 3 | 0.789 ± 0.020 | 0.781, 0.811, 0.774 |
+| select | flores_mono | wm_hi->en | k1 | chosen | 3 | | hi-deva; hi-deva; hi-deva |
+| select | flores_mono | wm_hi->en | k1 | tpr_tau | 3 | 0.013 ± 0.006 | 0.010, 0.020, 0.010 |
+| select | flores_mono | wm_hi->en | k3 | auc | 3 | 0.674 ± 0.037 | 0.643, 0.715, 0.663 |
+| select | flores_mono | wm_hi->en | k3 | chosen | 3 | | hi-deva,tr,en; hi-deva,en,es; hi-deva,es,tr |
+| select | flores_mono | wm_hi->en | k3 | tpr_tau | 3 | 0.010 ± 0.010 | 0.000, 0.010, 0.020 |
+| steam |  |  |  | tau | 3 | 2.720 ± 0.145 | 2.634, 2.639, 2.887 |
+| steam | flores_mono | wm_en->es | all | auc_en | 3 | 0.978 ± 0.014 | 0.962, 0.989, 0.983 |
+| steam | flores_mono | wm_en->es | all | auc_es | 3 | 0.419 ± 0.077 | 0.351, 0.403, 0.503 |
+| steam | flores_mono | wm_en->es | all | auc_hi-deva | 3 | 0.507 ± 0.081 | 0.414, 0.543, 0.563 |
+| steam | flores_mono | wm_en->es | all | auc_max | 3 | 0.948 ± 0.032 | 0.914, 0.978, 0.953 |
+| steam | flores_mono | wm_en->es | all | auc_raw | 3 | 0.405 ± 0.128 | 0.333, 0.329, 0.552 |
+| steam | flores_mono | wm_en->es | all | auc_tr | 3 | 0.557 ± 0.079 | 0.571, 0.628, 0.472 |
+| steam | flores_mono | wm_en->es | all | tpr_raw | 3 | 0.005 ± 0.005 | 0.000, 0.005, 0.010 |
+| steam | flores_mono | wm_en->es | all | tpr_tau | 3 | 0.580 ± 0.143 | 0.500, 0.745, 0.495 |
+| steam | flores_mono | wm_en->es | changed | auc_en | 3 | 0.978 ± 0.014 | 0.962, 0.989, 0.983 |
+| steam | flores_mono | wm_en->es | changed | auc_es | 3 | 0.419 ± 0.077 | 0.351, 0.403, 0.503 |
+| steam | flores_mono | wm_en->es | changed | auc_hi-deva | 3 | 0.507 ± 0.081 | 0.414, 0.543, 0.563 |
+| steam | flores_mono | wm_en->es | changed | auc_max | 3 | 0.948 ± 0.032 | 0.914, 0.978, 0.953 |
+| steam | flores_mono | wm_en->es | changed | auc_raw | 3 | 0.405 ± 0.128 | 0.333, 0.329, 0.552 |
+| steam | flores_mono | wm_en->es | changed | auc_tr | 3 | 0.557 ± 0.079 | 0.571, 0.628, 0.472 |
+| steam | flores_mono | wm_en->es | changed | tpr_raw | 3 | 0.005 ± 0.005 | 0.000, 0.005, 0.010 |
+| steam | flores_mono | wm_en->es | changed | tpr_tau | 3 | 0.580 ± 0.143 | 0.500, 0.745, 0.495 |
+| steam | flores_mono | wm_en->hi | all | auc_en | 3 | 0.951 ± 0.031 | 0.917, 0.974, 0.963 |
+| steam | flores_mono | wm_en->hi | all | auc_es | 3 | 0.401 ± 0.088 | 0.351, 0.350, 0.503 |
+| steam | flores_mono | wm_en->hi | all | auc_hi-deva | 3 | 0.516 ± 0.084 | 0.420, 0.568, 0.561 |
+| steam | flores_mono | wm_en->hi | all | auc_max | 3 | 0.900 ± 0.057 | 0.838, 0.950, 0.912 |
+| steam | flores_mono | wm_en->hi | all | auc_raw | 3 | 0.496 ± 0.135 | 0.356, 0.625, 0.507 |
+| steam | flores_mono | wm_en->hi | all | auc_tr | 3 | 0.558 ± 0.074 | 0.575, 0.622, 0.477 |
+| steam | flores_mono | wm_en->hi | all | tpr_raw | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam | flores_mono | wm_en->hi | all | tpr_tau | 3 | 0.383 ± 0.123 | 0.320, 0.525, 0.305 |
+| steam | flores_mono | wm_en->hi | changed | auc_en | 3 | 0.951 ± 0.031 | 0.917, 0.974, 0.963 |
+| steam | flores_mono | wm_en->hi | changed | auc_es | 3 | 0.401 ± 0.088 | 0.351, 0.350, 0.503 |
+| steam | flores_mono | wm_en->hi | changed | auc_hi-deva | 3 | 0.516 ± 0.084 | 0.420, 0.568, 0.561 |
+| steam | flores_mono | wm_en->hi | changed | auc_max | 3 | 0.900 ± 0.057 | 0.838, 0.950, 0.912 |
+| steam | flores_mono | wm_en->hi | changed | auc_raw | 3 | 0.496 ± 0.135 | 0.356, 0.625, 0.507 |
+| steam | flores_mono | wm_en->hi | changed | auc_tr | 3 | 0.558 ± 0.074 | 0.575, 0.622, 0.477 |
+| steam | flores_mono | wm_en->hi | changed | tpr_raw | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam | flores_mono | wm_en->hi | changed | tpr_tau | 3 | 0.383 ± 0.123 | 0.320, 0.525, 0.305 |
+| steam | flores_mono | wm_es->en | all | auc_en | 3 | 0.550 ± 0.036 | 0.537, 0.591, 0.522 |
+| steam | flores_mono | wm_es->en | all | auc_es | 3 | 0.911 ± 0.019 | 0.890, 0.916, 0.927 |
+| steam | flores_mono | wm_es->en | all | auc_hi-deva | 3 | 0.595 ± 0.080 | 0.503, 0.629, 0.652 |
+| steam | flores_mono | wm_es->en | all | auc_max | 3 | 0.834 ± 0.048 | 0.783, 0.839, 0.879 |
+| steam | flores_mono | wm_es->en | all | auc_raw | 3 | 0.566 ± 0.030 | 0.583, 0.582, 0.531 |
+| steam | flores_mono | wm_es->en | all | auc_tr | 3 | 0.538 ± 0.047 | 0.525, 0.590, 0.498 |
+| steam | flores_mono | wm_es->en | all | tpr_raw | 3 | 0.015 ± 0.005 | 0.020, 0.015, 0.010 |
+| steam | flores_mono | wm_es->en | all | tpr_tau | 3 | 0.172 ± 0.073 | 0.140, 0.120, 0.255 |
+| steam | flores_mono | wm_es->en | changed | auc_en | 3 | 0.550 ± 0.036 | 0.537, 0.591, 0.522 |
+| steam | flores_mono | wm_es->en | changed | auc_es | 3 | 0.911 ± 0.019 | 0.890, 0.916, 0.927 |
+| steam | flores_mono | wm_es->en | changed | auc_hi-deva | 3 | 0.595 ± 0.080 | 0.503, 0.629, 0.652 |
+| steam | flores_mono | wm_es->en | changed | auc_max | 3 | 0.834 ± 0.048 | 0.783, 0.839, 0.879 |
+| steam | flores_mono | wm_es->en | changed | auc_raw | 3 | 0.566 ± 0.030 | 0.583, 0.582, 0.531 |
+| steam | flores_mono | wm_es->en | changed | auc_tr | 3 | 0.538 ± 0.047 | 0.525, 0.590, 0.498 |
+| steam | flores_mono | wm_es->en | changed | tpr_raw | 3 | 0.015 ± 0.005 | 0.020, 0.015, 0.010 |
+| steam | flores_mono | wm_es->en | changed | tpr_tau | 3 | 0.172 ± 0.073 | 0.140, 0.120, 0.255 |
+| steam | flores_mono | wm_hi->en | all | auc_en | 3 | 0.530 ± 0.052 | 0.589, 0.509, 0.492 |
+| steam | flores_mono | wm_hi->en | all | auc_es | 3 | 0.528 ± 0.048 | 0.582, 0.511, 0.491 |
+| steam | flores_mono | wm_hi->en | all | auc_hi-deva | 3 | 0.852 ± 0.035 | 0.812, 0.879, 0.863 |
+| steam | flores_mono | wm_hi->en | all | auc_max | 3 | 0.645 ± 0.031 | 0.639, 0.678, 0.617 |
+| steam | flores_mono | wm_hi->en | all | auc_raw | 3 | 0.538 ± 0.076 | 0.626, 0.493, 0.496 |
+| steam | flores_mono | wm_hi->en | all | auc_tr | 3 | 0.552 ± 0.024 | 0.574, 0.527, 0.556 |
+| steam | flores_mono | wm_hi->en | all | tpr_raw | 3 | 0.010 ± 0.005 | 0.010, 0.015, 0.005 |
+| steam | flores_mono | wm_hi->en | all | tpr_tau | 3 | 0.005 ± 0.000 | 0.005, 0.005, 0.005 |
+| steam | flores_mono | wm_hi->en | changed | auc_en | 3 | 0.530 ± 0.052 | 0.589, 0.509, 0.492 |
+| steam | flores_mono | wm_hi->en | changed | auc_es | 3 | 0.528 ± 0.048 | 0.582, 0.511, 0.491 |
+| steam | flores_mono | wm_hi->en | changed | auc_hi-deva | 3 | 0.852 ± 0.035 | 0.812, 0.879, 0.863 |
+| steam | flores_mono | wm_hi->en | changed | auc_max | 3 | 0.645 ± 0.031 | 0.639, 0.678, 0.617 |
+| steam | flores_mono | wm_hi->en | changed | auc_raw | 3 | 0.538 ± 0.076 | 0.626, 0.493, 0.496 |
+| steam | flores_mono | wm_hi->en | changed | auc_tr | 3 | 0.552 ± 0.024 | 0.574, 0.527, 0.556 |
+| steam | flores_mono | wm_hi->en | changed | tpr_raw | 3 | 0.010 ± 0.005 | 0.010, 0.015, 0.005 |
+| steam | flores_mono | wm_hi->en | changed | tpr_tau | 3 | 0.005 ± 0.000 | 0.005, 0.005, 0.005 |
+
+## flores_14b_xsir (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | flores_mono | wm_en | all | auc | 3 | 0.899 ± 0.047 | 0.899, 0.946, 0.852 |
+| detect | flores_mono | wm_en | all | auc_lang | 3 | 0.880 ± 0.073 | 0.875, 0.955, 0.809 |
+| detect | flores_mono | wm_en | all | tpr_1pct | 3 | 0.250 ± 0.038 | 0.255, 0.285, 0.210 |
+| detect | flores_mono | wm_en | all | tpr_1pct_lang | 3 | 0.402 ± 0.130 | 0.405, 0.530, 0.270 |
+| detect | flores_mono | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | in target language | auc | 3 | 0.900 ± 0.047 | 0.899, 0.947, 0.852 |
+| detect | flores_mono | wm_en | in target language | auc_lang | 3 | 0.880 ± 0.074 | 0.874, 0.957, 0.809 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct | 3 | 0.250 ± 0.038 | 0.251, 0.286, 0.211 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct_lang | 3 | 0.402 ± 0.131 | 0.402, 0.533, 0.271 |
+| detect | flores_mono | wm_en | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | auc | 3 | 0.840 ± 0.164 | 0.997, 0.670, 0.853 |
+| detect | flores_mono | wm_en | other language | auc_lang | 3 | 0.858 ± 0.155 | 1.000, 0.693, 0.880 |
+| detect | flores_mono | wm_en | other language | tpr_1pct | 3 | 0.333 ± 0.577 | 1.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct_lang | 3 | 0.333 ± 0.577 | 1.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | all | auc | 3 | 0.603 ± 0.050 | 0.556, 0.598, 0.656 |
+| detect | flores_mono | wm_en->es | all | auc_lang | 3 | 0.604 ± 0.008 | 0.613, 0.600, 0.598 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct_lang | 3 | 0.062 ± 0.051 | 0.120, 0.030, 0.035 |
+| detect | flores_mono | wm_en->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | auc | 3 | 0.603 ± 0.050 | 0.556, 0.598, 0.656 |
+| detect | flores_mono | wm_en->es | changed | auc_lang | 3 | 0.604 ± 0.008 | 0.613, 0.600, 0.598 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct_lang | 3 | 0.062 ± 0.051 | 0.120, 0.030, 0.035 |
+| detect | flores_mono | wm_en->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | auc | 3 | 0.370 ± 0.063 | 0.441, 0.345, 0.324 |
+| detect | flores_mono | wm_en->hi | all | auc_lang | 3 | 0.456 ± 0.008 | 0.451, 0.452, 0.465 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct_lang | 3 | 0.060 ± 0.040 | 0.030, 0.045, 0.105 |
+| detect | flores_mono | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | auc | 3 | 0.370 ± 0.063 | 0.441, 0.345, 0.324 |
+| detect | flores_mono | wm_en->hi | changed | auc_lang | 3 | 0.456 ± 0.008 | 0.451, 0.452, 0.465 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.060 ± 0.040 | 0.030, 0.045, 0.105 |
+| detect | flores_mono | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | all | auc | 3 | 0.822 ± 0.026 | 0.792, 0.840, 0.833 |
+| detect | flores_mono | wm_es | all | auc_lang | 3 | 0.838 ± 0.020 | 0.849, 0.849, 0.815 |
+| detect | flores_mono | wm_es | all | tpr_1pct | 3 | 0.072 ± 0.034 | 0.045, 0.060, 0.110 |
+| detect | flores_mono | wm_es | all | tpr_1pct_lang | 3 | 0.183 ± 0.041 | 0.230, 0.165, 0.155 |
+| detect | flores_mono | wm_es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | in target language | auc | 3 | 0.822 ± 0.026 | 0.792, 0.840, 0.833 |
+| detect | flores_mono | wm_es | in target language | auc_lang | 3 | 0.838 ± 0.020 | 0.849, 0.849, 0.815 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct | 3 | 0.072 ± 0.034 | 0.045, 0.060, 0.110 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct_lang | 3 | 0.183 ± 0.041 | 0.230, 0.165, 0.155 |
+| detect | flores_mono | wm_es | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | all | auc | 3 | 0.748 ± 0.033 | 0.765, 0.770, 0.711 |
+| detect | flores_mono | wm_es->en | all | auc_lang | 3 | 0.669 ± 0.052 | 0.686, 0.710, 0.610 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct | 3 | 0.043 ± 0.032 | 0.030, 0.020, 0.080 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct_lang | 3 | 0.037 ± 0.010 | 0.045, 0.025, 0.040 |
+| detect | flores_mono | wm_es->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | changed | auc | 3 | 0.748 ± 0.033 | 0.765, 0.770, 0.711 |
+| detect | flores_mono | wm_es->en | changed | auc_lang | 3 | 0.669 ± 0.052 | 0.686, 0.710, 0.610 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct | 3 | 0.043 ± 0.032 | 0.030, 0.020, 0.080 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct_lang | 3 | 0.037 ± 0.010 | 0.045, 0.025, 0.040 |
+| detect | flores_mono | wm_es->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | all | auc | 3 | 0.638 ± 0.062 | 0.699, 0.575, 0.640 |
+| detect | flores_mono | wm_hi | all | auc_lang | 3 | 0.722 ± 0.064 | 0.740, 0.651, 0.775 |
+| detect | flores_mono | wm_hi | all | tpr_1pct | 3 | 0.005 ± 0.009 | 0.000, 0.000, 0.015 |
+| detect | flores_mono | wm_hi | all | tpr_1pct_lang | 3 | 0.027 ± 0.025 | 0.050, 0.000, 0.030 |
+| detect | flores_mono | wm_hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | in target language | auc | 3 | 0.638 ± 0.062 | 0.699, 0.575, 0.640 |
+| detect | flores_mono | wm_hi | in target language | auc_lang | 3 | 0.722 ± 0.064 | 0.740, 0.651, 0.775 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct | 3 | 0.005 ± 0.009 | 0.000, 0.000, 0.015 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct_lang | 3 | 0.027 ± 0.025 | 0.050, 0.000, 0.030 |
+| detect | flores_mono | wm_hi | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | other language | auc | 1 | 0.647 | 0.647 |
+| detect | flores_mono | wm_hi | other language | auc_lang | 1 | 0.740 | 0.740 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct_lang | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi | other language | tpr_z4 | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi->en | all | auc | 3 | 0.611 ± 0.047 | 0.567, 0.661, 0.605 |
+| detect | flores_mono | wm_hi->en | all | auc_lang | 3 | 0.517 ± 0.033 | 0.495, 0.556, 0.502 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct | 3 | 0.057 ± 0.023 | 0.035, 0.080, 0.055 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct_lang | 3 | 0.005 ± 0.005 | 0.005, 0.010, 0.000 |
+| detect | flores_mono | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | auc | 3 | 0.611 ± 0.047 | 0.567, 0.661, 0.605 |
+| detect | flores_mono | wm_hi->en | changed | auc_lang | 3 | 0.517 ± 0.033 | 0.495, 0.556, 0.502 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct | 3 | 0.057 ± 0.023 | 0.035, 0.080, 0.055 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.005 ± 0.005 | 0.005, 0.010, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | flores_mono | wm_en->es | k1 | auc | 3 | 0.803 ± 0.051 | 0.763, 0.861, 0.785 |
+| select | flores_mono | wm_en->es | k1 | chosen | 3 | | en; en; hinglish |
+| select | flores_mono | wm_en->es | k1 | tpr_tau | 3 | 0.250 ± 0.066 | 0.180, 0.260, 0.310 |
+| select | flores_mono | wm_en->es | k3 | auc | 3 | 0.779 ± 0.046 | 0.738, 0.828, 0.770 |
+| select | flores_mono | wm_en->es | k3 | chosen | 3 | | en,tr,hinglish; en,hinglish,es; hinglish,en,es |
+| select | flores_mono | wm_en->es | k3 | tpr_tau | 3 | 0.173 ± 0.132 | 0.030, 0.200, 0.290 |
+| select | flores_mono | wm_en->hi | k1 | auc | 3 | 0.790 ± 0.009 | 0.789, 0.781, 0.800 |
+| select | flores_mono | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->hi | k1 | tpr_tau | 3 | 0.133 ± 0.040 | 0.110, 0.110, 0.180 |
+| select | flores_mono | wm_en->hi | k3 | auc | 3 | 0.796 ± 0.039 | 0.784, 0.764, 0.839 |
+| select | flores_mono | wm_en->hi | k3 | chosen | 3 | | en,hinglish,tr; en,hinglish,es; en,hinglish,es |
+| select | flores_mono | wm_en->hi | k3 | tpr_tau | 3 | 0.100 ± 0.111 | 0.000, 0.080, 0.220 |
+| select | flores_mono | wm_es->en | k1 | auc | 3 | 0.727 ± 0.029 | 0.706, 0.760, 0.715 |
+| select | flores_mono | wm_es->en | k1 | chosen | 3 | | es; es; es |
+| select | flores_mono | wm_es->en | k1 | tpr_tau | 3 | 0.093 ± 0.021 | 0.100, 0.070, 0.110 |
+| select | flores_mono | wm_es->en | k3 | auc | 3 | 0.677 ± 0.023 | 0.659, 0.704, 0.669 |
+| select | flores_mono | wm_es->en | k3 | chosen | 3 | | es,en,tr; es,en,hinglish; es,en,hinglish |
+| select | flores_mono | wm_es->en | k3 | tpr_tau | 3 | 0.040 ± 0.030 | 0.010, 0.040, 0.070 |
+| select | flores_mono | wm_hi->en | k1 | auc | 3 | 0.512 ± 0.052 | 0.532, 0.453, 0.551 |
+| select | flores_mono | wm_hi->en | k1 | chosen | 3 | | hi-deva; en; hi-deva |
+| select | flores_mono | wm_hi->en | k1 | tpr_tau | 3 | 0.003 ± 0.006 | 0.000, 0.000, 0.010 |
+| select | flores_mono | wm_hi->en | k3 | auc | 3 | 0.453 ± 0.014 | 0.462, 0.437, 0.460 |
+| select | flores_mono | wm_hi->en | k3 | chosen | 3 | | hi-deva,en,hinglish; en,hi-deva,tr; hi-deva,tr,en |
+| select | flores_mono | wm_hi->en | k3 | tpr_tau | 3 | 0.007 ± 0.006 | 0.010, 0.000, 0.010 |
+| steam |  |  |  | tau | 3 | 3.683 ± 0.628 | 4.272, 3.757, 3.021 |
+| steam | flores_mono | wm_en->es | all | auc_en | 3 | 0.840 ± 0.061 | 0.830, 0.906, 0.785 |
+| steam | flores_mono | wm_en->es | all | auc_es | 3 | 0.615 ± 0.025 | 0.596, 0.605, 0.643 |
+| steam | flores_mono | wm_en->es | all | auc_hi-deva | 3 | 0.460 ± 0.032 | 0.445, 0.496, 0.439 |
+| steam | flores_mono | wm_en->es | all | auc_hinglish | 3 | 0.810 ± 0.118 | 0.674, 0.892, 0.863 |
+| steam | flores_mono | wm_en->es | all | auc_max | 3 | 0.804 ± 0.038 | 0.760, 0.830, 0.821 |
+| steam | flores_mono | wm_en->es | all | auc_raw | 3 | 0.604 ± 0.008 | 0.613, 0.600, 0.598 |
+| steam | flores_mono | wm_en->es | all | auc_tr | 3 | 0.551 ± 0.082 | 0.644, 0.519, 0.490 |
+| steam | flores_mono | wm_en->es | all | tpr_raw | 3 | 0.062 ± 0.051 | 0.120, 0.030, 0.035 |
+| steam | flores_mono | wm_en->es | all | tpr_tau | 3 | 0.122 ± 0.092 | 0.050, 0.090, 0.225 |
+| steam | flores_mono | wm_en->es | changed | auc_en | 3 | 0.840 ± 0.061 | 0.830, 0.906, 0.785 |
+| steam | flores_mono | wm_en->es | changed | auc_es | 3 | 0.615 ± 0.025 | 0.596, 0.605, 0.643 |
+| steam | flores_mono | wm_en->es | changed | auc_hi-deva | 3 | 0.460 ± 0.032 | 0.445, 0.496, 0.439 |
+| steam | flores_mono | wm_en->es | changed | auc_hinglish | 3 | 0.810 ± 0.118 | 0.674, 0.892, 0.863 |
+| steam | flores_mono | wm_en->es | changed | auc_max | 3 | 0.804 ± 0.038 | 0.760, 0.830, 0.821 |
+| steam | flores_mono | wm_en->es | changed | auc_raw | 3 | 0.604 ± 0.008 | 0.613, 0.600, 0.598 |
+| steam | flores_mono | wm_en->es | changed | auc_tr | 3 | 0.551 ± 0.082 | 0.644, 0.519, 0.490 |
+| steam | flores_mono | wm_en->es | changed | tpr_raw | 3 | 0.062 ± 0.051 | 0.120, 0.030, 0.035 |
+| steam | flores_mono | wm_en->es | changed | tpr_tau | 3 | 0.122 ± 0.092 | 0.050, 0.090, 0.225 |
+| steam | flores_mono | wm_en->hi | all | auc_en | 3 | 0.764 ± 0.066 | 0.785, 0.816, 0.690 |
+| steam | flores_mono | wm_en->hi | all | auc_es | 3 | 0.579 ± 0.040 | 0.588, 0.535, 0.615 |
+| steam | flores_mono | wm_en->hi | all | auc_hi-deva | 3 | 0.455 ± 0.016 | 0.442, 0.450, 0.472 |
+| steam | flores_mono | wm_en->hi | all | auc_hinglish | 3 | 0.682 ± 0.004 | 0.679, 0.686, 0.680 |
+| steam | flores_mono | wm_en->hi | all | auc_max | 3 | 0.744 ± 0.023 | 0.748, 0.720, 0.765 |
+| steam | flores_mono | wm_en->hi | all | auc_raw | 3 | 0.456 ± 0.008 | 0.451, 0.452, 0.465 |
+| steam | flores_mono | wm_en->hi | all | auc_tr | 3 | 0.558 ± 0.066 | 0.632, 0.537, 0.505 |
+| steam | flores_mono | wm_en->hi | all | tpr_raw | 3 | 0.060 ± 0.040 | 0.030, 0.045, 0.105 |
+| steam | flores_mono | wm_en->hi | all | tpr_tau | 3 | 0.062 ± 0.074 | 0.005, 0.035, 0.145 |
+| steam | flores_mono | wm_en->hi | changed | auc_en | 3 | 0.764 ± 0.066 | 0.785, 0.816, 0.690 |
+| steam | flores_mono | wm_en->hi | changed | auc_es | 3 | 0.579 ± 0.040 | 0.588, 0.535, 0.615 |
+| steam | flores_mono | wm_en->hi | changed | auc_hi-deva | 3 | 0.455 ± 0.016 | 0.442, 0.450, 0.472 |
+| steam | flores_mono | wm_en->hi | changed | auc_hinglish | 3 | 0.682 ± 0.004 | 0.679, 0.686, 0.680 |
+| steam | flores_mono | wm_en->hi | changed | auc_max | 3 | 0.744 ± 0.023 | 0.748, 0.720, 0.765 |
+| steam | flores_mono | wm_en->hi | changed | auc_raw | 3 | 0.456 ± 0.008 | 0.451, 0.452, 0.465 |
+| steam | flores_mono | wm_en->hi | changed | auc_tr | 3 | 0.558 ± 0.066 | 0.632, 0.537, 0.505 |
+| steam | flores_mono | wm_en->hi | changed | tpr_raw | 3 | 0.060 ± 0.040 | 0.030, 0.045, 0.105 |
+| steam | flores_mono | wm_en->hi | changed | tpr_tau | 3 | 0.062 ± 0.074 | 0.005, 0.035, 0.145 |
+| steam | flores_mono | wm_es->en | all | auc_en | 3 | 0.686 ± 0.036 | 0.703, 0.710, 0.645 |
+| steam | flores_mono | wm_es->en | all | auc_es | 3 | 0.767 ± 0.005 | 0.767, 0.762, 0.772 |
+| steam | flores_mono | wm_es->en | all | auc_hi-deva | 3 | 0.463 ± 0.046 | 0.409, 0.487, 0.492 |
+| steam | flores_mono | wm_es->en | all | auc_hinglish | 3 | 0.620 ± 0.026 | 0.606, 0.651, 0.604 |
+| steam | flores_mono | wm_es->en | all | auc_max | 3 | 0.680 ± 0.008 | 0.672, 0.681, 0.688 |
+| steam | flores_mono | wm_es->en | all | auc_raw | 3 | 0.669 ± 0.052 | 0.686, 0.710, 0.610 |
+| steam | flores_mono | wm_es->en | all | auc_tr | 3 | 0.561 ± 0.047 | 0.615, 0.528, 0.539 |
+| steam | flores_mono | wm_es->en | all | tpr_raw | 3 | 0.037 ± 0.010 | 0.045, 0.025, 0.040 |
+| steam | flores_mono | wm_es->en | all | tpr_tau | 3 | 0.027 ± 0.025 | 0.010, 0.015, 0.055 |
+| steam | flores_mono | wm_es->en | changed | auc_en | 3 | 0.686 ± 0.036 | 0.703, 0.710, 0.645 |
+| steam | flores_mono | wm_es->en | changed | auc_es | 3 | 0.767 ± 0.005 | 0.767, 0.762, 0.772 |
+| steam | flores_mono | wm_es->en | changed | auc_hi-deva | 3 | 0.463 ± 0.046 | 0.409, 0.487, 0.492 |
+| steam | flores_mono | wm_es->en | changed | auc_hinglish | 3 | 0.620 ± 0.026 | 0.606, 0.651, 0.604 |
+| steam | flores_mono | wm_es->en | changed | auc_max | 3 | 0.680 ± 0.008 | 0.672, 0.681, 0.688 |
+| steam | flores_mono | wm_es->en | changed | auc_raw | 3 | 0.669 ± 0.052 | 0.686, 0.710, 0.610 |
+| steam | flores_mono | wm_es->en | changed | auc_tr | 3 | 0.561 ± 0.047 | 0.615, 0.528, 0.539 |
+| steam | flores_mono | wm_es->en | changed | tpr_raw | 3 | 0.037 ± 0.010 | 0.045, 0.025, 0.040 |
+| steam | flores_mono | wm_es->en | changed | tpr_tau | 3 | 0.027 ± 0.025 | 0.010, 0.015, 0.055 |
+| steam | flores_mono | wm_hi->en | all | auc_en | 3 | 0.530 ± 0.028 | 0.502, 0.558, 0.531 |
+| steam | flores_mono | wm_hi->en | all | auc_es | 3 | 0.491 ± 0.036 | 0.533, 0.474, 0.466 |
+| steam | flores_mono | wm_hi->en | all | auc_hi-deva | 3 | 0.586 ± 0.054 | 0.563, 0.548, 0.647 |
+| steam | flores_mono | wm_hi->en | all | auc_hinglish | 3 | 0.521 ± 0.012 | 0.512, 0.534, 0.517 |
+| steam | flores_mono | wm_hi->en | all | auc_max | 3 | 0.438 ± 0.012 | 0.431, 0.432, 0.452 |
+| steam | flores_mono | wm_hi->en | all | auc_raw | 3 | 0.517 ± 0.033 | 0.495, 0.556, 0.502 |
+| steam | flores_mono | wm_hi->en | all | auc_tr | 3 | 0.497 ± 0.023 | 0.472, 0.506, 0.515 |
+| steam | flores_mono | wm_hi->en | all | tpr_raw | 3 | 0.005 ± 0.005 | 0.005, 0.010, 0.000 |
+| steam | flores_mono | wm_hi->en | all | tpr_tau | 3 | 0.002 ± 0.003 | 0.005, 0.000, 0.000 |
+| steam | flores_mono | wm_hi->en | changed | auc_en | 3 | 0.530 ± 0.028 | 0.502, 0.558, 0.531 |
+| steam | flores_mono | wm_hi->en | changed | auc_es | 3 | 0.491 ± 0.036 | 0.533, 0.474, 0.466 |
+| steam | flores_mono | wm_hi->en | changed | auc_hi-deva | 3 | 0.586 ± 0.054 | 0.563, 0.548, 0.647 |
+| steam | flores_mono | wm_hi->en | changed | auc_hinglish | 3 | 0.521 ± 0.012 | 0.512, 0.534, 0.517 |
+| steam | flores_mono | wm_hi->en | changed | auc_max | 3 | 0.438 ± 0.012 | 0.431, 0.432, 0.452 |
+| steam | flores_mono | wm_hi->en | changed | auc_raw | 3 | 0.517 ± 0.033 | 0.495, 0.556, 0.502 |
+| steam | flores_mono | wm_hi->en | changed | auc_tr | 3 | 0.497 ± 0.023 | 0.472, 0.506, 0.515 |
+| steam | flores_mono | wm_hi->en | changed | tpr_raw | 3 | 0.005 ± 0.005 | 0.005, 0.010, 0.000 |
+| steam | flores_mono | wm_hi->en | changed | tpr_tau | 3 | 0.002 ± 0.003 | 0.005, 0.000, 0.000 |
+
+## flores_14b_xsir_nllb (replicates [0, 1, 2])
+
+| section | file | condition | subset/k | metric | n | mean ± sd | per replicate |
+|---|---|---|---|---|---|---|---|
+| detect | flores_mono | wm_en | all | auc | 3 | 0.899 ± 0.047 | 0.899, 0.946, 0.852 |
+| detect | flores_mono | wm_en | all | auc_lang | 3 | 0.880 ± 0.073 | 0.875, 0.955, 0.809 |
+| detect | flores_mono | wm_en | all | tpr_1pct | 3 | 0.250 ± 0.038 | 0.255, 0.285, 0.210 |
+| detect | flores_mono | wm_en | all | tpr_1pct_lang | 3 | 0.402 ± 0.130 | 0.405, 0.530, 0.270 |
+| detect | flores_mono | wm_en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | in target language | auc | 3 | 0.900 ± 0.047 | 0.899, 0.947, 0.852 |
+| detect | flores_mono | wm_en | in target language | auc_lang | 3 | 0.880 ± 0.074 | 0.874, 0.957, 0.809 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct | 3 | 0.250 ± 0.038 | 0.251, 0.286, 0.211 |
+| detect | flores_mono | wm_en | in target language | tpr_1pct_lang | 3 | 0.402 ± 0.131 | 0.402, 0.533, 0.271 |
+| detect | flores_mono | wm_en | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | auc | 3 | 0.840 ± 0.164 | 0.997, 0.670, 0.853 |
+| detect | flores_mono | wm_en | other language | auc_lang | 3 | 0.858 ± 0.155 | 1.000, 0.693, 0.880 |
+| detect | flores_mono | wm_en | other language | tpr_1pct | 3 | 0.333 ± 0.577 | 1.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | tpr_1pct_lang | 3 | 0.333 ± 0.577 | 1.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en | other language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | all | auc | 3 | 0.600 ± 0.051 | 0.551, 0.596, 0.654 |
+| detect | flores_mono | wm_en->es | all | auc_lang | 3 | 0.600 ± 0.006 | 0.607, 0.595, 0.598 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct | 3 | 0.003 ± 0.003 | 0.005, 0.000, 0.005 |
+| detect | flores_mono | wm_en->es | all | tpr_1pct_lang | 3 | 0.062 ± 0.051 | 0.120, 0.030, 0.035 |
+| detect | flores_mono | wm_en->es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->es | changed | auc | 3 | 0.600 ± 0.051 | 0.551, 0.596, 0.654 |
+| detect | flores_mono | wm_en->es | changed | auc_lang | 3 | 0.600 ± 0.006 | 0.607, 0.595, 0.598 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct | 3 | 0.003 ± 0.003 | 0.005, 0.000, 0.005 |
+| detect | flores_mono | wm_en->es | changed | tpr_1pct_lang | 3 | 0.062 ± 0.051 | 0.120, 0.030, 0.035 |
+| detect | flores_mono | wm_en->es | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | auc | 3 | 0.388 ± 0.089 | 0.491, 0.341, 0.333 |
+| detect | flores_mono | wm_en->hi | all | auc_lang | 3 | 0.489 ± 0.040 | 0.533, 0.454, 0.479 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | all | tpr_1pct_lang | 3 | 0.062 ± 0.048 | 0.060, 0.015, 0.110 |
+| detect | flores_mono | wm_en->hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | auc | 3 | 0.388 ± 0.089 | 0.491, 0.341, 0.333 |
+| detect | flores_mono | wm_en->hi | changed | auc_lang | 3 | 0.489 ± 0.040 | 0.533, 0.454, 0.479 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_en->hi | changed | tpr_1pct_lang | 3 | 0.062 ± 0.048 | 0.060, 0.015, 0.110 |
+| detect | flores_mono | wm_en->hi | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | all | auc | 3 | 0.822 ± 0.026 | 0.792, 0.840, 0.833 |
+| detect | flores_mono | wm_es | all | auc_lang | 3 | 0.838 ± 0.020 | 0.849, 0.849, 0.815 |
+| detect | flores_mono | wm_es | all | tpr_1pct | 3 | 0.072 ± 0.034 | 0.045, 0.060, 0.110 |
+| detect | flores_mono | wm_es | all | tpr_1pct_lang | 3 | 0.183 ± 0.041 | 0.230, 0.165, 0.155 |
+| detect | flores_mono | wm_es | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es | in target language | auc | 3 | 0.822 ± 0.026 | 0.792, 0.840, 0.833 |
+| detect | flores_mono | wm_es | in target language | auc_lang | 3 | 0.838 ± 0.020 | 0.849, 0.849, 0.815 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct | 3 | 0.072 ± 0.034 | 0.045, 0.060, 0.110 |
+| detect | flores_mono | wm_es | in target language | tpr_1pct_lang | 3 | 0.183 ± 0.041 | 0.230, 0.165, 0.155 |
+| detect | flores_mono | wm_es | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | all | auc | 3 | 0.769 ± 0.030 | 0.779, 0.792, 0.735 |
+| detect | flores_mono | wm_es->en | all | auc_lang | 3 | 0.696 ± 0.048 | 0.704, 0.740, 0.645 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct | 3 | 0.063 ± 0.033 | 0.055, 0.035, 0.100 |
+| detect | flores_mono | wm_es->en | all | tpr_1pct_lang | 3 | 0.055 ± 0.013 | 0.070, 0.045, 0.050 |
+| detect | flores_mono | wm_es->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_es->en | changed | auc | 3 | 0.769 ± 0.030 | 0.779, 0.792, 0.735 |
+| detect | flores_mono | wm_es->en | changed | auc_lang | 3 | 0.696 ± 0.048 | 0.704, 0.740, 0.645 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct | 3 | 0.063 ± 0.033 | 0.055, 0.035, 0.100 |
+| detect | flores_mono | wm_es->en | changed | tpr_1pct_lang | 3 | 0.055 ± 0.013 | 0.070, 0.045, 0.050 |
+| detect | flores_mono | wm_es->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | all | auc | 3 | 0.638 ± 0.062 | 0.699, 0.575, 0.640 |
+| detect | flores_mono | wm_hi | all | auc_lang | 3 | 0.722 ± 0.064 | 0.740, 0.651, 0.775 |
+| detect | flores_mono | wm_hi | all | tpr_1pct | 3 | 0.005 ± 0.009 | 0.000, 0.000, 0.015 |
+| detect | flores_mono | wm_hi | all | tpr_1pct_lang | 3 | 0.027 ± 0.025 | 0.050, 0.000, 0.030 |
+| detect | flores_mono | wm_hi | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | in target language | auc | 3 | 0.638 ± 0.062 | 0.699, 0.575, 0.640 |
+| detect | flores_mono | wm_hi | in target language | auc_lang | 3 | 0.722 ± 0.064 | 0.740, 0.651, 0.775 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct | 3 | 0.005 ± 0.009 | 0.000, 0.000, 0.015 |
+| detect | flores_mono | wm_hi | in target language | tpr_1pct_lang | 3 | 0.027 ± 0.025 | 0.050, 0.000, 0.030 |
+| detect | flores_mono | wm_hi | in target language | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi | other language | auc | 1 | 0.647 | 0.647 |
+| detect | flores_mono | wm_hi | other language | auc_lang | 1 | 0.740 | 0.740 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi | other language | tpr_1pct_lang | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi | other language | tpr_z4 | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi->en | all | auc | 3 | 0.596 ± 0.048 | 0.542, 0.634, 0.612 |
+| detect | flores_mono | wm_hi->en | all | auc_lang | 3 | 0.512 ± 0.029 | 0.481, 0.537, 0.518 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct | 3 | 0.092 ± 0.058 | 0.030, 0.100, 0.145 |
+| detect | flores_mono | wm_hi->en | all | tpr_1pct_lang | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| detect | flores_mono | wm_hi->en | all | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | changed | auc | 3 | 0.596 ± 0.048 | 0.542, 0.634, 0.612 |
+| detect | flores_mono | wm_hi->en | changed | auc_lang | 3 | 0.512 ± 0.029 | 0.481, 0.537, 0.519 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct | 3 | 0.092 ± 0.058 | 0.030, 0.100, 0.146 |
+| detect | flores_mono | wm_hi->en | changed | tpr_1pct_lang | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| detect | flores_mono | wm_hi->en | changed | tpr_z4 | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| detect | flores_mono | wm_hi->en | copied | auc | 1 | 0.520 | 0.520 |
+| detect | flores_mono | wm_hi->en | copied | auc_lang | 1 | 0.297 | 0.297 |
+| detect | flores_mono | wm_hi->en | copied | tpr_1pct | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi->en | copied | tpr_1pct_lang | 1 | 0.000 | 0.000 |
+| detect | flores_mono | wm_hi->en | copied | tpr_z4 | 1 | 0.000 | 0.000 |
+| select | flores_mono | wm_en->es | k1 | auc | 3 | 0.789 ± 0.081 | 0.782, 0.874, 0.711 |
+| select | flores_mono | wm_en->es | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->es | k1 | tpr_tau | 3 | 0.190 ± 0.035 | 0.170, 0.230, 0.170 |
+| select | flores_mono | wm_en->es | k3 | auc | 3 | 0.745 ± 0.084 | 0.751, 0.825, 0.658 |
+| select | flores_mono | wm_en->es | k3 | chosen | 3 | | en,tr,es; en,es,tr; en,es,tr |
+| select | flores_mono | wm_en->es | k3 | tpr_tau | 3 | 0.077 ± 0.093 | 0.000, 0.180, 0.050 |
+| select | flores_mono | wm_en->hi | k1 | auc | 3 | 0.844 ± 0.009 | 0.842, 0.854, 0.836 |
+| select | flores_mono | wm_en->hi | k1 | chosen | 3 | | en; en; en |
+| select | flores_mono | wm_en->hi | k1 | tpr_tau | 3 | 0.217 ± 0.057 | 0.200, 0.170, 0.280 |
+| select | flores_mono | wm_en->hi | k3 | auc | 3 | 0.820 ± 0.003 | 0.817, 0.824, 0.821 |
+| select | flores_mono | wm_en->hi | k3 | chosen | 3 | | en,tr,es; en,es,tr; en,es,tr |
+| select | flores_mono | wm_en->hi | k3 | tpr_tau | 3 | 0.097 ± 0.100 | 0.000, 0.200, 0.090 |
+| select | flores_mono | wm_es->en | k1 | auc | 3 | 0.736 ± 0.024 | 0.727, 0.763, 0.718 |
+| select | flores_mono | wm_es->en | k1 | chosen | 3 | | es; es; es |
+| select | flores_mono | wm_es->en | k1 | tpr_tau | 3 | 0.053 ± 0.050 | 0.100, 0.060, 0.000 |
+| select | flores_mono | wm_es->en | k3 | auc | 3 | 0.683 ± 0.021 | 0.690, 0.700, 0.660 |
+| select | flores_mono | wm_es->en | k3 | chosen | 3 | | es,en,tr; es,en,tr; es,en,tr |
+| select | flores_mono | wm_es->en | k3 | tpr_tau | 3 | 0.013 ± 0.023 | 0.000, 0.040, 0.000 |
+| select | flores_mono | wm_hi->en | k1 | auc | 3 | 0.559 ± 0.037 | 0.517, 0.569, 0.590 |
+| select | flores_mono | wm_hi->en | k1 | chosen | 3 | | hi-deva; hi-deva; hi-deva |
+| select | flores_mono | wm_hi->en | k1 | tpr_tau | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| select | flores_mono | wm_hi->en | k3 | auc | 3 | 0.448 ± 0.035 | 0.409, 0.457, 0.476 |
+| select | flores_mono | wm_hi->en | k3 | chosen | 3 | | hi-deva,tr,en; hi-deva,en,tr; hi-deva,en,tr |
+| select | flores_mono | wm_hi->en | k3 | tpr_tau | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam |  |  |  | tau | 3 | 3.983 ± 1.283 | 5.436, 3.008, 3.503 |
+| steam | flores_mono | wm_en->es | all | auc_en | 3 | 0.837 ± 0.069 | 0.830, 0.910, 0.773 |
+| steam | flores_mono | wm_en->es | all | auc_es | 3 | 0.611 ± 0.015 | 0.599, 0.607, 0.628 |
+| steam | flores_mono | wm_en->es | all | auc_hi-deva | 3 | 0.437 ± 0.017 | 0.422, 0.456, 0.434 |
+| steam | flores_mono | wm_en->es | all | auc_max | 3 | 0.784 ± 0.052 | 0.761, 0.844, 0.748 |
+| steam | flores_mono | wm_en->es | all | auc_raw | 3 | 0.600 ± 0.006 | 0.607, 0.595, 0.598 |
+| steam | flores_mono | wm_en->es | all | auc_tr | 3 | 0.547 ± 0.097 | 0.659, 0.482, 0.501 |
+| steam | flores_mono | wm_en->es | all | tpr_raw | 3 | 0.062 ± 0.051 | 0.120, 0.030, 0.035 |
+| steam | flores_mono | wm_en->es | all | tpr_tau | 3 | 0.068 ± 0.086 | 0.000, 0.165, 0.040 |
+| steam | flores_mono | wm_en->es | changed | auc_en | 3 | 0.837 ± 0.069 | 0.830, 0.910, 0.773 |
+| steam | flores_mono | wm_en->es | changed | auc_es | 3 | 0.611 ± 0.015 | 0.599, 0.607, 0.628 |
+| steam | flores_mono | wm_en->es | changed | auc_hi-deva | 3 | 0.437 ± 0.017 | 0.422, 0.456, 0.434 |
+| steam | flores_mono | wm_en->es | changed | auc_max | 3 | 0.784 ± 0.052 | 0.761, 0.844, 0.748 |
+| steam | flores_mono | wm_en->es | changed | auc_raw | 3 | 0.600 ± 0.006 | 0.607, 0.595, 0.598 |
+| steam | flores_mono | wm_en->es | changed | auc_tr | 3 | 0.547 ± 0.097 | 0.659, 0.482, 0.501 |
+| steam | flores_mono | wm_en->es | changed | tpr_raw | 3 | 0.062 ± 0.051 | 0.120, 0.030, 0.035 |
+| steam | flores_mono | wm_en->es | changed | tpr_tau | 3 | 0.068 ± 0.086 | 0.000, 0.165, 0.040 |
+| steam | flores_mono | wm_en->hi | all | auc_en | 3 | 0.813 ± 0.070 | 0.814, 0.883, 0.743 |
+| steam | flores_mono | wm_en->hi | all | auc_es | 3 | 0.597 ± 0.035 | 0.608, 0.558, 0.625 |
+| steam | flores_mono | wm_en->hi | all | auc_hi-deva | 3 | 0.436 ± 0.031 | 0.408, 0.468, 0.433 |
+| steam | flores_mono | wm_en->hi | all | auc_max | 3 | 0.798 ± 0.020 | 0.807, 0.812, 0.775 |
+| steam | flores_mono | wm_en->hi | all | auc_raw | 3 | 0.489 ± 0.040 | 0.533, 0.454, 0.479 |
+| steam | flores_mono | wm_en->hi | all | auc_tr | 3 | 0.565 ± 0.072 | 0.635, 0.567, 0.492 |
+| steam | flores_mono | wm_en->hi | all | tpr_raw | 3 | 0.062 ± 0.048 | 0.060, 0.015, 0.110 |
+| steam | flores_mono | wm_en->hi | all | tpr_tau | 3 | 0.078 ± 0.086 | 0.000, 0.170, 0.065 |
+| steam | flores_mono | wm_en->hi | changed | auc_en | 3 | 0.813 ± 0.070 | 0.814, 0.883, 0.743 |
+| steam | flores_mono | wm_en->hi | changed | auc_es | 3 | 0.597 ± 0.035 | 0.608, 0.558, 0.625 |
+| steam | flores_mono | wm_en->hi | changed | auc_hi-deva | 3 | 0.436 ± 0.031 | 0.408, 0.468, 0.433 |
+| steam | flores_mono | wm_en->hi | changed | auc_max | 3 | 0.798 ± 0.020 | 0.807, 0.812, 0.775 |
+| steam | flores_mono | wm_en->hi | changed | auc_raw | 3 | 0.489 ± 0.040 | 0.533, 0.454, 0.479 |
+| steam | flores_mono | wm_en->hi | changed | auc_tr | 3 | 0.565 ± 0.072 | 0.635, 0.567, 0.492 |
+| steam | flores_mono | wm_en->hi | changed | tpr_raw | 3 | 0.062 ± 0.048 | 0.060, 0.015, 0.110 |
+| steam | flores_mono | wm_en->hi | changed | tpr_tau | 3 | 0.078 ± 0.086 | 0.000, 0.170, 0.065 |
+| steam | flores_mono | wm_es->en | all | auc_en | 3 | 0.700 ± 0.038 | 0.709, 0.732, 0.658 |
+| steam | flores_mono | wm_es->en | all | auc_es | 3 | 0.769 ± 0.004 | 0.769, 0.765, 0.773 |
+| steam | flores_mono | wm_es->en | all | auc_hi-deva | 3 | 0.439 ± 0.044 | 0.388, 0.468, 0.461 |
+| steam | flores_mono | wm_es->en | all | auc_max | 3 | 0.691 ± 0.011 | 0.680, 0.702, 0.691 |
+| steam | flores_mono | wm_es->en | all | auc_raw | 3 | 0.696 ± 0.048 | 0.704, 0.740, 0.645 |
+| steam | flores_mono | wm_es->en | all | auc_tr | 3 | 0.582 ± 0.066 | 0.654, 0.563, 0.527 |
+| steam | flores_mono | wm_es->en | all | tpr_raw | 3 | 0.055 ± 0.013 | 0.070, 0.045, 0.050 |
+| steam | flores_mono | wm_es->en | all | tpr_tau | 3 | 0.017 ± 0.021 | 0.000, 0.040, 0.010 |
+| steam | flores_mono | wm_es->en | changed | auc_en | 3 | 0.700 ± 0.038 | 0.709, 0.732, 0.658 |
+| steam | flores_mono | wm_es->en | changed | auc_es | 3 | 0.769 ± 0.004 | 0.769, 0.765, 0.773 |
+| steam | flores_mono | wm_es->en | changed | auc_hi-deva | 3 | 0.439 ± 0.044 | 0.388, 0.468, 0.461 |
+| steam | flores_mono | wm_es->en | changed | auc_max | 3 | 0.691 ± 0.011 | 0.680, 0.702, 0.691 |
+| steam | flores_mono | wm_es->en | changed | auc_raw | 3 | 0.696 ± 0.048 | 0.704, 0.740, 0.645 |
+| steam | flores_mono | wm_es->en | changed | auc_tr | 3 | 0.582 ± 0.066 | 0.654, 0.563, 0.527 |
+| steam | flores_mono | wm_es->en | changed | tpr_raw | 3 | 0.055 ± 0.013 | 0.070, 0.045, 0.050 |
+| steam | flores_mono | wm_es->en | changed | tpr_tau | 3 | 0.017 ± 0.021 | 0.000, 0.040, 0.010 |
+| steam | flores_mono | wm_hi->en | all | auc_en | 3 | 0.519 ± 0.041 | 0.471, 0.541, 0.544 |
+| steam | flores_mono | wm_hi->en | all | auc_es | 3 | 0.489 ± 0.024 | 0.517, 0.480, 0.471 |
+| steam | flores_mono | wm_hi->en | all | auc_hi-deva | 3 | 0.618 ± 0.044 | 0.616, 0.575, 0.664 |
+| steam | flores_mono | wm_hi->en | all | auc_max | 3 | 0.446 ± 0.032 | 0.416, 0.442, 0.479 |
+| steam | flores_mono | wm_hi->en | all | auc_raw | 3 | 0.512 ± 0.029 | 0.481, 0.537, 0.518 |
+| steam | flores_mono | wm_hi->en | all | auc_tr | 3 | 0.508 ± 0.019 | 0.487, 0.521, 0.517 |
+| steam | flores_mono | wm_hi->en | all | tpr_raw | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| steam | flores_mono | wm_hi->en | all | tpr_tau | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam | flores_mono | wm_hi->en | changed | auc_en | 3 | 0.519 ± 0.041 | 0.471, 0.541, 0.545 |
+| steam | flores_mono | wm_hi->en | changed | auc_es | 3 | 0.489 ± 0.024 | 0.517, 0.480, 0.471 |
+| steam | flores_mono | wm_hi->en | changed | auc_hi-deva | 3 | 0.619 ± 0.045 | 0.616, 0.575, 0.665 |
+| steam | flores_mono | wm_hi->en | changed | auc_max | 3 | 0.447 ± 0.033 | 0.416, 0.442, 0.481 |
+| steam | flores_mono | wm_hi->en | changed | auc_raw | 3 | 0.512 ± 0.029 | 0.481, 0.537, 0.519 |
+| steam | flores_mono | wm_hi->en | changed | auc_tr | 3 | 0.508 ± 0.019 | 0.487, 0.521, 0.517 |
+| steam | flores_mono | wm_hi->en | changed | tpr_raw | 3 | 0.002 ± 0.003 | 0.000, 0.000, 0.005 |
+| steam | flores_mono | wm_hi->en | changed | tpr_tau | 3 | 0.000 ± 0.000 | 0.000, 0.000, 0.000 |
+| steam | flores_mono | wm_hi->en | copied | auc_en | 1 | 0.350 | 0.350 |
+| steam | flores_mono | wm_hi->en | copied | auc_es | 1 | 0.510 | 0.510 |
+| steam | flores_mono | wm_hi->en | copied | auc_hi-deva | 1 | 0.423 | 0.423 |
+| steam | flores_mono | wm_hi->en | copied | auc_max | 1 | 0.070 | 0.070 |
+| steam | flores_mono | wm_hi->en | copied | auc_raw | 1 | 0.297 | 0.297 |
+| steam | flores_mono | wm_hi->en | copied | auc_tr | 1 | 0.483 | 0.483 |
+| steam | flores_mono | wm_hi->en | copied | tpr_raw | 1 | 0.000 | 0.000 |
+| steam | flores_mono | wm_hi->en | copied | tpr_tau | 1 | 0.000 | 0.000 |
 
 ## flores_7b (replicates [0, 1, 2])
 

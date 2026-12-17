@@ -1,0 +1,8 @@
+NVIDIA L40S
+ok    KGW configs/kgw.json on gluecos_mt_14b_cuda: max |z - stored z| = 0 over 12 texts
+ok    KGW configs/rep1/kgw.json on gluecos_mt_14b_r1_cuda: max |z - stored z| = 0 over 12 texts
+ok    Unigram configs/unigram.json on gluecos_mt_7b_unigram_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/xsir.json on gluecos_mt_7b_xsir_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/sirm.json on gluecos_mt_7b_sirm_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/rep1/xsir.json on gluecos_mt_7b_xsir_r1_cuda: max |z - stored z| = 0 over 12 texts
+ALLOK

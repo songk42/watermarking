@@ -1,0 +1,16 @@
+replicate: sampling seed 42, watermark configs /mmfs1/gscratch/dynamicsai/songk42/watermarking/configs
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [01:43<12:03, 103.40s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [03:51<11:48, 118.02s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [05:54<10:01, 120.26s/it]Loading checkpoint shards:  50%|█████     | 4/8 [07:57<08:05, 121.25s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [09:54<05:59, 119.90s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [11:40<03:49, 114.98s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [13:28<01:52, 112.72s/it]Loading checkpoint shards: 100%|██████████| 8/8 [13:58<00:00, 86.33s/it] Loading checkpoint shards: 100%|██████████| 8/8 [13:58<00:00, 104.77s/it]
+184 texts x 5 languages: ['en', 'es', 'hi-deva', 'hinglish', 'tr']
+16/184 506s
+32/184 499s
+48/184 799s
+64/184 616s
+80/184 550s
+96/184 515s
+112/184 694s
+128/184 580s
+144/184 783s
+160/184 930s
+176/184 683s
+184/184 219s

@@ -1,0 +1,21 @@
+replicate: sampling seed 44, watermark configs /mmfs1/gscratch/dynamicsai/songk42/watermarking/configs/rep2
+  nllb-200-distilled-1.3B es->en: 800 texts, 4602 new sentences, 109s
+  nllb-200-distilled-1.3B hi->en: 800 texts, 2197 new sentences, 41s
+  nllb-200-distilled-1.3B en->es: 800 texts, 6899 new sentences, 157s
+  nllb-200-distilled-1.3B en->hi: 800 texts, 6899 new sentences, 162s
+  nllb-200-distilled-600M en->es: 1800 texts, 6849 new sentences, 102s
+  nllb-200-distilled-600M en->hi-deva: 1800 texts, 6849 new sentences, 100s
+  nllb-200-distilled-600M en->tr: 1800 texts, 6849 new sentences, 98s
+  nllb-200-distilled-600M es->en: 1000 texts, 6944 new sentences, 83s
+  nllb-200-distilled-600M es->hi-deva: 1000 texts, 6944 new sentences, 107s
+  nllb-200-distilled-600M es->tr: 1000 texts, 6944 new sentences, 99s
+  nllb-200-distilled-600M hi->en: 800 texts, 6912 new sentences, 89s
+  nllb-200-distilled-600M hi->es: 800 texts, 6912 new sentences, 101s
+  nllb-200-distilled-600M hi->tr: 800 texts, 6912 new sentences, 110s
+  nllb-200-distilled-600M hi-deva->en: 200 texts, 0 new sentences, 0s
+  nllb-200-distilled-600M hi-deva->es: 200 texts, 0 new sentences, 0s
+  nllb-200-distilled-600M hi-deva->tr: 200 texts, 0 new sentences, 0s
+flores_mono_14b_r2_nllb_cuda (kgw): detection 350s
+flores_mono_14b_unigram_r2_nllb_cuda (unigram): detection 42s
+flores_mono_14b_xsir_r2_nllb_cuda (xsir): detection 3210s
+flores_mono_14b_sirm_r2_nllb_cuda (sirm): detection 3204s

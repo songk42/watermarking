@@ -1,0 +1,101 @@
+replicate: sampling seed 42, watermark configs /mmfs1/gscratch/dynamicsai/songk42/watermarking/configs
+Qwen/Qwen2.5-14B-Instruct kgw: 2363 texts, 18798 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 194s
+replicate: sampling seed 42, watermark configs /mmfs1/gscratch/dynamicsai/songk42/watermarking/configs
+Qwen/Qwen2.5-14B-Instruct unigram: 2364 texts, 0 distinct previous tokens, max |recomputed z - stored z| = 0.0005, 129s
+replicate: sampling seed 42, watermark configs /mmfs1/gscratch/dynamicsai/songk42/watermarking/configs
+
+=== third_gluecos_mt_14b_cuda (kgw, unique) ===
+source   lang subset      n |   AUC TPR@1% | thr
+wm_en    de   all       141 | 0.422  0.021 | 1.66
+wm_en    de   changed   141 | 0.422  0.021 | 1.66
+wm_hi    de   all       141 | 0.604  0.099 | 1.66
+wm_hi    de   changed   140 | 0.601  0.093 | 1.66
+wm_en    tr   all       141 | 0.575  0.035 | 2.14
+wm_en    tr   changed   141 | 0.575  0.035 | 2.14
+wm_hi    tr   all       141 | 0.596  0.064 | 2.14
+wm_hi    tr   changed   139 | 0.591  0.058 | 2.14
+wm_en    zh   all       141 | 0.623  0.043 | 2.61
+wm_en    zh   changed   138 | 0.619  0.029 | 2.61
+wm_hi    zh   all       141 | 0.597  0.050 | 2.61
+wm_hi    zh   changed   133 | 0.580  0.015 | 2.61
+
+=== third_lince_spaeng_14b_cuda (kgw, unique) ===
+source   lang subset      n |   AUC TPR@1% | thr
+wm_cs    de   all       112 | 0.665  0.143 | 2.08
+wm_cs    de   changed   111 | 0.662  0.135 | 2.08
+wm_cs    tr   all       112 | 0.678  0.062 | 2.57
+wm_cs    tr   changed   110 | 0.673  0.045 | 2.57
+wm_cs    zh   all       112 | 0.631  0.036 | 2.29
+wm_cs    zh   changed   111 | 0.628  0.036 | 2.29
+
+=== third_gluecos_mt_14b_unigram_cuda (kgw, unique) ===
+source   lang subset      n |   AUC TPR@1% | thr
+wm_en    de   all       141 | 0.528  0.007 | 2.12
+wm_en    de   changed   141 | 0.528  0.007 | 2.12
+wm_hi    de   all       141 | 0.605  0.021 | 2.12
+wm_hi    de   changed   140 | 0.602  0.014 | 2.12
+wm_en    tr   all       141 | 0.548  0.000 | 2.19
+wm_en    tr   changed   140 | 0.545  0.000 | 2.19
+wm_hi    tr   all       141 | 0.519  0.021 | 2.19
+wm_hi    tr   changed   140 | 0.515  0.014 | 2.19
+wm_en    zh   all       141 | 0.443  0.028 | 2.39
+wm_en    zh   changed   140 | 0.439  0.021 | 2.39
+wm_hi    zh   all       141 | 0.464  0.021 | 2.39
+wm_hi    zh   changed   138 | 0.455  0.007 | 2.39
+
+=== third_lince_spaeng_14b_unigram_cuda (kgw, unique) ===
+source   lang subset      n |   AUC TPR@1% | thr
+wm_cs    de   all       112 | 0.592  0.000 | 2.24
+wm_cs    de   changed   112 | 0.592  0.000 | 2.24
+wm_cs    tr   all       112 | 0.607  0.054 | 1.60
+wm_cs    tr   changed   111 | 0.603  0.045 | 1.60
+wm_cs    zh   all       112 | 0.643  0.062 | 2.05
+wm_cs    zh   changed   111 | 0.640  0.054 | 2.05
+
+=== third_gluecos_mt_14b_xsir_cuda (mean, results) ===
+source   lang subset      n |   AUC TPR@1% | thr
+wm_en    de   all       141 | 0.666  0.092 | 1.76
+wm_en    de   changed   140 | 0.666  0.093 | 1.76
+wm_hi    de   all       141 | 0.687  0.050 | 1.76
+wm_hi    de   changed   140 | 0.685  0.050 | 1.76
+wm_en    tr   all       141 | 0.659  0.092 | 2.10
+wm_en    tr   changed   139 | 0.664  0.094 | 2.10
+wm_hi    tr   all       141 | 0.638  0.071 | 2.10
+wm_hi    tr   changed   141 | 0.638  0.071 | 2.10
+wm_en    zh   all       141 | 0.471  0.014 | 2.08
+wm_en    zh   changed   141 | 0.471  0.014 | 2.08
+wm_hi    zh   all       141 | 0.480  0.014 | 2.08
+wm_hi    zh   changed   139 | 0.480  0.014 | 2.08
+
+=== third_lince_spaeng_14b_xsir_cuda (mean, results) ===
+source   lang subset      n |   AUC TPR@1% | thr
+wm_cs    de   all       112 | 0.836  0.009 | 3.59
+wm_cs    de   changed   112 | 0.836  0.009 | 3.59
+wm_cs    tr   all       112 | 0.780  0.062 | 3.06
+wm_cs    tr   changed   112 | 0.780  0.062 | 3.06
+wm_cs    zh   all       112 | 0.704  0.018 | 3.58
+wm_cs    zh   changed   112 | 0.704  0.018 | 3.58
+
+=== third_gluecos_mt_14b_sirm_cuda (mean, results) ===
+source   lang subset      n |   AUC TPR@1% | thr
+wm_en    de   all       141 | 0.630  0.021 | 1.90
+wm_en    de   changed   141 | 0.630  0.021 | 1.90
+wm_hi    de   all       141 | 0.624  0.057 | 1.90
+wm_hi    de   changed   140 | 0.622  0.050 | 1.90
+wm_en    tr   all       141 | 0.647  0.014 | 2.62
+wm_en    tr   changed   141 | 0.647  0.014 | 2.62
+wm_hi    tr   all       141 | 0.661  0.028 | 2.62
+wm_hi    tr   changed   141 | 0.661  0.028 | 2.62
+wm_en    zh   all       141 | 0.602  0.035 | 2.52
+wm_en    zh   changed   140 | 0.599  0.029 | 2.52
+wm_hi    zh   all       140 | 0.569  0.036 | 2.52
+wm_hi    zh   changed   139 | 0.566  0.036 | 2.52
+
+=== third_lince_spaeng_14b_sirm_cuda (mean, results) ===
+source   lang subset      n |   AUC TPR@1% | thr
+wm_cs    de   all       111 | 0.766  0.045 | 2.94
+wm_cs    de   changed   109 | 0.762  0.037 | 2.94
+wm_cs    tr   all       112 | 0.782  0.134 | 2.11
+wm_cs    tr   changed   111 | 0.780  0.126 | 2.11
+wm_cs    zh   all       112 | 0.464  0.071 | 1.62
+wm_cs    zh   changed   110 | 0.457  0.073 | 1.62

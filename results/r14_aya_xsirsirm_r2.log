@@ -1,0 +1,12 @@
+replicate: sampling seed 44, watermark configs /mmfs1/gscratch/dynamicsai/songk42/watermarking/configs/rep2
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:09,  3.28s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:08<00:08,  4.39s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:12<00:04,  4.30s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:15<00:00,  3.68s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:15<00:00,  3.85s/it]
+attack: 1012 translations, 795s
+back-translation into en: 1406 texts, 572s
+back-translation into es: 1406 texts, 682s
+back-translation into hi-deva: 1406 texts, 1623s
+back-translation into hinglish: 1406 texts, 2130s
+back-translation into tr: 1406 texts, 847s
+gluecos_mt_14b_xsir_r2_aya_cuda (xsir): detection 639s
+lince_spaeng_14b_xsir_r2_aya_cuda (xsir): detection 485s
+gluecos_mt_14b_sirm_r2_aya_cuda (sirm): detection 595s
+lince_spaeng_14b_sirm_r2_aya_cuda (sirm): detection 466s

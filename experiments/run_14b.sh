@@ -10,6 +10,7 @@
 # 6-hour jobs each; the scripts resume from their output file, and a partly written last line is dropped first.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+source experiments/cluster.sh
 REP=${1:?replicate number}; NLLB_AFTER=${2:-}
 if [ "$REP" = 0 ]; then R=""; export WM_SEED=42 WM_CONFIG_DIR=$PWD/configs
 else R=_r$REP; export WM_SEED=$((42 + REP)) WM_CONFIG_DIR=$PWD/configs/rep$REP; fi
@@ -18,7 +19,7 @@ PY=".venv/bin/python"; M=Qwen/Qwen2.5-14B-Instruct
 ALL=()
 sub() {  # sub <job name> <mem> <dependency or ''> <command>; DRY=1 prints instead of submitting
   if [ -n "${DRY:-}" ]; then echo "[$1${R:-_r0} mem=$2 dep=$3] $4" >&2; echo "DRY_$1"; return; fi
-  local j; j=$(sbatch --parsable -p mit_normal_gpu --gres=gpu:l40s:1 -c 4 --mem=$2 -t 6:00:00 ${3:+-d $3} \
+  local j; j=$(sbatch --parsable $GPU_SBATCH -c 4 --mem=$2 -t $JOB_TIME ${3:+-d $3} \
     --export=ALL,WM_SEED=$WM_SEED,WM_CONFIG_DIR=$WM_CONFIG_DIR -J $1${R:-_r0} -o results/$1${R:-_r0}.log --wrap "$4")
   echo $j
 }
@@ -73,7 +74,7 @@ if [ "$REP" = 0 ]; then
   t2=$(third r14_third_sir afterok:${CSJ[xsirgluecos_mt]}:${CSJ[xsirlince_spaeng]}:${CSJ[sirmgluecos_mt]}:${CSJ[sirmlince_spaeng]} xsir sirm)
   files=""; fams=""; for m in kgw unigram xsir sirm; do for d in gluecos_mt lince_spaeng; do
     files+=" third_${d}_14b$(sfx $m)_cuda"; fams+=" $([ $m = kgw ] || [ $m = unigram ] && echo kgw || echo mean)"; done; done
-  t3=$([ -n "${DRY:-}" ] && echo DRY_t3 || sbatch --parsable -p mit_normal_gpu --gres=gpu:l40s:1 -c 2 --mem=16G -t 1:00:00 -J r14_third_score -o results/r14_third_score.log \
+  t3=$([ -n "${DRY:-}" ] && echo DRY_t3 || sbatch --parsable $GPU_SBATCH -c 2 --mem=16G -t 1:00:00 -J r14_third_score -o results/r14_third_score.log \
     --dependency=afterok:$t1:$t2 --wrap "$PY experiments/rescore_unique.py --method kgw --model $M --steam third_gluecos_mt_14b_cuda third_lince_spaeng_14b_cuda && $PY experiments/rescore_unique.py --method unigram --model $M --steam third_gluecos_mt_14b_unigram_cuda third_lince_spaeng_14b_unigram_cuda && cd experiments && ../$PY third_lang.py score --files$files --families$fams --json ../results/replicates/third_lang_14b_r0.json")
   # unwatermarked 14B baselines (FLORES waits for the KGW FLORES generation it mirrors), then quality scoring
   ALL+=($t1 $t2 $t3)

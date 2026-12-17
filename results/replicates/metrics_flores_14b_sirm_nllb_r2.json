@@ -1,0 +1,521 @@
+{
+ "gamma_l": {
+  "en": -0.009011811350381337,
+  "es": 0.012033496432946603,
+  "hi-deva": -0.012563359236504047
+ },
+ "n_negatives": 300,
+ "rows": [
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_en",
+   "subset": "all",
+   "n": 200,
+   "auc": 0.91635,
+   "auc_ci": [
+    0.8914766666666666,
+    0.9381004166666667
+   ],
+   "tpr_1pct": 0.26,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9580833333333333,
+   "tpr_1pct_lang": 0.71
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_en",
+   "subset": "in target language",
+   "n": 199,
+   "auc": 0.9161139028475712,
+   "auc_ci": [
+    0.8890196817420436,
+    0.9388103015075376
+   ],
+   "tpr_1pct": 0.2613065326633166,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9583082077051926,
+   "tpr_1pct_lang": 0.7135678391959799
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_en",
+   "subset": "other language",
+   "n": 1,
+   "auc": 0.9633333333333334,
+   "auc_ci": [
+    0.94,
+    0.98
+   ],
+   "tpr_1pct": 0.0,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9133333333333333,
+   "tpr_1pct_lang": 0.0
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_en->es",
+   "subset": "all",
+   "n": 200,
+   "auc": 0.559625,
+   "auc_ci": [
+    0.5120197916666667,
+    0.6110283333333333
+   ],
+   "tpr_1pct": 0.0,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.5326333333333333,
+   "tpr_1pct_lang": 0.025
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_en->es",
+   "subset": "changed",
+   "n": 200,
+   "auc": 0.559625,
+   "auc_ci": [
+    0.5120197916666667,
+    0.6110283333333333
+   ],
+   "tpr_1pct": 0.0,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.5326333333333333,
+   "tpr_1pct_lang": 0.025
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_en->hi",
+   "subset": "all",
+   "n": 200,
+   "auc": 0.483125,
+   "auc_ci": [
+    0.4280702083333333,
+    0.541911875
+   ],
+   "tpr_1pct": 0.005,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.5155666666666666,
+   "tpr_1pct_lang": 0.09
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_en->hi",
+   "subset": "changed",
+   "n": 200,
+   "auc": 0.483125,
+   "auc_ci": [
+    0.4280702083333333,
+    0.541911875
+   ],
+   "tpr_1pct": 0.005,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.5155666666666666,
+   "tpr_1pct_lang": 0.09
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_es",
+   "subset": "all",
+   "n": 200,
+   "auc": 0.8951,
+   "auc_ci": [
+    0.8664604166666667,
+    0.920785
+   ],
+   "tpr_1pct": 0.13,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9326166666666666,
+   "tpr_1pct_lang": 0.56
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_es",
+   "subset": "in target language",
+   "n": 200,
+   "auc": 0.8951,
+   "auc_ci": [
+    0.8664604166666667,
+    0.920785
+   ],
+   "tpr_1pct": 0.13,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9326166666666666,
+   "tpr_1pct_lang": 0.56
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_es->en",
+   "subset": "all",
+   "n": 200,
+   "auc": 0.5951666666666666,
+   "auc_ci": [
+    0.54443625,
+    0.6468527083333334
+   ],
+   "tpr_1pct": 0.015,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.6272666666666666,
+   "tpr_1pct_lang": 0.09
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_es->en",
+   "subset": "changed",
+   "n": 200,
+   "auc": 0.5951666666666666,
+   "auc_ci": [
+    0.54443625,
+    0.6468527083333334
+   ],
+   "tpr_1pct": 0.015,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.6272666666666666,
+   "tpr_1pct_lang": 0.09
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_hi",
+   "subset": "all",
+   "n": 200,
+   "auc": 0.7908833333333334,
+   "auc_ci": [
+    0.7465185416666668,
+    0.8302116666666668
+   ],
+   "tpr_1pct": 0.115,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.7421,
+   "tpr_1pct_lang": 0.015
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_hi",
+   "subset": "in target language",
+   "n": 200,
+   "auc": 0.7908833333333334,
+   "auc_ci": [
+    0.7465185416666668,
+    0.8302116666666668
+   ],
+   "tpr_1pct": 0.115,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.7421,
+   "tpr_1pct_lang": 0.015
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_hi->en",
+   "subset": "all",
+   "n": 200,
+   "auc": 0.611,
+   "auc_ci": [
+    0.5580029166666668,
+    0.6636274999999999
+   ],
+   "tpr_1pct": 0.08,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.6035666666666667,
+   "tpr_1pct_lang": 0.01
+  },
+  {
+   "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+   "condition": "wm_hi->en",
+   "subset": "changed",
+   "n": 200,
+   "auc": 0.611,
+   "auc_ci": [
+    0.5580029166666668,
+    0.6636274999999999
+   ],
+   "tpr_1pct": 0.08,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.6035666666666667,
+   "tpr_1pct_lang": 0.01
+  }
+ ],
+ "steam": {
+  "gamma_bt": {
+   "en": -0.012389452615900198,
+   "es": 0.015301258433858113,
+   "hi-deva": -0.003608053550251113,
+   "tr": 0.021897014566992157
+  },
+  "tau": 3.3683124680056733,
+  "n_negatives": 300,
+  "languages": [
+   "en",
+   "es",
+   "hi-deva",
+   "tr"
+  ],
+  "rows": [
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_en->es",
+    "subset": "all",
+    "n": 200,
+    "auc_raw": 0.5326333333333333,
+    "tpr_raw": 0.025,
+    "auc_max": 0.8655333333333334,
+    "tpr_tau": 0.195,
+    "auc_per_language": {
+     "en": 0.90435,
+     "es": 0.53925,
+     "hi-deva": 0.5034833333333333,
+     "tr": 0.5266833333333333
+    },
+    "best_language": {
+     "hi-deva": 25,
+     "en": 167,
+     "raw": 8
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_en->es",
+    "subset": "changed",
+    "n": 200,
+    "auc_raw": 0.5326333333333333,
+    "tpr_raw": 0.025,
+    "auc_max": 0.8655333333333334,
+    "tpr_tau": 0.195,
+    "auc_per_language": {
+     "en": 0.90435,
+     "es": 0.53925,
+     "hi-deva": 0.5034833333333333,
+     "tr": 0.5266833333333333
+    },
+    "best_language": {
+     "hi-deva": 25,
+     "en": 167,
+     "raw": 8
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_en->hi",
+    "subset": "all",
+    "n": 200,
+    "auc_raw": 0.5155666666666666,
+    "tpr_raw": 0.09,
+    "auc_max": 0.83295,
+    "tpr_tau": 0.13,
+    "auc_per_language": {
+     "en": 0.8543166666666666,
+     "es": 0.5682333333333334,
+     "hi-deva": 0.49293333333333333,
+     "tr": 0.5655
+    },
+    "best_language": {
+     "raw": 34,
+     "en": 128,
+     "es": 25,
+     "tr": 13
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_en->hi",
+    "subset": "changed",
+    "n": 200,
+    "auc_raw": 0.5155666666666666,
+    "tpr_raw": 0.09,
+    "auc_max": 0.83295,
+    "tpr_tau": 0.13,
+    "auc_per_language": {
+     "en": 0.8543166666666666,
+     "es": 0.5682333333333334,
+     "hi-deva": 0.49293333333333333,
+     "tr": 0.5655
+    },
+    "best_language": {
+     "raw": 34,
+     "en": 128,
+     "es": 25,
+     "tr": 13
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_es->en",
+    "subset": "all",
+    "n": 200,
+    "auc_raw": 0.6272666666666666,
+    "tpr_raw": 0.09,
+    "auc_max": 0.7744833333333333,
+    "tpr_tau": 0.055,
+    "auc_per_language": {
+     "en": 0.5864833333333334,
+     "es": 0.8819666666666667,
+     "hi-deva": 0.5371,
+     "tr": 0.56465
+    },
+    "best_language": {
+     "es": 150,
+     "en": 28,
+     "hi-deva": 20,
+     "tr": 2
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_es->en",
+    "subset": "changed",
+    "n": 200,
+    "auc_raw": 0.6272666666666666,
+    "tpr_raw": 0.09,
+    "auc_max": 0.7744833333333333,
+    "tpr_tau": 0.055,
+    "auc_per_language": {
+     "en": 0.5864833333333334,
+     "es": 0.8819666666666667,
+     "hi-deva": 0.5371,
+     "tr": 0.56465
+    },
+    "best_language": {
+     "es": 150,
+     "en": 28,
+     "hi-deva": 20,
+     "tr": 2
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_hi->en",
+    "subset": "all",
+    "n": 200,
+    "auc_raw": 0.6035666666666667,
+    "tpr_raw": 0.01,
+    "auc_max": 0.5394833333333333,
+    "tpr_tau": 0.005,
+    "auc_per_language": {
+     "en": 0.5560666666666667,
+     "es": 0.6116333333333334,
+     "hi-deva": 0.6329333333333333,
+     "tr": 0.5859
+    },
+    "best_language": {
+     "es": 69,
+     "hi-deva": 57,
+     "en": 63,
+     "tr": 11
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_hi->en",
+    "subset": "changed",
+    "n": 200,
+    "auc_raw": 0.6035666666666667,
+    "tpr_raw": 0.01,
+    "auc_max": 0.5394833333333333,
+    "tpr_tau": 0.005,
+    "auc_per_language": {
+     "en": 0.5560666666666667,
+     "es": 0.6116333333333334,
+     "hi-deva": 0.6329333333333333,
+     "tr": 0.5859
+    },
+    "best_language": {
+     "es": 69,
+     "hi-deva": 57,
+     "en": 63,
+     "tr": 11
+    }
+   }
+  ],
+  "selected": [
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_en->es",
+    "n_test": 100,
+    "k1": {
+     "chosen": [
+      "en"
+     ],
+     "auc": 0.8966666666666666,
+     "tpr_tau": 0.41,
+     "tau": 2.61689861861211
+    },
+    "k3": {
+     "chosen": [
+      "en",
+      "hi-deva",
+      "es"
+     ],
+     "auc": 0.8725333333333334,
+     "tpr_tau": 0.35,
+     "tau": 2.8270893578784446
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_en->hi",
+    "n_test": 100,
+    "k1": {
+     "chosen": [
+      "en"
+     ],
+     "auc": 0.8688,
+     "tpr_tau": 0.26,
+     "tau": 2.61689861861211
+    },
+    "k3": {
+     "chosen": [
+      "en",
+      "es",
+      "hi-deva"
+     ],
+     "auc": 0.825,
+     "tpr_tau": 0.25,
+     "tau": 2.8270893578784446
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_es->en",
+    "n_test": 100,
+    "k1": {
+     "chosen": [
+      "es"
+     ],
+     "auc": 0.8595666666666667,
+     "tpr_tau": 0.17,
+     "tau": 2.641416183744784
+    },
+    "k3": {
+     "chosen": [
+      "es",
+      "en",
+      "hi-deva"
+     ],
+     "auc": 0.7987333333333333,
+     "tpr_tau": 0.11,
+     "tau": 2.8270893578784446
+    }
+   },
+   {
+    "file": "flores_mono_14b_sirm_r2_nllb_cuda",
+    "condition": "wm_hi->en",
+    "n_test": 100,
+    "k1": {
+     "chosen": [
+      "hi-deva"
+     ],
+     "auc": 0.6399666666666667,
+     "tpr_tau": 0.0,
+     "tau": 2.5754852351021342
+    },
+    "k3": {
+     "chosen": [
+      "hi-deva",
+      "es",
+      "tr"
+     ],
+     "auc": 0.6271,
+     "tpr_tau": 0.0,
+     "tau": 3.3683124680056733
+    }
+   }
+  ]
+ }
+}

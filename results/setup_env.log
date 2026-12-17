@@ -1,0 +1,137 @@
+Resolved 59 packages in 3.93s
+Downloading nvidia-cudnn-cu12 (634.0MiB)
+Downloading triton (241.4MiB)
+Downloading nvidia-cublas-cu12 (346.6MiB)
+Downloading torch (731.2MiB)
+ Downloaded triton
+Downloading nvidia-cufft-cu12 (201.7MiB)
+ Downloaded nvidia-cublas-cu12
+Downloading nvidia-cusparse-cu12 (197.8MiB)
+ Downloaded nvidia-cufft-cu12
+Downloading nvidia-nccl-cu12 (179.9MiB)
+ Downloaded nvidia-cusparse-cu12
+Downloading nvidia-cusparselt-cu12 (143.1MiB)
+ Downloaded nvidia-nccl-cu12
+Downloading nvidia-cusolver-cu12 (122.0MiB)
+ Downloaded nvidia-cudnn-cu12
+Downloading nvidia-curand-cu12 (53.7MiB)
+ Downloaded nvidia-cusparselt-cu12
+Downloading pyarrow (52.5MiB)
+ Downloaded nvidia-curand-cu12
+Downloading scipy (33.7MiB)
+ Downloaded nvidia-cusolver-cu12
+Downloading nvidia-cuda-nvrtc-cu12 (23.5MiB)
+ Downloaded pyarrow
+Downloading nvidia-nvjitlink-cu12 (20.1MiB)
+ Downloaded scipy
+ Downloaded nvidia-nvjitlink-cu12
+Downloading numpy (16.1MiB)
+Downloading nvidia-cuda-cupti-cu12 (13.2MiB)
+ Downloaded nvidia-cuda-cupti-cu12
+ Downloaded nvidia-cuda-nvrtc-cu12
+Downloading transformers (9.9MiB)
+Downloading matplotlib (9.4MiB)
+ Downloaded numpy
+Downloading scikit-learn (8.9MiB)
+ Downloaded scikit-learn
+Downloading pillow (6.8MiB)
+ Downloaded transformers
+Downloading fonttools (6.5MiB)
+ Downloaded pillow
+Downloading sympy (5.9MiB)
+ Downloaded matplotlib
+Downloading hf-xet (4.2MiB)
+ Downloaded fonttools
+ Downloaded hf-xet
+Downloading tokenizers (3.0MiB)
+Downloading networkx (2.0MiB)
+ Downloaded tokenizers
+Downloading sentencepiece (1.6MiB)
+ Downloaded sentencepiece
+Downloading kiwisolver (1.4MiB)
+ Downloaded kiwisolver
+ Downloaded sympy
+ Downloaded networkx
+ Downloaded torch
+Prepared 59 packages in 1m 25s
+Installed 59 packages in 4.19s
+ + accelerate==1.16.0
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + cloudpickle==3.1.3
+ + contourpy==1.3.3
+ + cycler==0.12.1
+ + filelock==4.6.0
+ + fonttools==4.69.1
+ + fsspec==2026.9.0
+ + hf-xet==1.8.2
+ + huggingface-hub==0.36.2
+ + idna==3.22
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + kiwisolver==1.5.1
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + mpmath==1.3.0
+ + narwhals==2.31.0
+ + networkx==3.6.1
+ + numpy==2.4.6
+ + nvidia-cublas-cu12==12.4.5.8
+ + nvidia-cuda-cupti-cu12==12.4.127
+ + nvidia-cuda-nvrtc-cu12==12.4.127
+ + nvidia-cuda-runtime-cu12==12.4.127
+ + nvidia-cudnn-cu12==9.1.0.70
+ + nvidia-cufft-cu12==11.2.1.3
+ + nvidia-curand-cu12==10.3.5.147
+ + nvidia-cusolver-cu12==11.6.1.9
+ + nvidia-cusparse-cu12==12.3.1.170
+ + nvidia-cusparselt-cu12==0.6.2
+ + nvidia-nccl-cu12==2.21.5
+ + nvidia-nvjitlink-cu12==12.4.127
+ + nvidia-nvtx-cu12==12.4.127
+ + packaging==26.4
+ + pillow==13.0.0
+ + protobuf==7.37.0
+ + psutil==7.2.2
+ + pyarrow==26.0.1
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + pyyaml==6.0.4
+ + regex==2026.12.10
+ + requests==2.34.2
+ + safetensors==0.8.0
+ + scikit-learn==1.9.1
+ + scipy==1.17.1
+ + sentence-transformers==3.4.1
+ + sentencepiece==0.2.3
+ + sympy==1.13.1
+ + threadpoolctl==3.8.0
+ + tokenizers==0.21.4
+ + torch==2.6.0
+ + tqdm==4.70.1
+ + transformers==4.51.3
+ + triton==3.2.0
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + urllib3==2.8.0
+NVIDIA A40, 580.196.11
+HF_HOME=/mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface
+ok    GLUECoS MT_EN_HI: 141 snippets match results/gluecos_mt_14b_cuda.jsonl
+ok    LinCE spaeng: 112 snippets match results/lince_spaeng_14b_cuda.jsonl
+ok    FLORES-200: 200 articles match results/flores_mono_7b_cuda.jsonl
+ok    Qwen/Qwen2.5-14B-Instruct: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--Qwen--Qwen2.5-14B-Instruct/snapshots/cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8
+ok    Qwen/Qwen2.5-7B-Instruct: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28
+ok    Qwen/Qwen2.5-1.5B-Instruct: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct/snapshots/989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+ok    facebook/nllb-200-distilled-1.3B: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--facebook--nllb-200-distilled-1.3B/snapshots/7be3e24664b38ce1cac29b8aeed6911aa0cf0576
+ok    facebook/nllb-200-distilled-600M: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--facebook--nllb-200-distilled-600M/snapshots/f8d333a098d19b4fd9a8b18f94170487ad3f821d
+ok    sentence-transformers/paraphrase-multilingual-mpnet-base-v2: /mmfs1/gscratch/dynamicsai/songk42/.cache/huggingface/hub/models--sentence-transformers--paraphrase-multilingual-mpnet-base-v2/snapshots/4328cf26390c98c5e3c738b4460a05b95f4911f5
+FAIL  CohereLabs/aya-expanse-8b: not in cache (LocalEntryNotFoundError)
+FAIL  meta-llama/Llama-3.1-8B: not in cache (LocalEntryNotFoundError)
+FAIL  KGW configs/kgw.json on gluecos_mt_14b_cuda: max |z - stored z| = 7.4 over 12 texts
+FAIL  KGW configs/rep1/kgw.json on gluecos_mt_14b_r1_cuda: max |z - stored z| = 6.3 over 12 texts
+ok    Unigram configs/unigram.json on gluecos_mt_7b_unigram_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/xsir.json on gluecos_mt_7b_xsir_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/sirm.json on gluecos_mt_7b_sirm_cuda: max |z - stored z| = 0 over 12 texts
+ok    XSIR configs/rep1/xsir.json on gluecos_mt_7b_xsir_r1_cuda: max |z - stored z| = 0 over 12 texts
+
+4 check(s) failed

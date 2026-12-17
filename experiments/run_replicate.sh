@@ -3,9 +3,10 @@
 # (configs/rep<rep>/, from experiments/make_replicate.py). Replicate 0 is the original run.
 # Usage: experiments/run_replicate.sh <rep> [jobid that this replicate's NLLB job must wait for]
 # Outputs carry the suffix _r<rep>, e.g. results/gluecos_mt_7b_xsir_r1_cuda.jsonl, results/flores_mono_7b_r1_nllb_cuda.jsonl.
-# About 20 jobs and 45 GPU-hours per replicate (mit_normal_gpu allows 64 queued jobs and 2 GPUs per user).
+# About 20 jobs and 45 GPU-hours per replicate (MIT: mit_normal_gpu allowed 64 queued jobs and 2 GPUs per user).
 set -euo pipefail
 cd "$(dirname "$0")/.."
+source experiments/cluster.sh
 REP=${1:?replicate number}; NLLB_AFTER=${2:-}
 test -f configs/rep$REP/kgw.json || { echo "run: .venv/bin/python experiments/make_replicate.py $REP" >&2; exit 1; }
 export WM_SEED=$((42 + REP)) WM_CONFIG_DIR=$PWD/configs/rep$REP
@@ -14,7 +15,7 @@ PY=".venv/bin/python"
 WIDE_A="de pt it ru zh ko ar id"; WIDE_B="vi sw bn mr ur ur-roman fr ja"   # the 21-language pool, in two halves
 sub() {  # sub <job name> <mem> <dependency or ''> <command>; DRY=1 prints instead of submitting
   if [ -n "${DRY:-}" ]; then echo "[$1$R mem=$2 dep=$3] $4" >&2; echo "DRY_$1"; return; fi
-  sbatch --parsable -p mit_normal_gpu --gres=gpu:l40s:1 -c 4 --mem=$2 -t 6:00:00 ${3:+-d $3} \
+  sbatch --parsable $GPU_SBATCH -c 4 --mem=$2 -t $JOB_TIME ${3:+-d $3} \
     --export=ALL,WM_SEED=$WM_SEED,WM_CONFIG_DIR=$WM_CONFIG_DIR -J $1$R -o results/$1$R.log --wrap "$4"
 }
 gen() {  # gen <model> <dataset> <stem> <method>

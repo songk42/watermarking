@@ -5,9 +5,10 @@
 # The model must already be in the HF cache (jobs run with --offline).
 set -euo pipefail
 cd "$(dirname "$0")/.."
+source experiments/cluster.sh
 MODEL=${1:?model id}; TAG=${2:?tag}
 MEM=${MEM:-32G}; BATCH=${BATCH:-32}   # e.g. MEM=64G BATCH=16 for 14B
-G="--parsable -p mit_normal_gpu --gres=gpu:l40s:1 -c 4 --mem=$MEM -t 6:00:00"
+G="--parsable $GPU_SBATCH -c 4 --mem=$MEM -t $JOB_TIME"
 PY=".venv/bin/python"
 METHOD=${METHOD:-kgw}  # kgw, unigram, xsir, sirm
 DATASETS=${DATASETS:-"gluecos_mt lince_spaeng"}  # also: flores_mono

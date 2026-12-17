@@ -1,0 +1,724 @@
+{
+ "gamma_l": {
+  "en": 0.05557573904028436,
+  "hinglish": 0.0892798623566215,
+  "cs": 0.10979391528768788
+ },
+ "n_negatives": 196,
+ "rows": [
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_en",
+   "subset": "all",
+   "n": 141,
+   "auc": 0.92393978868143,
+   "auc_ci": [
+    0.8925206252713851,
+    0.949993667679838
+   ],
+   "tpr_1pct": 0.2624113475177305,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9701476335214937,
+   "tpr_1pct_lang": 0.6666666666666666
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_en->hi",
+   "subset": "all",
+   "n": 141,
+   "auc": 0.5187074829931972,
+   "auc_ci": [
+    0.4575264148212476,
+    0.5827914676508902
+   ],
+   "tpr_1pct": 0.014184397163120567,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.511325806918512,
+   "tpr_1pct_lang": 0.028368794326241134
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_en->hi",
+   "subset": "changed",
+   "n": 140,
+   "auc": 0.5192784256559767,
+   "auc_ci": [
+    0.45762117346938774,
+    0.5812745991253644
+   ],
+   "tpr_1pct": 0.014285714285714285,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.5122084548104956,
+   "tpr_1pct_lang": 0.02857142857142857
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_en->hi",
+   "subset": "copied",
+   "n": 1,
+   "auc": 0.4387755102040816,
+   "auc_ci": [
+    0.37244897959183676,
+    0.5153061224489796
+   ],
+   "tpr_1pct": 0.0,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.3877551020408163,
+   "tpr_1pct_lang": 0.0
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_hi",
+   "subset": "all",
+   "n": 141,
+   "auc": 0.979483282674772,
+   "auc_ci": [
+    0.961969894340715,
+    0.9924030250398032
+   ],
+   "tpr_1pct": 0.7588652482269503,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9803155304675062,
+   "tpr_1pct_lang": 0.8439716312056738
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_hi",
+   "subset": "is code-switched",
+   "n": 139,
+   "auc": 0.9840331816179709,
+   "auc_ci": [
+    0.970487079723976,
+    0.9942014755542505
+   ],
+   "tpr_1pct": 0.762589928057554,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9852811628248421,
+   "tpr_1pct_lang": 0.8489208633093526
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_hi",
+   "subset": "not code-switched",
+   "n": 2,
+   "auc": 0.6632653061224489,
+   "auc_ci": [
+    0.2755102040816326,
+    1.0
+   ],
+   "tpr_1pct": 0.5,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.6352040816326531,
+   "tpr_1pct_lang": 0.5
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_hi->en",
+   "subset": "all",
+   "n": 139,
+   "auc": 0.6875458816620172,
+   "auc_ci": [
+    0.6260988658053149,
+    0.7462643150785494
+   ],
+   "tpr_1pct": 0.12949640287769784,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.7275730436059316,
+   "tpr_1pct_lang": 0.14388489208633093
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_hi->en",
+   "subset": "changed",
+   "n": 137,
+   "auc": 0.6883472367049009,
+   "auc_ci": [
+    0.6279685870698645,
+    0.7438282064650678
+   ],
+   "tpr_1pct": 0.12408759124087591,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.7285490838671235,
+   "tpr_1pct_lang": 0.1386861313868613
+  },
+  {
+   "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+   "condition": "wm_hi->en",
+   "subset": "copied",
+   "n": 2,
+   "auc": 0.6326530612244898,
+   "auc_ci": [
+    0.2193877551020408,
+    1.0
+   ],
+   "tpr_1pct": 0.5,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.6607142857142857,
+   "tpr_1pct_lang": 0.5
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs",
+   "subset": "all",
+   "n": 112,
+   "auc": 0.9719843294460642,
+   "auc_ci": [
+    0.9552193422011662,
+    0.9851072795189505
+   ],
+   "tpr_1pct": 0.4732142857142857,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.987518221574344,
+   "tpr_1pct_lang": 0.7678571428571429
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs",
+   "subset": "is code-switched",
+   "n": 53,
+   "auc": 0.9716981132075472,
+   "auc_ci": [
+    0.9505174239507124,
+    0.9871029072006161
+   ],
+   "tpr_1pct": 0.5094339622641509,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9861378513669619,
+   "tpr_1pct_lang": 0.7924528301886793
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs",
+   "subset": "not code-switched",
+   "n": 59,
+   "auc": 0.9722414389484607,
+   "auc_ci": [
+    0.9533876686267727,
+    0.9872059840885506
+   ],
+   "tpr_1pct": 0.4406779661016949,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9887582151504669,
+   "tpr_1pct_lang": 0.7457627118644068
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs->en",
+   "subset": "all",
+   "n": 112,
+   "auc": 0.8455266034985423,
+   "auc_ci": [
+    0.7995433217930029,
+    0.8844604136297376
+   ],
+   "tpr_1pct": 0.16071428571428573,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9119442419825073,
+   "tpr_1pct_lang": 0.39285714285714285
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs->en",
+   "subset": "changed",
+   "n": 102,
+   "auc": 0.8351840736294518,
+   "auc_ci": [
+    0.791609143657463,
+    0.8781587635054021
+   ],
+   "tpr_1pct": 0.12745098039215685,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9046118447378951,
+   "tpr_1pct_lang": 0.3627450980392157
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs->en",
+   "subset": "copied",
+   "n": 10,
+   "auc": 0.9510204081632653,
+   "auc_ci": [
+    0.8989668367346939,
+    0.9908163265306122
+   ],
+   "tpr_1pct": 0.5,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.986734693877551,
+   "tpr_1pct_lang": 0.7
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs->es",
+   "subset": "all",
+   "n": 112,
+   "auc": 0.8166454081632653,
+   "auc_ci": [
+    0.764416681851312,
+    0.8634759930758017
+   ],
+   "tpr_1pct": 0.11607142857142858,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.8410623177842566,
+   "tpr_1pct_lang": 0.2857142857142857
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs->es",
+   "subset": "changed",
+   "n": 50,
+   "auc": 0.6920408163265306,
+   "auc_ci": [
+    0.6126505102040817,
+    0.7673520408163265
+   ],
+   "tpr_1pct": 0.02,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.7107142857142857,
+   "tpr_1pct_lang": 0.14
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_cs->es",
+   "subset": "copied",
+   "n": 62,
+   "auc": 0.9171329822251482,
+   "auc_ci": [
+    0.8777073732718894,
+    0.9479159809084924
+   ],
+   "tpr_1pct": 0.1935483870967742,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.946181698485846,
+   "tpr_1pct_lang": 0.4032258064516129
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_en",
+   "subset": "all",
+   "n": 112,
+   "auc": 0.969615524781341,
+   "auc_ci": [
+    0.9519702077259475,
+    0.9832817055393586
+   ],
+   "tpr_1pct": 0.49107142857142855,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.9920280612244898,
+   "tpr_1pct_lang": 0.8571428571428571
+  },
+  {
+   "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+   "condition": "wm_es",
+   "subset": "all",
+   "n": 112,
+   "auc": 0.9030612244897959,
+   "auc_ci": [
+    0.8653858418367347,
+    0.9326325619533528
+   ],
+   "tpr_1pct": 0.1875,
+   "tpr_z4": 0.0,
+   "auc_lang": 0.928115889212828,
+   "tpr_1pct_lang": 0.42857142857142855
+  }
+ ],
+ "steam": {
+  "gamma_bt": {
+   "en": 0.08376937391790001,
+   "es": 0.022186322303051804,
+   "hi-deva": -0.16200816710624022,
+   "hinglish": 0.08623294610082657,
+   "tr": 0.025135440599901034
+  },
+  "tau": 2.922885307399376,
+  "n_negatives": 196,
+  "languages": [
+   "en",
+   "es",
+   "hi-deva",
+   "hinglish",
+   "tr"
+  ],
+  "rows": [
+   {
+    "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+    "condition": "wm_en->hi",
+    "subset": "all",
+    "n": 141,
+    "auc_raw": 0.511325806918512,
+    "tpr_raw": 0.028368794326241134,
+    "auc_max": 0.6936604429005645,
+    "tpr_tau": 0.09219858156028368,
+    "auc_per_language": {
+     "en": 0.7083514256766537,
+     "es": 0.5694926906932986,
+     "hi-deva": 0.506079027355623,
+     "hinglish": 0.5436025474019395,
+     "tr": 0.6310971196989434
+    },
+    "best_language": {
+     "hi-deva": 29,
+     "tr": 27,
+     "en": 44,
+     "es": 22,
+     "raw": 18,
+     "hinglish": 1
+    }
+   },
+   {
+    "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+    "condition": "wm_en->hi",
+    "subset": "changed",
+    "n": 140,
+    "auc_raw": 0.5122084548104956,
+    "tpr_raw": 0.02857142857142857,
+    "auc_max": 0.6949344023323615,
+    "tpr_tau": 0.09285714285714286,
+    "auc_per_language": {
+     "en": 0.7076166180758018,
+     "es": 0.5674380466472304,
+     "hi-deva": 0.5089650145772595,
+     "hinglish": 0.5442784256559767,
+     "tr": 0.6299927113702624
+    },
+    "best_language": {
+     "hi-deva": 29,
+     "tr": 27,
+     "en": 44,
+     "es": 21,
+     "raw": 18,
+     "hinglish": 1
+    }
+   },
+   {
+    "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+    "condition": "wm_en->hi",
+    "subset": "copied",
+    "n": 1,
+    "auc_raw": 0.3877551020408163,
+    "tpr_raw": 0.0,
+    "auc_max": 0.5153061224489796,
+    "tpr_tau": 0.0,
+    "auc_per_language": {
+     "en": 0.8112244897959183,
+     "es": 0.8571428571428571,
+     "hi-deva": 0.10204081632653061,
+     "hinglish": 0.4489795918367347,
+     "tr": 0.7857142857142857
+    },
+    "best_language": {
+     "es": 1
+    }
+   },
+   {
+    "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+    "condition": "wm_hi->en",
+    "subset": "all",
+    "n": 139,
+    "auc_raw": 0.7275730436059316,
+    "tpr_raw": 0.14388489208633093,
+    "auc_max": 0.7215533695492585,
+    "tpr_tau": 0.03597122302158273,
+    "auc_per_language": {
+     "en": 0.6207238290999854,
+     "es": 0.5874320951402143,
+     "hi-deva": 0.5908823961239172,
+     "hinglish": 0.6926662751431508,
+     "tr": 0.5981867567170753
+    },
+    "best_language": {
+     "es": 24,
+     "en": 11,
+     "tr": 21,
+     "raw": 49,
+     "hi-deva": 30,
+     "hinglish": 4
+    }
+   },
+   {
+    "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+    "condition": "wm_hi->en",
+    "subset": "changed",
+    "n": 137,
+    "auc_raw": 0.7285490838671235,
+    "tpr_raw": 0.1386861313868613,
+    "auc_max": 0.7202070609265604,
+    "tpr_tau": 0.029197080291970802,
+    "auc_per_language": {
+     "en": 0.6179800387308207,
+     "es": 0.588038134962014,
+     "hi-deva": 0.5914643229554596,
+     "hinglish": 0.695032027409504,
+     "tr": 0.604945627886191
+    },
+    "best_language": {
+     "es": 23,
+     "en": 10,
+     "tr": 21,
+     "raw": 49,
+     "hi-deva": 30,
+     "hinglish": 4
+    }
+   },
+   {
+    "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+    "condition": "wm_hi->en",
+    "subset": "copied",
+    "n": 2,
+    "auc_raw": 0.6607142857142857,
+    "tpr_raw": 0.5,
+    "auc_max": 0.8137755102040817,
+    "tpr_tau": 0.5,
+    "auc_per_language": {
+     "en": 0.8086734693877551,
+     "es": 0.5459183673469388,
+     "hi-deva": 0.5510204081632653,
+     "hinglish": 0.5306122448979592,
+     "tr": 0.13520408163265307
+    },
+    "best_language": {
+     "es": 1,
+     "en": 1
+    }
+   },
+   {
+    "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+    "condition": "wm_cs->en",
+    "subset": "all",
+    "n": 112,
+    "auc_raw": 0.9119442419825073,
+    "tpr_raw": 0.39285714285714285,
+    "auc_max": 0.9252004373177842,
+    "tpr_tau": 0.42857142857142855,
+    "auc_per_language": {
+     "en": 0.8427022594752187,
+     "es": 0.9347667638483965,
+     "hi-deva": 0.3662991982507289,
+     "hinglish": 0.7941873177842566,
+     "tr": 0.7302295918367347
+    },
+    "best_language": {
+     "es": 61,
+     "raw": 41,
+     "tr": 7,
+     "en": 1,
+     "hi-deva": 1,
+     "hinglish": 1
+    }
+   },
+   {
+    "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+    "condition": "wm_cs->en",
+    "subset": "changed",
+    "n": 102,
+    "auc_raw": 0.9046118447378951,
+    "tpr_raw": 0.3627450980392157,
+    "auc_max": 0.9232693077230892,
+    "tpr_tau": 0.4117647058823529,
+    "auc_per_language": {
+     "en": 0.8303821528611445,
+     "es": 0.9411764705882353,
+     "hi-deva": 0.3591936774709884,
+     "hinglish": 0.7939175670268107,
+     "tr": 0.7301920768307323
+    },
+    "best_language": {
+     "es": 61,
+     "raw": 31,
+     "tr": 7,
+     "en": 1,
+     "hi-deva": 1,
+     "hinglish": 1
+    }
+   },
+   {
+    "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+    "condition": "wm_cs->en",
+    "subset": "copied",
+    "n": 10,
+    "auc_raw": 0.986734693877551,
+    "tpr_raw": 0.7,
+    "auc_max": 0.9448979591836735,
+    "tpr_tau": 0.6,
+    "auc_per_language": {
+     "en": 0.9683673469387755,
+     "es": 0.8693877551020408,
+     "hi-deva": 0.4387755102040816,
+     "hinglish": 0.7969387755102041,
+     "tr": 0.7306122448979592
+    },
+    "best_language": {
+     "raw": 10
+    }
+   },
+   {
+    "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+    "condition": "wm_cs->es",
+    "subset": "all",
+    "n": 112,
+    "auc_raw": 0.8410623177842566,
+    "tpr_raw": 0.2857142857142857,
+    "auc_max": 0.9035623177842566,
+    "tpr_tau": 0.4017857142857143,
+    "auc_per_language": {
+     "en": 0.8349580903790087,
+     "es": 0.9249271137026239,
+     "hi-deva": 0.36784803206997085,
+     "hinglish": 0.7471301020408163,
+     "tr": 0.7392492711370262
+    },
+    "best_language": {
+     "es": 72,
+     "en": 25,
+     "raw": 3,
+     "tr": 9,
+     "hi-deva": 2,
+     "hinglish": 1
+    }
+   },
+   {
+    "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+    "condition": "wm_cs->es",
+    "subset": "changed",
+    "n": 50,
+    "auc_raw": 0.7107142857142857,
+    "tpr_raw": 0.14,
+    "auc_max": 0.8354081632653061,
+    "tpr_tau": 0.28,
+    "auc_per_language": {
+     "en": 0.8481632653061224,
+     "es": 0.8458163265306122,
+     "hi-deva": 0.3673469387755102,
+     "hinglish": 0.6772448979591836,
+     "tr": 0.7235714285714285
+    },
+    "best_language": {
+     "es": 23,
+     "en": 18,
+     "tr": 6,
+     "hi-deva": 1,
+     "hinglish": 1,
+     "raw": 1
+    }
+   },
+   {
+    "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+    "condition": "wm_cs->es",
+    "subset": "copied",
+    "n": 62,
+    "auc_raw": 0.946181698485846,
+    "tpr_raw": 0.4032258064516129,
+    "auc_max": 0.9585253456221198,
+    "tpr_tau": 0.5,
+    "auc_per_language": {
+     "en": 0.8243087557603687,
+     "es": 0.9887261356155366,
+     "hi-deva": 0.3682521395655036,
+     "hinglish": 0.8034891375905201,
+     "tr": 0.7518926925608953
+    },
+    "best_language": {
+     "es": 49,
+     "en": 7,
+     "raw": 2,
+     "tr": 3,
+     "hi-deva": 1
+    }
+   }
+  ],
+  "selected": [
+   {
+    "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+    "condition": "wm_en->hi",
+    "n_test": 69,
+    "k1": {
+     "chosen": [
+      "en"
+     ],
+     "auc": 0.7114758947057084,
+     "tpr_tau": 0.07246376811594203,
+     "tau": 2.612775069580161
+    },
+    "k3": {
+     "chosen": [
+      "en",
+      "tr",
+      "es"
+     ],
+     "auc": 0.7055604850635907,
+     "tpr_tau": 0.08695652173913043,
+     "tau": 2.8538331109552857
+    }
+   },
+   {
+    "file": "gluecos_mt_14b_sirm_r2_aya_cuda",
+    "condition": "wm_hi->en",
+    "n_test": 69,
+    "k1": {
+     "chosen": [
+      "hinglish"
+     ],
+     "auc": 0.7622005323868678,
+     "tpr_tau": 0.057971014492753624,
+     "tau": 2.599493574222431
+    },
+    "k3": {
+     "chosen": [
+      "hinglish",
+      "hi-deva",
+      "tr"
+     ],
+     "auc": 0.7523661638568471,
+     "tpr_tau": 0.028985507246376812,
+     "tau": 2.880214632670427
+    }
+   },
+   {
+    "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+    "condition": "wm_cs->en",
+    "n_test": 51,
+    "k1": {
+     "chosen": [
+      "es"
+     ],
+     "auc": 0.9534813925570228,
+     "tpr_tau": 0.5294117647058824,
+     "tau": 2.612775069580161
+    },
+    "k3": {
+     "chosen": [
+      "es",
+      "hinglish",
+      "en"
+     ],
+     "auc": 0.9459783913565426,
+     "tpr_tau": 0.39215686274509803,
+     "tau": 2.8538331109552857
+    }
+   },
+   {
+    "file": "lince_spaeng_14b_sirm_r2_aya_cuda",
+    "condition": "wm_cs->es",
+    "n_test": 25,
+    "k1": {
+     "chosen": [
+      "es"
+     ],
+     "auc": 0.6873469387755102,
+     "tpr_tau": 0.2,
+     "tau": 2.612775069580161
+    },
+    "k3": {
+     "chosen": [
+      "es",
+      "en",
+      "tr"
+     ],
+     "auc": 0.8506122448979592,
+     "tpr_tau": 0.24,
+     "tau": 2.8538331109552857
+    }
+   }
+  ]
+ }
+}

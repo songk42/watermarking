@@ -36,6 +36,9 @@ def runs(r):
         sfx = '' if m == 'kgw' else f'_{m}'
         gen = [f'{d}_7b{sfx}{R}_cuda' for d in CS]
         out[f'7b{sfx}'] = dict(model=M['7b'], method=m, gen=gen, steam=[f'steam_{g}' for g in gen])
+        # 21-language pool: the 5 default languages plus two halves of 8 (experiments/run_7b_wide.sh)
+        out[f'7b{sfx}_wide'] = dict(model=M['7b'], method=m, gen=gen, steam=[f'steam_{g}' for g in gen] +
+                                    [f'steam_{d}_7b{sfx}{R}_wide{h}_cuda' for d in CS for h in 'AB'])
         aya = [f'{d}_7b{sfx}{R}_aya_cuda' for d in CS]  # Aya-Expanse-8B translator (experiments/llm_translate.py)
         out[f'7b{sfx}_aya'] = dict(model=M['7b'], method=m, gen=aya, steam=[f'steam_{g}' for g in aya])
         g = f'flores_mono_7b{sfx}{R}_cuda'
@@ -65,12 +68,15 @@ def unique(method):
     return method in ('kgw', 'unigram')
 
 
-def score(r, device):
+def score(r, device, only=None):
     OUT.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ)
     if r:
         env.update(WM_SEED=str(42 + r), WM_CONFIG_DIR=str(ROOT/f'configs/rep{r}'))
     rs = runs(r)
+    if only:
+        assert set(only) <= set(rs), f'unknown runs: {set(only) - set(rs)}'
+        rs = {k: v for k, v in rs.items() if k in only}
     # rescoring: one call per (model, method) with every file of that pair, skipping copies already made
     todo = defaultdict(lambda: (set(), set()))
     for run in rs.values():
@@ -165,9 +171,10 @@ def main():
     s = sub.add_parser('score')
     s.add_argument('rep', type=int)
     s.add_argument('--device', choices=['cpu', 'cuda'], default='cuda', help='for KGW rescoring (must match generation)')
+    s.add_argument('--only', nargs='+', help='score only these runs (names as in runs())')
     sub.add_parser('summarize')
     cli = p.parse_args()
-    score(cli.rep, cli.device) if cli.cmd == 'score' else summarize()
+    score(cli.rep, cli.device, cli.only) if cli.cmd == 'score' else summarize()
 
 
 if __name__ == '__main__':
